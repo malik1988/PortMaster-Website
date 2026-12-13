@@ -304,8 +304,11 @@ function invalidateState(reason) {
 }
 
 function startChangeWatching() {
+    // Recursive fs.watch storms on Linux mounts (inotify setup over gRPC-FUSE
+    // with 1500+ dirs blocks the event loop), so only Windows gets recursive.
+    const recursive = process.platform === 'win32';
     try {
-        fs.watch(PORTS_ROOT, { recursive: true }, (event, filename) => {
+        const watcher = fs.watch(PORTS_ROOT, { recursive }, (event, filename) => {
             const name = String(filename || '');
             // Only metadata changes affect the generated indexes.
             if (name && !/(port\.json|gameinfo\.xml|port\.md|cover|screenshot)$/i.test(name)) {
@@ -313,19 +316,30 @@ function startChangeWatching() {
             }
             invalidateState(name);
         });
+        watcher.on('error', () => {
+            watching = false;
+            console.log('[data] fs.watch error; falling back to periodic name scan');
+        });
         watching = true;
-        console.log(`[data] watching for changes: ${PORTS_ROOT}`);
+        console.log(`[data] watching for changes (${recursive ? 'recursive' : 'root only'}): ${PORTS_ROOT}`);
     } catch (error) {
-        console.log(`[data] fs.watch unavailable (${error.message}); falling back to periodic scan`);
+        console.log(`[data] fs.watch unavailable (${error.message}); falling back to periodic name scan`);
     }
-    // Fallback: periodic signature check every 60s (cheap only when watcher is off).
+    // Fallback: compare directory names every 60s. Deliberately cheap (single
+    // readdir) so it stays fast even on slow network mounts where a full
+    // mtime scan of 1500+ ports would block the event loop.
+    let knownNames = null;
     setInterval(() => {
         if (watching || !fs.existsSync(PORTS_ROOT)) {
             return;
         }
         try {
-            if (portsSignature() !== statePortsMtime) {
-                invalidateState('periodic scan');
+            const names = fs.readdirSync(PORTS_ROOT).sort().join('\n');
+            if (knownNames === null) {
+                knownNames = names;
+            } else if (names !== knownNames) {
+                knownNames = names;
+                invalidateState('directory names changed');
             }
         } catch (error) {
             // ignore transient fs errors

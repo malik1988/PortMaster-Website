@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html data-bs-theme="auto" lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>导入游戏到掌机 - PortMaster</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="css/import.css" rel="stylesheet">
+  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script defer src="js/import.js"></script>
+</head>
+<body class="bg-body-tertiary">
+  <nav class="navbar navbar-expand bg-body border-bottom sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-semibold" href="index.html">PortMaster</a>
+      <div class="d-flex gap-2">
+        <a class="btn btn-sm btn-outline-secondary" href="games.html"><i class="bi bi-arrow-left"></i> 返回游戏列表</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-4">
+    <h1 class="h4 mb-1">导入游戏到掌机</h1>
+    <p class="text-body-secondary mb-3">选择左侧游戏，右侧选择导入方式。离线模式复制到 SD 卡的 ports 目录；在线模式通过 SSH 复制到掌机的 /roms/ports。两者都会自动更新 gamelist.xml。</p>
+
+    <div class="row g-3">
+      <div class="col-12 col-xl-6">
+        <div class="card h-100">
+          <div class="card-header d-flex justify-content-between align-items-center">
+            <span><i class="bi bi-controller"></i> 选择游戏</span>
+            <span class="badge text-bg-primary" id="selectedCount">已选 0</span>
+          </div>
+          <div class="card-body d-flex flex-column">
+            <div class="input-group mb-2">
+              <span class="input-group-text"><i class="bi bi-search"></i></span>
+              <input type="search" id="gameSearch" class="form-control" placeholder="搜索游戏名称 / 端口名...">
+              <button class="btn btn-outline-secondary" id="clearSel" type="button">清空</button>
+            </div>
+            <div class="form-text mb-1" id="gameHint">加载中...</div>
+            <div id="gameList" class="game-list border rounded p-1"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-xl-6">
+        <div class="card mb-3">
+          <div class="card-body">
+            <ul class="nav nav-pills mb-3" id="modeTabs">
+              <li class="nav-item"><button class="nav-link active" type="button" data-mode="offline"><i class="bi bi-sd-card"></i> 离线（SD 卡）</button></li>
+              <li class="nav-item"><button class="nav-link" type="button" data-mode="online"><i class="bi bi-wifi"></i> 在线（SSH）</button></li>
+            </ul>
+
+            <div id="offlinePane">
+              <label class="form-label">SD 卡盘符</label>
+              <div class="input-group mb-2">
+                <select id="driveSelect" class="form-select"></select>
+                <button class="btn btn-outline-secondary" id="refreshDrives" type="button" title="重新扫描"><i class="bi bi-arrow-clockwise"></i></button>
+              </div>
+              <label class="form-label">目标 ports 目录</label>
+              <select id="targetSelect" class="form-select"></select>
+              <div class="form-text" id="offlineHint">将游戏复制到所选 ports 目录，并更新其 gamelist.xml。若列表为空，请确认 SD 卡已插入且含 ports 目录。</div>
+            </div>
+
+            <div id="onlinePane" class="d-none">
+              <div class="row g-2">
+                <div class="col-8">
+                  <label class="form-label">IP 地址</label>
+                  <input id="sshHost" class="form-control" placeholder="192.168.1.16" autocomplete="off">
+                </div>
+                <div class="col-4">
+                  <label class="form-label">端口</label>
+                  <input id="sshPort" class="form-control" value="22" inputmode="numeric">
+                </div>
+                <div class="col-6">
+                  <label class="form-label">用户名</label>
+                  <input id="sshUser" class="form-control" value="ark" autocomplete="username">
+                </div>
+                <div class="col-6">
+                  <label class="form-label">密码</label>
+                  <input id="sshPass" type="password" class="form-control" value="ark" autocomplete="current-password">
+                </div>
+              </div>
+              <div class="d-flex align-items-center gap-2 mt-2">
+                <button class="btn btn-outline-primary" id="sshTest" type="button"><i class="bi bi-plug"></i> 测试连接</button>
+                <span class="small text-body-secondary" id="sshStatus">未连接</span>
+              </div>
+              <label class="form-label mt-3">ROMs 目录（多个时可选）</label>
+              <select id="romsSelect" class="form-select"></select>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-body">
+            <button class="btn btn-primary w-100" id="startImport" type="button" disabled>
+              <i class="bi bi-box-arrow-in-down"></i> 开始导入
+            </button>
+            <div class="progress mt-3" id="progressWrap" style="display:none">
+              <div class="progress-bar progress-bar-striped progress-bar-animated" id="progressBar" style="width:0%">0%</div>
+            </div>
+            <div id="importLog" class="import-log mt-3 small"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

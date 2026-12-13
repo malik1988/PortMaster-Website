@@ -2,6 +2,12 @@ var articles = [];
 var jsonData = [];
 var articleIndex = 0;
 
+// Local preview: serve.js exposes the local ports checkout under /api.
+const PM_LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/i.test(window.location.hostname);
+const PORTS_JSON_URL = PM_LOCAL ? '/api/ports.json' : 'https://raw.githubusercontent.com/PortsMaster/PortMaster-Info/main/ports.json';
+const NEWS_JSON_URL = PM_LOCAL ? '/news.json' : 'https://raw.githubusercontent.com/PortsMaster/PortMaster-Website/main/news.json';
+const NO_IMAGE_URL = PM_LOCAL ? '/no.image.png' : 'https://raw.githubusercontent.com/PortsMaster/PortMaster-Website/main/no.image.png';
+
 function populateArticles() {
 
     const articleElement = document.createElement('article');
@@ -74,10 +80,12 @@ function createRecent(item) {
 
     var image = document.createElement("img");
 
-    var source = "https://raw.githubusercontent.com/PortsMaster/PortMaster-Website/main/no.image.png";
+    var source = NO_IMAGE_URL;
 
     if (item.attr.image.screenshot !== null) {
-        if (item.source.repo == "main") {
+        if (PM_LOCAL) {
+            source = "/api/ports/" + encodeURIComponent(item.name.replace(".zip", "")) + "/" + encodeURIComponent(item.attr.image.screenshot);
+        } else if (item.source.repo == "main") {
             /* Hopefully this works. */
             source = ("https://raw.githubusercontent.com/PortsMaster/PortMaster-New/main/ports/" +  item.name.replace(".zip","/") + item.attr.image.screenshot);
         } else if (item.source.repo == "multiverse") {
@@ -133,7 +141,7 @@ function populateRecentPorts() {
 async function getPageContent() {
 
     try {
-        var response = await fetch('https://raw.githubusercontent.com/PortsMaster/PortMaster-Info/main/ports.json'); // Replace 'YOUR_JSON_URL_HERE' with the actual URL of your JSON data.
+        var response = await fetch(PORTS_JSON_URL);
         if (!response.ok) {
             throw new Error('Network response was not ok.');
         }
@@ -147,7 +155,7 @@ async function getPageContent() {
     }
 
     try {
-        var response = await fetch('https://raw.githubusercontent.com/PortsMaster/PortMaster-Website/main/news.json'); // Replace 'YOUR_JSON_URL_HERE' with the actual URL of your JSON data.
+        var response = await fetch(NEWS_JSON_URL);
         if (!response.ok) {
             throw new Error('Network response was not ok.');
         }

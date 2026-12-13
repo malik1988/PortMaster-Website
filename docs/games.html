@@ -23,6 +23,8 @@
   </script>
   <script defer="" src="js/games.js">
   </script>
+  <script defer="" src="js/import-sidebar.js">
+  </script>
  </head>
  <body class="bg-body-tertiary">
   <svg class="d-none" xmlns="http://www.w3.org/2000/svg">
@@ -256,9 +258,55 @@
   <br/>
   <main>
    <div class="album py-5">
+    <div class="container mb-3 d-flex gap-2 flex-wrap"><button class="btn btn-outline-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#importSidebar" aria-controls="importSidebar"><i class="bi bi-box-arrow-in-down"></i> 导入游戏到掌机 <span class="badge text-bg-primary d-none" id="importSelBadge">0</span></button><a class="btn btn-outline-secondary" href="manage.html"><i class="bi bi-hdd-stack"></i> 已安装管理</a></div>
     <div id="app">
     </div>
    </div>
   </main>
+  <div class="offcanvas offcanvas-end import-sidebar" tabindex="-1" id="importSidebar" aria-labelledby="importSidebarLabel">
+   <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="importSidebarLabel">导入游戏到掌机</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+   </div>
+   <div class="offcanvas-body">
+    <div class="d-flex justify-content-between align-items-center mb-2">
+     <span>已选 <b id="sbSelectedCount">0</b> 个游戏</span>
+     <button class="btn btn-sm btn-outline-secondary" id="sbClear" type="button">清空选择</button>
+    </div>
+    <p class="text-body-secondary small">在游戏卡片右上角勾选要导入的游戏，选择下方目标后开始导入。</p>
+    <ul class="nav nav-pills mb-3" id="sbModeTabs">
+     <li class="nav-item"><button class="nav-link active" type="button" data-mode="offline"><i class="bi bi-sd-card"></i> 离线（SD 卡）</button></li>
+     <li class="nav-item"><button class="nav-link" type="button" data-mode="online"><i class="bi bi-wifi"></i> 在线（SSH）</button></li>
+    </ul>
+    <div id="sbOffline">
+     <label class="form-label">SD 卡盘符</label>
+     <div class="input-group mb-2">
+      <select id="sbDrive" class="form-select"></select>
+      <button class="btn btn-outline-secondary" id="sbRefresh" type="button" title="重新扫描"><i class="bi bi-arrow-clockwise"></i></button>
+     </div>
+     <label class="form-label">目标 ports 目录</label>
+     <select id="sbTarget" class="form-select"></select>
+    </div>
+    <div id="sbOnline" class="d-none">
+     <div class="row g-2">
+      <div class="col-8"><label class="form-label">IP 地址</label><input id="sbHost" class="form-control" placeholder="192.168.1.16" autocomplete="off"/></div>
+      <div class="col-4"><label class="form-label">端口</label><input id="sbPort" class="form-control" value="22"/></div>
+      <div class="col-6"><label class="form-label">用户名</label><input id="sbUser" class="form-control" value="ark"/></div>
+      <div class="col-6"><label class="form-label">密码</label><input id="sbPass" type="password" class="form-control" value="ark"/></div>
+     </div>
+     <div class="d-flex align-items-center gap-2 mt-2">
+      <button class="btn btn-outline-primary btn-sm" id="sbTest" type="button"><i class="bi bi-plug"></i> 测试连接</button>
+      <span class="small text-body-secondary" id="sbStatus">未连接</span>
+     </div>
+     <label class="form-label mt-3">ROMs 目录</label>
+     <select id="sbRoms" class="form-select"></select>
+    </div>
+    <button class="btn btn-primary w-100 mt-3" id="sbStart" type="button" disabled><i class="bi bi-box-arrow-in-down"></i> 开始导入</button>
+    <div class="progress mt-3" id="sbProgressWrap" style="display:none">
+     <div class="progress-bar progress-bar-striped progress-bar-animated" id="sbProgress" style="width:0%">0%</div>
+    </div>
+    <div id="sbLog" class="sb-log-box mt-3"></div>
+   </div>
+  </div>
  </body>
 </html>

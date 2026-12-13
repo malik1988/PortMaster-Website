@@ -1,0 +1,386 @@
+{
+    "deathroad": {
+        "title": "Death Road to Canada",
+        "desc": "Control a car full of jerks as they explore cities, recruit weird people, rescue dogs, argue with each other, and face gigantic swarms of slow zombies. Randomly generated for a new story and rare events every time you play!"
+    },
+    "deathroids": {
+        "title": "Deathroids",
+        "desc": "Relive the golden age of arcades playing a game with all the classic '80s/'90s space-shooting features. See how far you can get by destroying all enemy robots that are ready to attack planet Earth."
+    },
+    "deep_sleep": {
+        "title": "Deep Sleep",
+        "desc": "It's morning and you gotta wake up for work, you hear the alarm clocks, but to wake up you need to collect all the clocks and escape the room before deep sleep ghosts catch you. They'll follow your every step and will eventually catch and make you fall into Deep Sleep if you're not careful. Use your Dream Pillow to traverse through 15 different and challenging levels! Good luck!"
+    },
+    "deeprune": {
+        "title": "Deep Rune",
+        "desc": "A side-scrolling adventure game that seamlessly blends RPG mechanics and puzzle solving, all set in a mysterious world rooted in Norse mythology. Inspired by King's Field, Tower of the Sorcerer, and DROD RPG."
+    },
+    "defblade": {
+        "title": "Defblade",
+        "desc": "A precision pixel-art platformer with sword combat. Parkour across tricky obstacles and fight enemies to earn coins - lose them all and it's game over."
+    },
+    "defendguin": {
+        "title": "Defendguin",
+        "desc": "Defendguin is a clone of the arcade game 'Defender,' but with a Linux theme. Your mission is to defend little penguinoids from being captured and mutated."
+    },
+    "defshot": {
+        "title": "Defshot",
+        "desc": "A 2D shooter made for the KoriJam"
+    },
+    "deirdre": {
+        "title": "Deirdre",
+        "desc": "Deirdre is an Action Roguelike game where you fight a looping Gauntlet of Bosses.\n\nOne day, a group of tormented prisoners with weapons formed together to get their revenge on the Goddess of Time and her Angels. Over time, they have discovered the magical attributes of Torque. The essence of spin would fuel Deirdre’s Domain the same way Time fuels ours. The heroes would enchant their arsenal with Torque, allowing stronger methods to torment their enemies back.\nWill they be able to break Deirdre’s curse? Or are they truly hopeless against Time…"
+    },
+    "deltarune": {
+        "title": "Deltarune",
+        "desc": "Dive into the parallel story to UNDERTALE! Fight or spare your way through action-packed battles as you explore a mysterious world alongside an endearing cast of new and familiar characters. Chapters 1-4 will be available on launch, with more planned as free updates!"
+    },
+    "demodome": {
+        "title": "Demolition Dome",
+        "desc": "DEMOLITION DOME is basically 1-v-1 volleyball. Except if the ball smacks you on the back of the head too much, you die. And tanks can shoot at you. And the field has human-sized pinball machine parts. Developed by Harley Wilson aka CURSED BOOTLEG INC."
+    },
+    "demonizer": {
+        "title": "Demonizer",
+        "desc": "The fantasy bullet battle to end monstergirl genocide! Turn hateful humans into lovable demons in this 90s arcade style shooter, inspired by Raiden Fighters, Strikers 1945, and Battle Garegga."
+    },
+    "demonkeep": {
+        "title": "Demon Keep",
+        "desc": "Demon Keep is a minimalistic, classic roguelike with a dice rolling twist that is a kin to a mix between Porklike and Dicey Dungeons."
+    },
+    "demonofsakurapass": {
+        "title": "Demon of Sakura Pass",
+        "desc": "A brutal single-player racing game with simplified driving mechanics that reward a good racing line and savagely punish bad technique. Focus on learning each track's unique challenges to overcome each racer and move on to the next. Unwrap the mystery haunting Sakura Pass in a 7-stage campaign."
+    },
+    "demonslayer": {
+        "title": "Demon Slayer ",
+        "desc": "A tough as nails game in the spirit of such titles like Castlevania or Faxanadu. Demon Slayer is an     action packed retro pixel art platformer adventure game, with elements of survival strategy, problem solving,      and resource management. "
+    },
+    "demonstone64": {
+        "title": "Demonstone64",
+        "desc": "A one hit strategy game where you must move through each room, timing your attacks and dodging guards. Can you conquer Castle Demonstone?"
+    },
+    "deponia": {
+        "title": "Deponia",
+        "desc": "Daedalic's point-and-click comedy adventure. Rufus wants off the junk planet Deponia, and a girl falling out of the sky might be his ticket. The official Linux build runs through box64."
+    },
+    "depthsoflimbo": {
+        "title": "Depths of Limbo",
+        "desc": "Depths of Limbo is a action roguelike with a dark theme. The fast-paced combat is spiced up with a variety of unique items and weapons found throughout the procedurally generated world. It has elements of the Binding of Isaac's room by room then floor by floor style, and with Nuclear Throne's twin stick controls and focus on weapons and ammo."
+    },
+    "derclou": {
+        "title": "Der Clou!",
+        "desc": "A burglary simulation game originally created by neo Software Produktions GmbH."
+    },
+    "derelict": {
+        "title": "Derelict",
+        "desc": "The Derelict is a scifi platformer developed by Programmancer for the GBJam5. Navigate the abandoned derelict spacecraft to restore power and stop the evil robot AI, the Master Circuit!"
+    },
+    "descent": {
+        "title": "Descent",
+        "desc": "Play as a mercenary sent into planetary mines to destroy them before a computer virus spreads! You'll fly through 3D mazes in search of keycards to gain access to each level's reactor--which, once destroyed, will begin a self-destruct! Make sure you know where the exit hatch is! It will only open when the reactor is destroyed. Oh, and watch out for those virus-infected robots. They'll shoot at you.\n\nIncludes shareware/demo files. See instructions to use full version."
+    },
+    "descent2": {
+        "title": "Descent II",
+        "desc": "Return as a mercenary sent into deep space mines to destroy them before a computer virus spreads! You'll fly through 3D mazes in search of keycards to gain access to each level's reactor--which, once destroyed, will begin a self-destruct! Make sure you know where the exit hatch is! It will only open when the reactor is destroyed. Oh, and watch out for those virus-infected robots. They'll shoot at you.\n\nIncludes shareware/demo files. See instructions to use full version."
+    },
+    "descent3": {
+        "title": "Descent III",
+        "desc": "Play the exciting final installment in the Descent trilogy! Saved by amateur do-gooders, the Material Defender sets out to stop the robot virus and Dravis' evil plans once and for all! Pilot through 3D space, navigating through familiar indoor mines and outdoor open space terrain. It's a big universe, but fortunately they threw in a guidebot."
+    },
+    "destructivator": {
+        "title": "Destructivator",
+        "desc": "Destructivator is a retro styled platform shooter for the gamer that enjoys a challenge - 20 levels of fast and furious arcade action. Blast your way to Zallagor's lair to rid the world of this evil monster, blah blah blah etc...\n\nBasically just shoot all the bad guys."
+    },
+    "destructivator2": {
+        "title": "Destructivator 2",
+        "desc": "A platform shooter that brings 90's gaming smashing into your face! Blast and insta-melee your way through hordes of alien soldiers, robots, bosses and loads more. Fight on foot, in a fighter or in a bomber. Take on bosses and ensure that the alien menace won't threaten Earth ever again!"
+    },
+    "devbootleg": {
+        "title": "DEVOLVER Bootleg",
+        "desc": "Devolver Bootleg contains 8 original rip offs of Devolver games."
+    },
+    "devilspire": {
+        "title": "Devil Spire",
+        "desc": "Devil Spire is a hardcore first-person pseudo-3D roguelite action RPG dungeon crawler stylized after retro PC games, developed by a guy and his bros while locked in quarantine. Inspired by classics like King's Field and Heretic.\n"
+    },
+    "devilutionx": {
+        "title": "DevilutionX",
+        "desc": "DevilutionX is a source port of Diablo from https://github.com/diasurgical/devilutionX."
+    },
+    "dfencervstheorb": {
+        "title": "D-FENCER VS THE ORB",
+        "desc": "D-FENCER VS THE ORB is a short, experimental STG (shmup)"
+    },
+    "diceheck": {
+        "title": "Diceheck",
+        "desc": "TIME TO GO TO DICEHECK\nWHO KNOWS WHAT YOU'LL ROLL"
+    },
+    "diceydungeons": {
+        "title": "Dicey Dungeons",
+        "desc": "Become a giant walking dice and battle to the end of an ever-changing dungeon! Can you escape the cruel whims of Lady Luck?\n\nIn this fast-paced deckbuilding roguelike from Terry Cavanagh, Chipzel, and Marlowe Dobbe, you'll fight monsters, find better loot, and level up your heroes as you work together to take down the Goddess of Fortune, Lady Luck herself. Balance your carefully planned strategies against the unknown of a dice roll."
+    },
+    "digger": {
+        "title": "Digger",
+        "desc": "Digger port based on the DOS version (remastered)"
+    },
+    "dijeweled": {
+        "title": "Dijeweled Remastered",
+        "desc": "Dijeweled Remastered is a fan-made recreation of the Bejeweled series by LDinos. It brings back match-3 modes such as Classic, Zen, Blitz, Twist and Quests, and adds new gems, new modes and multiplayer."
+    },
+    "dinolove2d": {
+        "title": "Dino Love2D",
+        "desc": "A remake of google dino in love2d"
+    },
+    "dinothawr": {
+        "title": "Dinothawr",
+        "desc": "Dinothawr is a block pushing puzzle game on slippery surfaces."
+    },
+    "disccreatures": {
+        "title": "Disc Creatures",
+        "desc": "Humans live alongside creatures, each with different personalities, abilities, and moral codes. The invention of the DiscKid has changed life for everyone. Humans can copy creatures and use their power to help others and solve mysteries around the world."
+    },
+    "discroom": {
+        "title": "Disc Room",
+        "desc": "Are you ready to get sliced in half? The year is 2089 and a giant disc has appeared in orbit of Jupiter. Step into the oversized space suit of a brave scientist and explore this sprawling intergalactic slaughterhouse.\nExplore the expansive orbiting disc ship, moving room to room surviving and completing increasingly complex goals set forth. Use unlocked abilities to outmaneuver dozens of different disc types while solving mysterious puzzles.\nAnd remember: what kills you only makes you stronger."
+    },
+    "divercity": {
+        "title": "DiverCity",
+        "desc": "DiverCity is an extended version of MicropolisJ, the open source Java edition of the classic city builder Micropolis. It adds A* traffic simulation, schools, universities with a research tree, museums, city halls, wind and solar power, big roads and train stations, and more realistic pollution spreading."
+    },
+    "diverdown": {
+        "title": "Diver Down",
+        "desc": "Diver Down is a stealth-platformer. Avoid the lights on 20 different stages using your mysterious Diver Down ability, that allows you to dive onto solids! ."
+    },
+    "dmomd": {
+        "title": "DMOMD - Decent Magician Of the Moldy Dungeon",
+        "desc": "A roguelike RPG written in Common Lisp: explore procedurally generated dungeons as a magician, with turn-based movement and spell-driven turn-based battles against slimes, rats, zombies and demons."
+    },
+    "dndg": {
+        "title": "Dungeons & Degenerate Gamblers",
+        "desc": "Battle your way through a seedy tavern filled with gambling addicted townspeople in this Blackjack Roguelike Adventure. From aces and face cards to tarot cards, business cards and more, create your unique deck to beat the house."
+    },
+    "doddgoestothemuseum": {
+        "title": "Dodd Goes to the Museum",
+        "desc": "Explore Dodd's local museum in this short, casual and relaxing adventure! Visit various exhibits within the museum's four wings and talk to various characters along the way!"
+    },
+    "dodgindiamonds2d": {
+        "title": "Dodgin Diamonds 2D",
+        "desc": "This is a little shoot’em up arcade game for one or two players. It aims to be an ‘old school’ arcade game with low resolution graphics, top-down scroll action, energy based gameplay and different weapons with several levels of power."
+    },
+    "dokimon": {
+        "title": "Dokimon: Quest",
+        "desc": "Dokimon: Quest is a game where you capture monsters to battle alongside and push through the dangerous open world. In advances to uncover the the mystery about your missing friend, you must become stronger, allowing you to venture on into increasingly dangerous areas. Battle against fellow Dokimon battlers who are also on the quest to get stronger, and take down evil corporations that stand in your way and disrupt the peace."
+    },
+    "domeromantik": {
+        "title": "Dome Romantik",
+        "desc": "Dig your way through to the core of the planet. Mine minerals, bring them back to your dome and install upgrades just in time to defend from hostile lifeforms."
+    },
+    "donottakethiscathome": {
+        "title": "Do NOT Take This Cat Home",
+        "desc": "WARNING: This game is not suitable for children or the easily disturbed. It includes depictions of horror elements, human/animal violence and death, abuse/abusive relationship(s), disturbing images, loud noises, flashing images/lights and more. \n\n\nImagine it’s your day off, and the dreary weather only adds to your gloom. Your curiosity gets the better of you as you follow a mysterious, distant call to a dark and lonely alley. There, in a cardboard box, sits an irresistibly cute cat. What will you do next?"
+    },
+    "donthide": {
+        "title": "Don't Hide",
+        "desc": "Trapped in a maze with a beast, you must find five keys and their door to escape. The monster can only smell and hear you, but as long as it hasn't fully caught your scent, you can move freely."
+    },
+    "donut.dodo": {
+        "title": "Donut Dodo",
+        "desc": "If a long lost arcade game from 1983 resurfaced today, it would be Donut Dodo -- a classic 2D platformer from the golden era, tough as nails and challenging for the whole family! Ready to top the high score table?"
+    },
+    "doom2d": {
+        "title": "Doom 2D",
+        "desc": "Doom 2D is a fan-made DOS-based freeware side-scrolling video game released by Prikol Software in August 1996. It is based upon Doom, similar to Doom 2D - Knee deep in the dead. Doom 2D is essentially the original Doom translated into a two-dimensional arcade or console-like shooter, comparable to the original Duke Nukem. The player resumes their role as Doomguy, who must do battle with various hell-spawn."
+    },
+    "doom2rpg": {
+        "title": "Doom II RPG",
+        "desc": "DOOM II RPG is a follow-up in the style of the Wolfenstein RPG, chronologically set before the events in DOOM RPG. Thanks to secret experiments, the various UAC Bases on Mars, the Moon, Earth and wherever else the cooperation has set foot have experienced incidents involving demons. A team of soldiers including a scientist are sent to Tycho Station on the Moon to investigate."
+    },
+    "doom3": {
+        "title": "Doom 3",
+        "desc": "Doom 3 is a 2004 survival horror first-person shooter video game developed by id Software and published by Activision."
+    },
+    "doomengines": {
+        "title": "Doom Engines",
+        "desc": "Doom engines! A Love2D launcher makes selecting games and mods easy. See the readme for instructions and details.\n\nIncludes shareware demo files and freedoom."
+    },
+    "doomies3": {
+        "title": "Doomies: Bloody Fur",
+        "desc": "Doomies: Bloody Fur is a third entry in an intense, super gory game series about killing mutant animals and overcoming your previous hi-score!"
+    },
+    "doomrl": {
+        "title": "DoomRL",
+        "desc": "DRL (D**m, the Roguelike) is a fast and furious coffee-break Roguelike game, that is heavily inspired by the popular FPS game Doom by ID Software."
+    },
+    "doomrpg": {
+        "title": "Doom RPG",
+        "desc": "Doom RPG is a mobile phone game developed by Fountainhead Entertainment . It combines the Doom first-person shooter franchise with role-playing video game elements. The storyline incorporates many similar events of Doom 3, but involves different characters than those in the third game."
+    },
+    "doukutsu-rs": {
+        "title": "Doukutsu-rs",
+        "desc": "Arguably the most well-known indie game of all time, Cave Story (Doukutsu Monogatari) features a completely original storyline wrapped with personality, mystery and hours of fast-paced fun.\n\nThis port is a build of doukutsu-rs, a fully playable re-implementation of the Cave Story engine written in Rust. You can play the original freeware game (bundled with the port), or Cave Story+ which has enhanced graphics, sound, challenges and co-op play."
+    },
+    "downwell": {
+        "title": "Downwell",
+        "desc": "Downwell is a curious game about a young person venturing down a well in search of untold treasures with only his Gunboots for protection. Make your way further and further down into the darkness filled with nasty creatures and mysterious secrets to collect the spectacular red gems scattered about the rocks. Step into precariously placed shops and buy some helpful items or level up between levels to battle well-dwelling monsters and uncover hidden caves filled with riches and relics. No two trips down the well are ever the same!"
+    },
+    "draco": {
+        "title": "Draco and the Seven Scales",
+        "desc": "Set sail on a voyage full of pirates, dark magic, and the thrill of discovery! Draco and the Seven Scales is a retro-inspired adventure that harkens back to an age of top down dungeon crawlers and lovable, crunchy pixel art."
+    },
+    "draculatower": {
+        "title": "Dracula's Tower",
+        "desc": "Dracula is back from the dead again, and this time he brought a really tall tower!\n\nJump over rolling skulls, whip candles and throw axes through 6 levels of extremely brutal platforming as you climb both ladders and the highscore table."
+    },
+    "dragondragonfirefire": {
+        "title": "Dragon Dragon Fire Fire",
+        "desc": "Play as a dragon and spit fire in this classic arcade platformer, creatively titled \"Dragon Dragon Fire Fire\"! Relive the charm of late-80s arcade games as you blast through destructible stages, incinerate your enemies, and chase the high score.\n\n"
+    },
+    "dragonvshunters": {
+        "title": "Dragon vs Hunters",
+        "desc": "Defend your nest, burn your enemies, and rule the skies!\nDragon vs Hunters is a fast-paced, retro-style action game where you play as a mighty dragon trying to protect its precious eggs from waves of relentless hunters."
+    },
+    "drally": {
+        "title": "dRally",
+        "desc": "Death Rally is a vehicular combat racing video game developed by Remedy Entertainment, published by Apogee Software and distributed by GT Interactive."
+    },
+    "drbloodshot": {
+        "title": "Dr. Bloodshot ",
+        "desc": "Dr. Bloodshot is a short survival horror game. It's set in an old mansion filled with monsters that the player has to avoid (either by running away or by hiding in cabinets). The objective is to reach the well secured laboratory of Dr. Bloodshot, which can be done by sabotaging various power stations across the mansion."
+    },
+    "dreamchess": {
+        "title": "DreamChess",
+        "desc": "Open source 3D chess game with a freely rotatable board and its own xboard-compatible Dreamer engine."
+    },
+    "driftsurvivor": {
+        "title": "Drift Survivor",
+        "desc": "Paying Tribute to Classic Arcade Shooting Games. Drift Survivor is an addictive and fast-paced arcade shooting game that combines \"drifting\" with a \"bullet hell\" gameplay style!  \n:Note: Use Start to resume the game from the pause menu!"
+    },
+    "drilbertiidiggeredoo": {
+        "title": "Drilbert II Diggeredoo",
+        "desc": "Drilbert the Drill Boy is back! Help Drilbert fulfill his dream of drilling as deep as he can! A little puzzle game where you dig + push. Dig Deep; collect loot; get out."
+    },
+    "drinkndrive": {
+        "title": "Drink'n'Drive",
+        "desc": "A vertical arcade racing game where your vehicle is out of control. You must refrain from crashing into oncoming cars and see how many you can dodge."
+    },
+    "drivenout": {
+        "title": "Driven Out",
+        "desc": "Beautiful 16 bit retro art style with fluid animations and deliberate combat. Read the enemy and act accordingly in this seamless world without any load screens."
+    },
+    "droid7": {
+        "title": "DROID7",
+        "desc": "Jump your way up on a generated tower while a laser beam chases you from below. The higher you go, the faster it gets, and it isn't long before disappearing (and reappearing) platforms and spikes are introduced to make your life harder."
+    },
+    "ducklingsmaze": {
+        "title": "Ducklings Maze",
+        "desc": "Embark on a feathered adventure in Ducklings Maze, where you play as a courageous duck on a mission to rescue your adorable ducklings and lead them safely back home through a challenging maze. Inspired by the fairy tale \"Den grimme aelling\" by Hans Christian Andersen, the game is a medium/high difficulty maze with all the elements that an 80s arcade game requires."
+    },
+    "dudelingsarcadesportsball": {
+        "title": "Dudelings: Arcade Sportsball",
+        "desc": "A video game that crosses the tried-and-true gameplay of Pong with the competitive frenzy of foosball. Billed as the world's first 'sportslike', tongue firmly planted in cheek."
+    },
+    "duelingdragons": {
+        "title": "Dueling Dragons",
+        "desc": "In its search for power, humanity dug too deep. Cracking open the earth above an ancient nuclear waste tomb, radiation spread throughout the world, warped by centuries of rotting. Sorcerers and dragons were created by the radiation's twisted power, and soon dragon riders took to the skies and began terrorizing the planet.\n\nYou are an errant dragon rider on a quest to find and defeat the legendary Dragon Lord. Time your attacks well, gather new spells, and soar through the skies atop your dragon."
+    },
+    "duke.nukem.3d": {
+        "title": "Duke Nukem 3D",
+        "desc": "Duke Nukem 3D using the rednukem build open source port by Alexey Khokholov."
+    },
+    "duke3dawo": {
+        "title": "Duke Nukem 3D - Alien World Order",
+        "desc": "Duke Nukem 3D - Alien World Order is the fifth episode of Duke Nukem 3D. The fifth episode was added to the game as part of the 20th Anniversary Edition and contains eight levels, including one secret level. Levels in this episode are based in cities from around the world, including Amsterdam, Moscow, London, Giza, Paris, San Francisco, Hollywood, and Rome. The final boss is the Cycloid Incinerator."
+    },
+    "dum2": {
+        "title": "DüM 2 Heck on Earf",
+        "desc": "A Doom inspired arcade style shooter, made in 1 month for the Awful Summer Jam 2017."
+    },
+    "dumbasssmartass": {
+        "title": "Dumbass Smartass",
+        "desc": "Dumbass/smartass is a short pixel-art point & click adventure made for the $108 Adventure Game Challenge. It's a surreal, somewhat existential story about language barriers, holograms, and cognitive bias.\n"
+    },
+    "dumpyandbumpy": {
+        "title": "Dumpy & Bumpy",
+        "desc": "Experience a clever take on retro Japanese puzzle games. Bite, blow up, and break through 80 charming but challenging levels. Crack each level's code and crush the evil Ghostlord. Be sure to make haste, though, or the Ghost minions will make waste ... of you!"
+    },
+    "dunelegacy": {
+        "title": "Dune Legacy",
+        "desc": "Dune II: The Building of a Dynasty (aka Dune II: Battle for Arrakis) is the first-ever real-time strategy game. The player takes the role of the commander of one of the three interplanetary houses, the Atreides, the Harkonnen or the Ordos, with the objective of wresting control of Arrakis from the other two houses. This port is a build of Dune Legacy, which is an effort by a handful of developers to revitalize the game. It is as similar as possible to the original gameplay but integrates modern UI features like selecting multiple units."
+    },
+    "dungeonantiqua": {
+        "title": "Dungeon Antiqua",
+        "desc": "Dungeon Antiqua is a simple RPG inspired by the Wizardry and Final Fantasy games of the 1980s and 1990s, in which players traverse dungeons by repeatedly exploring and developing their characters."
+    },
+    "dungeonantiqua2": {
+        "title": "Dungeon Antiqua 2",
+        "desc": "Dungeon Antiqua 2 is a 2D dungeon hack-and-slash RPG featuring SNES-style pixel art and sound.\nA retro-flavored adventure awaits you, blending strategic exploration with a highly flexible character building system."
+    },
+    "dungeoncrawlstonesoup": {
+        "title": "Dungeon Crawl Stone Soup",
+        "desc": "Dungeon Crawl Stone Soup is a game of dungeon exploration, combat and magic, involving characters of diverse skills, worshipping deities of great power and caprice. To win, you'll need to be a master of tactics and strategy, and prevail against overwhelming odds."
+    },
+    "dungeondeck": {
+        "title": "Dungeon Deck",
+        "desc": "Explore a dungeon in the form of a deck of cards! Collect rare items, build your own deck, and defeat the dungeon in this cozy card-based roguelike!"
+    },
+    "dungeoninabottle": {
+        "title": "Dungeon in a Bottle",
+        "desc": "Dungeon in a Bottle is a precision platformer about choosing the right kind of jump. The acrobatic thief, Reya, has gotten himself trapped in a magic bottle, and now he must use every jump at his disposal to escape the treacherous dungeon within! Hopefully he'll grab some treasure while he's at it."
+    },
+    "dungeonrush": {
+        "title": "DungeonRush",
+        "desc": "A opensource game inspired by Snake, written in pure C with SDL"
+    },
+    "dungeonsouls": {
+        "title": "Dungeon Souls",
+        "desc": "Dungeon Souls is an action-adventure roguelike dungeon crawler which draws heavy inspiration from Nuclear Throne, Risk of Rain, and Overture. Explore vast procedurally generated dungeons, collect loot, and slay hordes of challenging enemies!"
+    },
+    "dustaet": {
+        "title": "Dust - an Elysian Tail",
+        "desc": "Immerse yourself in a gorgeous hand-painted world on a search for your true identity. As the mysterious warrior, Dust, your action-packed journey will take you from peaceful glades to snowy mountaintops and beyond."
+    },
+    "dustracing2d": {
+        "title": "Dust Racing 2D",
+        "desc": "Traditional top-down 2D car racing game with a track editor."
+    },
+    "dynamate_playdate": {
+        "title": "Dynamate Playdate",
+        "desc": "Dynamate is a puzzle game where the aim of the game, in any level, is to clear the level of the numbered / colored pieces. Pieces can be removed in a predefined way by moving another piece into them. There are also pieces affecting the currently moving piece. This is a port of the Playdate Version which was based on the gp2x version of the game."
+    },
+    "eatgirl": {
+        "title": "EAT GIRL",
+        "desc": "EAT GIRL is a surreal top-down action game about moving quickly and efficiently through tight corridors while eating dots. Explore an interconnected world of more than 30 levels, meet creatures who may or may not be docile, and take in an atmosphere that is by turns meditative and unsettling, with every level scored by its own blend of ambient music."
+    },
+    "echo_chamber": {
+        "title": "Echo Chamber",
+        "desc": "Wizard roguelike\nTraverse a dungeon and add a new spell each time you clear a floor.\n\nYour spells cycle in a loop."
+    },
+    "edna": {
+        "title": "Edna - Out of Sight",
+        "desc": "Play as Edna and make your way through a castle by possessing statues within your line of sight. Solve puzzles by manipulating doors, switches, and mirrors."
+    },
+    "eity": {
+        "title": "Eity",
+        "desc": "Eity is a rhythm game with cool music."
+    },
+    "elecdude": {
+        "title": "Elec Dude",
+        "desc": "\"Dr. Darkglass\" wants to Conquer the World, so he stole all the Energy supplies to create his Evil Robots. There is only one benign and that is \"Elec Dude\", he is the last Hope to save Mankind.\nThis Game is about collecting all the Energy per Level and there by getting to the next Level. But be careful not to collide with Enemy Robots.\n\nNote: Only works with the steam version for now!"
+    },
+    "elechead": {
+        "title": "ElecHead",
+        "desc": "In a world enshrouded by darkness, deep inside a factory, the light of hope still shines. ElecHead has you play as Elec, a small robot on a mission to bring light back to the world. When Elec touches walls, floors, platforms, switches, and more, he makes electricity run through them, activating them. He can also detach and throw his head to trigger things remotely, but be careful: if he doesn't get his head back within ten seconds, he will shut down. Elec will have to use his head, literally and figuratively, to find a way out of this trap-ridden facility."
+    },
+    "elsewhereinthenight": {
+        "title": "Elsewhere in the Night",
+        "desc": "A 2D psychic noir point-and-click adventure where you play as Lady Tick Tock, a detective who speaks to the dead to solve a string of murders in a dystopian city. With EGA-inspired pixel art and a narrative-focused design free of arcade sequences or dead ends, the game offers a gripping story you can explore at your own pace."
+    },
+    "emojimerge": {
+        "title": "Emoji Merge",
+        "desc": "Suika Game clone about merging emojis."
+    },
+    "endacopia": {
+        "title": "Endacopia",
+        "desc": "Endacopia is an unusual point-and-click puzzle adventure game. Help a boy named Mellow navigate a surreal, whimsical, and unsettling world filled with strange characters and creative puzzles."
+    }
+}

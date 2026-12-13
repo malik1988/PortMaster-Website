@@ -1,0 +1,386 @@
+{
+    "ftl": {
+        "title": "FTL: Faster Than Light",
+        "desc": "Command a spaceship and its crew on a run across a galaxy at war: manage power, crew and weapons in real-time combat you can pause at any moment, and make it to the Federation fleet before the Rebels catch you. Gamepad and touch support is provided by FTLHELM, a custom control layer. See the in-game help for controls."
+    },
+    "fullmoonrush": {
+        "title": "Full Moon Rush",
+        "desc": "Take on a howling challenge in Full Moon Rush! This classic shoot 'em up is a bullet hell masterpiece with a boss rush twist. With 15 epic battles and old-school graphics, you'll need expert shooting skills to survive. Customizable health and Assist Mode make it accessible to all."
+    },
+    "fungusreaper": {
+        "title": "Fungus Reaper",
+        "desc": "An 'eerie' turn-based tower defense roguelite! Tons of different mushlings to collect for customizing each run to your playstyle. Turn-based action with a twist! The clock is always ticking ... take too long and the beasts will move before you!"
+    },
+    "galaxychampionstv": {
+        "title": "Galaxy Champions TV",
+        "desc": "A super-intense, top-down, closed-arena shooter game inspired by the classic arcade game Smash TV. Get powerful weapons and power-ups, kill huge amounts of enemies, level up, unlock upgrades, and beat all the bosses to become the champion of the most violent TV show of all time!"
+    },
+    "galaxyforcesv2": {
+        "title": "Galaxy Forces 2",
+        "desc": "A great multiplayer game brought to you by [Ronnie Hedlund](https://sourceforge.net/u/rh_galaxy/profile/). The source code is available [here.](https://sourceforge.net/p/galaxyv2/code/HEAD/tree/)\n\nA 2D multiplayer space shooter, inspired by the Amiga classic Gravity Force. Play race, mission or dogfight. Single player, with friends or against AI. There are 50+ levels and a map-editor included.\n\nGlobal hi-score and achievements with replays on the website."
+    },
+    "gardenstory": {
+        "title": "Garden Story",
+        "desc": "Embark on a wholesome adventure to save The Grove! Forage resources, combat the invasive Rot, and restore the community. Relax and enjoy the fruits of your labor in this charming action-RPG starring a grape."
+    },
+    "gatoroboto": {
+        "title": "Gato Roboto",
+        "desc": "Pounce inside of your cozy armored mech and set off on a dangerous trek through an alien underworld full of irritable creatures and treacherous obstacles in a valiant effort to save your stranded captain and his crashed spaceship."
+    },
+    "gaugeofrage": {
+        "title": "Gauge Of Rage",
+        "desc": "Gauge Of Rage is a frantic and gory arcade style top down shooter that challenges you to build up and unleash your rage against a never ending onslaught of undead!"
+    },
+    "gaurodan": {
+        "title": "Gaurodan",
+        "desc": "The legend of Gaurodan, the bird of thunder and his fight against Guayota, the fire beast was forgotten centuries ago. But today, Guayota's egg has been discovered inside Mount Teide. Now it's a matter of time before Gaurodan returns from the skies to combat his ancient enemy and punish humans for bringing it back."
+    },
+    "gbrober": {
+        "title": "GB Rober",
+        "desc": "GB Rober is a fast-paced, expressive 2D action platformer. Shoot, jump and dash your way through stages full of deadly robots and even deadlier traps. Defeat your bosses, take their weapons and use them against your enemies."
+    },
+    "gcrash": {
+        "title": "Geometry Crash",
+        "desc": "Final fan-game to Geometry Dash."
+    },
+    "geminiarms": {
+        "title": "GeminiArms",
+        "desc": "GeminiArms is a side scrolling 2D shoot'em up with a twinstick twist. Get inside the ultimate weapon, GEMINI ARMS, and save the world from the Federal force deadly laser weapon."
+    },
+    "gemrb": {
+        "title": "GemRB",
+        "desc": "GemRB (Game Engine Made with preRendered Background) is a portable open-source reimplementation of the Infinity Engine that underpinned Baldur's Gate, Icewind Dale and Planescape: Torment."
+    },
+    "geometrystrike": {
+        "title": "Geometry Strike",
+        "desc": "A roguelite about not letting the invaders cross the bottom of the screen! After a set amount of points, your ship levels up and you get to choose a stat change option. Some of them are good, some aren't. Sometimes you'll have to choose the lesser of two evils."
+    },
+    "ghostris": {
+        "title": "Ghostris",
+        "desc": "Ghostris is a puzzle game where the blocks you place down are haunted and will do stuff behind your back as you try to clear lines. You need to think not just about how to match up blocks, but also how to deal with the blocks' movement patterns, and react to ghosts showing up to interfere with your puzzling. Can you survive the Ghostris?"
+    },
+    "ghosttrap": {
+        "title": "Ghost Trap",
+        "desc": "You've died and landed in purgatory, your options? Unending suffering or finding a way back to your world. GHOST TRAP is a free-to-play indie platformer created by a solo student developer."
+    },
+    "gigalomania": {
+        "title": "Gigalomania",
+        "desc": "Gigalomania is an open source 2D Real Time Strategy god game."
+    },
+    "glassmoon": {
+        "title": "Glass Moon",
+        "desc": "Too much stress will turn your dream into an unstable bullet hell. A short but challenging cute 'em up."
+    },
+    "glob2": {
+        "title": "Globulation 2",
+        "desc": "A real-time strategy game where you set goals for your colonists to achieve, rather than micromanaging each unit individually."
+    },
+    "globeba": {
+        "title": "Globeba",
+        "desc": "Your magic tome has been stolen by the weather wizard Ogro! Use your summoning magic to plant helpful tubers and mandrakes to make your way through three handcrafted dungeons. Overcome foe after foe to retrieve what is rightfully yours and reunite with your floral friends!"
+    },
+    "gloom": {
+        "title": "Gloom",
+        "desc": "Afflicted by severe amnesia, you drift deep into the Common Dream. You know that deliverance lies within the lost pages of the Necronomicon and in the enigmatic Abyss deep within the Dream. To reach these, however, you must fight through hordes of insane dreamers and eldritch beings, as well as discover your past and the occult history of the Common Dream."
+    },
+    "gloomreducer": {
+        "title": "Gloom Reducer",
+        "desc": "A short, wandering dilemma game in the style of Beat the Art Breaker, but with a classic overhead action approach. Features two possible endings and contains discomforting imagery."
+    },
+    "gmu.music.player": {
+        "title": "Gmu Music Player",
+        "desc": "Gmu is an open source music player for portable gaming consoles and handhelds."
+    },
+    "gnurobbo": {
+        "title": "GNU Robbo",
+        "desc": "GNU Robbo is a free open source reimplementation of game designed by Janusz Pelc and published by LK Avalon in 1989 for the Atari XL/XE computers."
+    },
+    "goblindungeoneer": {
+        "title": "Goblin Dungeoneer",
+        "desc": "Prepare for \"hell in video game form\"! Goblin Dungeoneer is a tough as nails platforming game developed by CrackedGhostGames. Traverse through 50 unique levels, leap over dangerous spike pits, dodge dangerous arrow traps, and much more! Enter the dungeon to save your starving goblin tribe!\nYou are going to die... A lot... What kind of dungeon would this be if it wasn't dangerous? Good luck."
+    },
+    "godofthunder": {
+        "title": "God of Thunder",
+        "desc": "Play Thor in three episodes of top-down action and puzzles. Throw your returning hammer, collect magical items, and challenge Loki's allies in a native source port."
+    },
+    "godstone": {
+        "title": "Godstone",
+        "desc": "Wield magic and weaponry in this roguelike dungeoncrawler, forge powerful builds and explore a story that evolves based on your actions. The end goal: Claim the Godstone before those who would use it to destroy your kind."
+    },
+    "goinghomerevisited": {
+        "title": "Going Home Revisited",
+        "desc": "Going Home Revisited is an atmospheric, narrative-driven game where players explore a beautifully rendered, nostalgic world. As you journey through the protagonist's memories, uncovering personal stories and hidden secrets, you'll be immersed in a poignant tale of reflection and discovery. With its evocative visuals and compelling storytelling, it offers a deeply emotional gaming experience."
+    },
+    "goldenhornet": {
+        "title": "Golden Hornet",
+        "desc": "Golden Hornet is a retro style twin-stick shooter. Become a pilot of the multipurpose helicopter 'Golden Hornet' — rescue hostages and destroy enemy outposts."
+    },
+    "goldenwarden": {
+        "title": "Golden Warden",
+        "desc": "A rogue-like battle game with easy controls. Pick a card each turn, get upgrades, collect gold to strengthen your weapons, take down (or avoid) enemies as you aim for the dungeon depths and attempt to claim the treasure that Golden Warden is said to guard."
+    },
+    "goldminer": {
+        "title": "Gold Miner",
+        "desc": "In this timeless adventure, you'll seek to collect gold, stones, and minerals to reach your daily goal and amass wealth beyond your wildest dreams."
+    },
+    "goliathdepot": {
+        "title": "Goliath Depot",
+        "desc": "Goliath Depot is a door-slamming 2D arcade game taken straight from the early 80's. Close all doors, kick the enemies and speedrun your way through 40 unique levels. Are you good enough to lift the curse of the Goliath Depot? "
+    },
+    "gonefishing": {
+        "title": "Gone Fishing",
+        "desc": "A quiet pixel-art fishing game. Row or motor across five places, from an autumn lake to the Columbia River under Mt. Hood, and cast with real physics to put your lure where the fish swim. 42 fish with their own fights, five legends, ten lures, bobbers, trolling, day and night, weather, goals, gear upgrades, three save slots, a customizable angler and a dog or cat for company."
+    },
+    "googledinowithagun": {
+        "title": "GoogleDinoWithAGun",
+        "desc": "Your familiar dino game, this time with a gun."
+    },
+    "gooptygoo": {
+        "title": "Goopty Goo",
+        "desc": "A game inspired by *The Floor is Lava* and squishing enemies in Mario games. After you stomp the first goo square in each room, you can't touch the floor until you have squished all the goo in that level."
+    },
+    "gotchagun": {
+        "title": "Gotcha Gun",
+        "desc": "A 2nd place Winner in the itch.io, Bullet Hell Jam 5! Blast through the mechanical authorities and rob them while you're at it! Watch out! The more you steal, the stronger your enemies become!"
+    },
+    "grafx2": {
+        "title": "Grafx2",
+        "desc": "GrafX2 is a bitmap paint program inspired by the Amiga programs ​Deluxe Paint and Brilliance. Specialized in 256-color drawing, it includes a very large number of tools and effects that make it particularly suitable for pixel art, game graphics, and generally any detailed graphics painted with a mouse."
+    },
+    "gravityblocks": {
+        "title": "Gravity Blocks",
+        "desc": "A simple game made in 7 hours for Ludum Dare 51. Collect coins and don't get smashed by the gravity blocks. Gravity changes every 10 seconds!"
+    },
+    "gravitycircuit": {
+        "title": "Gravity Circuit",
+        "desc": "Gravity Circuit - a flashy action packed 2d platformer in the spirit of console classics."
+    },
+    "gravitydefied": {
+        "title": "Gravity Defied",
+        "desc": "Gravity Defied is an iconic trial racing mobile game. It was originally developed by Codebrew Software in 2004 for the J2ME platform."
+    },
+    "gravitystorm": {
+        "title": "Gravity Storm - First Mission",
+        "desc": "Break the laws of physics, dash and shoot your way through levels full of hazards and machines gone rogue. In this retro game, you control Project Gravity Storm, an advanced machine able to control gravity itself; however, the mother computer will not make things easy for you."
+    },
+    "gravwell": {
+        "title": "Gravwell",
+        "desc": "Gravwell is a neon top down extraction shooter. Survive the hordes of enemies to reap the rewards. Banked haul buys permanent upgrades and passage to harder systems."
+    },
+    "grazecountergm": {
+        "title": "Graze Counter GM",
+        "desc": "A refreshing and highly re-playable bullet hell style shooter that WANTS you to play dangerously! Ride the razor's edge of life and death in this high-risk high-reward danger oriented arcade style shooting game."
+    },
+    "grelox": {
+        "title": "Grelox",
+        "desc": "Famed galactic troubleshooter Grelox is out on a contract to the distant planet of Aeon. There have been rumours that the crime boss, Lady Mandrill, has been tunnelling into the planet in search of something ancient and dangerous. Spurred on by a desire for justice and a very large payout, Grelox guns her engines and lands on the planet to explore..."
+    },
+    "grielsquest": {
+        "title": "Griel's Quest for the Sangraal",
+        "desc": "\"Griel's Quest for the Sangraal\" is a game released for MSX2 systems\nin the year 1990 (only on Japan). In 2005 was ported to MSX1 systems\nby Karoshi Corp.\n\nThis version is a port of MSX1 version of the game to the GNU/Linux\nsystems. Featuring all the levels, objects and enemies. The program\nis written in C language with the help of SDL 1.2 libraries."
+    },
+    "grimdungeon": {
+        "title": "Grim Dungeon",
+        "desc": "Grim Dungeon is a vertical slice of a JRPG project, made with Godot.\nCrawl through the dungeon and defeat the final boss by using your abilities intelligently."
+    },
+    "grimstorm": {
+        "title": "Grimstorm",
+        "desc": "A place of terror and evil, spreading its foul corruption across the Kingdom. With it's malevolent ruler causing chaos and despair, it's time he met his demise. That's where you come in, heroic adventurer. Blessed with the gift to come back from death, it's up to you to storm the castle!"
+    },
+    "grizzland": {
+        "title": "Grizzland",
+        "desc": "Exploration is King. Swing your sword, jump, slash the Dinos, break the game, shrink and enlarge, jump again, explode and recombine yourself in order to learn more about the Grizzled Planet! "
+    },
+    "growseedpinball": {
+        "title": "Grow,Seed!Pinball",
+        "desc": "Sid did not want to fall to the bottom. Help our little Sid friend growing up without getting burried! This is a pinball game developed by kNARF for the Ludum Dare 34 competition."
+    },
+    "gta2": {
+        "title": "Grand Theft Auto 2",
+        "desc": "Grand Theft Auto 2 is a 1999 action-adventure game developed by DMA Design and published by Rockstar Games. It is the sequel to 1997's Grand Theft Auto, and the second main entry in the Grand Theft Auto series"
+    },
+    "gta2#1": {
+        "title": "Grand Theft Auto 2 LAN",
+        "desc": "Grand Theft Auto 2 is a 1999 action-adventure game developed by DMA Design and published by Rockstar Games. It is the sequel to 1997's Grand Theft Auto, and the second main entry in the Grand Theft Auto series."
+    },
+    "gta2#2": {
+        "title": "Grand Theft Auto 2 Online",
+        "desc": "Grand Theft Auto 2 is a 1999 action-adventure game developed by DMA Design and published by Rockstar Games. It is the sequel to 1997's Grand Theft Auto, and the second main entry in the Grand Theft Auto series."
+    },
+    "guacamelee": {
+        "title": "Guacamelee",
+        "desc": "Guacamelee! Gold Edition is a Metroidvania-style action-platformer set in a magical Mexican-inspired world. The game draws its inspiration from traditional Mexican culture and folklore, and features many interesting and unique characters."
+    },
+    "guardiansphere": {
+        "title": "Guardian Sphere",
+        "desc": "A fast-paced shoot 'em up where you spend your own life points as currency to buy upgrades. Strengthen your Guardian and repel waves of invaders in a story of energy-wielding defenders battling an alien threat."
+    },
+    "gumchugirl": {
+        "title": "GUMCHU GIRL",
+        "desc": "Take on the role of Skye, a 10 yr old kid who lives for chewing and pew-pewing in this retro inspired platformer!"
+    },
+    "gumgem": {
+        "title": "Gumgem",
+        "desc": "Venture into a procedurally generated castle, different every time you play. The evil gummy bear has taken the prince prisoner, and you're our only hope!"
+    },
+    "gumgirlgb": {
+        "title": "GUM GIRL Gameboy Edition",
+        "desc": "Use your bubble gum to create temporary platforms to solve puzzles and traverse through the cosmic Starbase. Defeat the treacherous drill in order to save your solar system."
+    },
+    "gungodz": {
+        "title": "GUN GODZ",
+        "desc": "GUN GODZ is a first person shooter about gun, gangster rap and the rich culture of Venus. Players try to escape the jail of a hotel, which is the only building on Venus and is owned by a record-label owner who happens to be the God of Guns."
+    },
+    "gungungun": {
+        "title": "GUNGUNGUN",
+        "desc": "A frantic bullet filled 2D arcade arena shooter with an eye for (gun) details and a penchant for high body counts"
+    },
+    "gunpowder": {
+        "title": "Gunpowder on The Teeth: Arcade",
+        "desc": "Mega hardcore! In this game you will receive damage first, and only then you will locate the enemy. The implementation of military operations in the classic mechanics of platformer."
+    },
+    "gunroar": {
+        "title": "Gunroar",
+        "desc": "Guns, Guns, Guns!\n\n360-degree gunboat shooter, Gunroar."
+    },
+    "gunsandguns": {
+        "title": "Guns and Guns",
+        "desc": "\"Guns and Guns\" is a personal project that originated during the GMTK jam as \"Overgun,\" albeit with a temporary title placeholder. Departing from traditional shooting mechanics, this platformer adventure focuses on puzzle-solving with three distinct guns, each presenting its own set of challenges. Players navigate through intricately designed puzzles, exploring innovative twists on the platformer genre."
+    },
+    "gunslugs": {
+        "title": "Gunslugs",
+        "desc": "Run, jump and shoot through chaotic pixel-art battlefields, smash scenery and rescue characters in this action platformer by Orangepixel."
+    },
+    "gunslugs2": {
+        "title": "Gunslugs 2",
+        "desc": "Run, jump and shoot through chaotic action-platforming missions against the Black Duck Army."
+    },
+    "gunslugs3": {
+        "title": "Gunslugs 3 Rogue Tactics",
+        "desc": "Choose stealth or gunfire as you complete missions through procedurally generated enemy territory."
+    },
+    "gyrobossdx": {
+        "title": "Gyro Boss DX",
+        "desc": "Your home planet is under siege from a band of intergalactic pirates led by the fiendish Gyro Boss! Dodge an endless assault of weapons as you orbit around the boss on a fixed circle, it's not as easy as it looks. Can you secure bragging rights as the best space pilot to bite the dust against the alien menace?"
+    },
+    "habroxia": {
+        "title": "Habroxia",
+        "desc": "Blast your way through a myriad of extra-terrestrial incursions in this arcade-style scrolling shooter! Pilot the ship Habroxia through 15 levels featuring intense boss fights, rescue missions, shifting perspectives, and untold surprises."
+    },
+    "habroxia2": {
+        "title": "Habroxia 2",
+        "desc": "Blast off for a sequel that pushes every facet of 2D shoot'em ups to escape velocity! Habroxia 2 is a non-linear, old-school space shooter with upgrades, boss fights, and even New Game+, all wrapped in a retro package combining pixel graphics, chiptunes, and stellar gameplay."
+    },
+    "hackgrid": {
+        "title": "Hack Grid",
+        "desc": "Hack Grid is a hacking-themed puzzle game and love letter to the retro charm of DOS gaming, both in visuals and audio! Dive back into the 80's and become a hacker!"
+    },
+    "hakopalace": {
+        "title": "Hakopalace",
+        "desc": "A tight boss rush that's challenging without being too brutal. The graphics have a sleek minimalist style with tons of little visual flairs. "
+    },
+    "half-life": {
+        "title": "Half-Life",
+        "desc": "Half-Life is Valve's debut title which blends blends action and adventure with award-winning technology to create a frighteningly realistic world where players must think to survive."
+    },
+    "half-life#1": {
+        "title": "Half-Life: Blue Shift",
+        "desc": "Return to the Black Mesa complex in this additional Half-Life storyline. In this module, you play Barney Calhoun, a security officer working Blue Shift who is present at Black Mesa at the same time as Gordon Freeman.  Your goal is to try to get out of Black Mesa alive as all hell breaks loose and reality is altered around you. \r\n \r\nThis version can be played stand-alone and also includes the Half-Life High Definition Pack that replaces most of the Half-Life/Opposing Force/Blue Shift player and weapon models and textures with updated high-res models and textures."
+    },
+    "half-life#2": {
+        "title": "Half-Life: Opposing Force",
+        "desc": "Return to the Black Mesa Research Facility as one of the military specialists assigned to eliminate Gordon Freeman. Experience an entirely new episode of single player action. Meet fierce alien opponents, and experiment with new weaponry."
+    },
+    "hallowe_en": {
+        "title": "Hallowe'en",
+        "desc": "The player controls a magician that must collect a number of green pumpkins from a series of platforms. The character can move left and right, and can jump over enemies. They are also able to shoot a magical bolt which can erode a hole in the platform's floor blocking enemies. The player must climb up a number of ladders, and must avoid enemies including: spiders, choppers, bolts, skulls, bolts, and duplicators."
+    },
+    "hallowedcandy": {
+        "title": "Hallowed Candy",
+        "desc": "An old-school arcade one-screen point-em-up. Emphasis is on skill and beating your friend's high score within a cute seasonal Halloween setting."
+    },
+    "halloween3d": {
+        "title": "Halloween 3D",
+        "desc": "Halloween 3D is a free and open source game/engine first person shooter where you must battle spooky monsters and collect all the HALLOWEEN letters scattered throughout the levels."
+    },
+    "halloweenforever": {
+        "title": "Halloween Forever",
+        "desc": "Something mysterious is happening in the pumpkin patch this Halloween! You control Pumpkin Man, a humanoid pumpkin thing animated by occult forces on a quest to discover why things are so creepy. And you vomit candy corn."
+    },
+    "hammerwatch": {
+        "title": "Hammerwatch",
+        "desc": "Hammerwatch is a pixel-art hack-and-slash dungeon crawler where you battle through hordes of enemies, solve puzzles, and upgrade your character. It’s got a classic retro vibe, with different character classes, co-op gameplay, and tons of secrets to uncover. Think Gauntlet-style action with modern polish!"
+    },
+    "happyhills": {
+        "title": "The Happyhills Homicide",
+        "desc": "Welcome to Happyhills, the town where you can indulge your deepest desires, make your wildest dreams come true, and slaughter anyone in your path. In this case, all three of these are the same. Play as a stylish 80's style slasher and kill your way through different levels. The game offers 20 completely varied levels, each with an entirely different playstyle and way of killing. Do you like a challenge? Don't worry. The game will increase in difficulty with every level, not every victim is as easy as the other. From a simple sleeping man in his armchair to fighting off a gang of bikers in a bar. And don't think for a minute you can carry out these heinous acts without an ambitious detective on your back."
+    },
+    "happyhills2": {
+        "title": "The Happyhills Homicide 2: Out For Blood",
+        "desc": "He is back. Once again take control of mass serial killer John Wade. Six years later, the infamous Pale Grin resurrects from the grave to terrorize the broken town of Happyhills."
+    },
+    "hargrave": {
+        "title": "Hargrave",
+        "desc": "Hargrave is a retro sci-fi shooter-platformer set in a maze of rooms loaded with obstacles and guarded by strange robots.\n\nRace to destroy the guardians and escape as quickly as possible, or explore the maze to find new powers and challenge the greater guardians that are sealed deep within."
+    },
+    "harmonist": {
+        "title": "Harmonist",
+        "desc": "Harmonist is a stealth coffee-break roguelike game. The game has a heavy focus on tactical positioning, light and noise mechanisms, making use of various terrain types and cones of view for monsters. Aiming for a replayable streamlined experience, the game avoids complex inventory management and character building, relying on items and player adaptability for character progression."
+    },
+    "hatchwell": {
+        "title": "Hatchwell",
+        "desc": "A top-down action RPG set in a day in a town called Hatchwell. Join the townspeople as they prepare for the Hatchwell Festival! A day celebrating the peace brought by a hero’s bravery a hundred years ago.\n"
+    },
+    "hauntedlands": {
+        "title": "Haunted Lands",
+        "desc": "Slay grim cultists, infernal minions, and nightmarish creatures in this dark and bloody retro-inspired action platformer. Uncover secrets, acquire powerful artifacts, and face challenging bosses in the Haunted Lands."
+    },
+    "hauntedlandsburial": {
+        "title": "Haunted Lands Burial Grounds",
+        "desc": "Dark and bloody retro inspired action platformer. Slay the grim cultists, the infernal minions and twisted nightmarish creatures that roam the Haunted Lands."
+    },
+    "hawkisland": {
+        "title": "Hawk Island",
+        "desc": "Hawk Island is a short Metroidvania adventure originally created for the Who Killed HawkZombie? Gamejam, and dedicated to the streamer, HawkZombie. Developed by Lumi and Frostnoble."
+    },
+    "hawkthorne": {
+        "title": "Community: Journey to the Center of Hawkthorne",
+        "desc": "This 2d platformer is based on Community's Digital Estate Planning episode. \n\nA group of warriors are summoned to the kingdom of Hawkthorne™ to take on a quest to recover the fabled \"White Diamond of Discipline\"™ found in the depths of the dark pit of despair known as The Black Cave™."
+    },
+    "heart.of.darkness": {
+        "title": "Heart of Darkness",
+        "desc": "Heart of Darkness using the hode reimplementation of the engine developed by Amazing Studio."
+    },
+    "hebihebi": {
+        "title": "Hebi Hebi",
+        "desc": "Mean Bean Machine meets Snake in a mind-bending puzzle game!"
+    },
+    "heboris-sdl": {
+        "title": "Heboris C7-EX",
+        "desc": "Heboris is a game developed in 2001 by Kenji Hosimoto, aka Hosiken. Many, but not all, of its behaviors bear a resemblance to Tetris The Absolute The Grand Master 2, the latest TGM series game at that point. The game was developed using YaneuraoGameScript 2000 (YGS2K), which is a scripting language and runtime environment created by Urao Yane. \n\n"
+    },
+    "heirloom": {
+        "title": "Heirloom",
+        "desc": "A small 2D platformer. Run, jump and avoid obstacles through 4 challenging levels. Explore a beautiful, hand-crafted pixel world. Meet captivating NPCs and reach the Old Summit to retrieve the family Heirloom."
+    },
+    "hellfire": {
+        "title": "hellFIRE",
+        "desc": "In hellFIRE you play as the BESTEST THIEF EVER TO EXIST. Jump across a dangerous landscape and help him steal all the fire from Hell."
+    },
+    "hellocharlotte": {
+        "title": "Hello Charlotte EP1",
+        "desc": "A surreal RPG Maker adventure following Charlotte and her puppeteer."
+    },
+    "hellstarsquadron": {
+        "title": "HellStar Squadron",
+        "desc": "The year is 207X AD. The galactic government entity known as Paradise is at threat from a terrifying, demonic rebellion! Join the HellStar Squadron on this epic adventure as you dodge wave after wave of bullets, shoot the demons back to hell, and save the galaxy in this fresh, retro-inspired arcade shoot 'em up/bullet hell experience!"
+    },
+    "help.no.brake": {
+        "title": "HELP! NO BRAKE",
+        "desc": "Hey umm, your car won't brake anymore. So better clear all the levels to get it fixed I guess. Game files are already included and ready to go."
+    },
+    "hernamewasfire": {
+        "title": "Her Name Was Fire",
+        "desc": "A tarotpunk twin-stick roguelike where you progressively unlock spells and upgrades to defeat hordes of void creatures. Survive the 5 stages of grief and vanquish the Major Allegories."
+    }
+}

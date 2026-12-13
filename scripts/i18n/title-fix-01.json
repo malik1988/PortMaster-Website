@@ -1,0 +1,374 @@
+{
+  "bzflag": {
+    "title": "BZFlag",
+    "desc": "BZFlag 是一款 3D 多人坦克对战游戏，允许用户在网络环境中相互对战。\n共有五支队伍：红、绿、蓝、紫和游荡者（游荡者坦克是黑色的）。\n摧毁另一队的玩家得分，而被摧毁或摧毁队友则算失分。\n游荡者没有队友（其他游荡者也不算），\n因此他们不"
+  },
+  "c-dogs": {
+    "title": "C-Dogs",
+    "desc": "《C-Dogs》是一款经典的俯视角跑轰射击游戏"
+  },
+  "canabalt-hf": {
+    "title": "Canabalt-hf",
+    "desc": "只用一键逃离城市的毁灭！Canabalt-hf 是那款开创无限跑酷类型的游戏的 HaxeFlixel 移植版。"
+  },
+  "cannonball-lr": {
+    "title": "Cannonball",
+    "desc": "这是克里斯·怀特（Chris White）于 2014 年编写的 OutRun 游戏引擎复刻作品的 libretro 移植版。"
+  },
+  "darkplaces#5": {
+    "title": "DarkPlaces - Q!Zone",
+    "desc": "《雷神之锤》的死亡小队回来了，准备再掀血战。这一次，他们不达全面胜利或彻底毁灭绝不罢休。地球方面的反击行动征召了最优秀的人选（你），去消灭雷神领域的首领。"
+  },
+  "devilutionx": {
+    "title": "DevilutionX",
+    "desc": "DevilutionX 是来自 https://github.com/diasurgical/devilutionX 的《暗黑破坏神》源码移植版。"
+  },
+  "eity": {
+    "title": "Eity",
+    "desc": "《Eity》是一款配有超酷音乐的音游。"
+  },
+  "endacopia": {
+    "title": "Endacopia",
+    "desc": "《Endacopia》是一款别样的点击式解谜冒险游戏。帮助一个名叫梅洛的男孩穿越一个超现实、古灵精怪又令人不安的世界，那里满是奇怪的角色和创意十足的谜题。"
+  },
+  "exult": {
+    "title": "Exult",
+    "desc": "《创世纪 7》（Ultima 7）的移植版。"
+  },
+  "ez": {
+    "title": "E.Z",
+    "desc": "《E.Z》是一款简单的硬核平台游戏，目标是在 100 个关卡中每一关都到达另一端，但每次死亡都会把你打回之前的关卡。"
+  },
+  "f-zeropocket": {
+    "title": "F-Zero Pocket",
+    "desc": "从史上最具技巧的 30 名车手中挑选一位，在《F-Zero Pocket》中一路加速冲顶——这是一款致敬 Game Boy Color 与《F-Zero》系列的赛车同人游戏。"
+  },
+  "f1race": {
+    "title": "F1 Race",
+    "desc": "《F1 Race》是来自 MTK OS 的 F1 Race 游戏移植版。"
+  },
+  "f1spirit": {
+    "title": "F1 Spirit",
+    "desc": "这是 Konami《F-1 SPIRIT》的非官方重制版，原作最初于 1987 年\n在 MSX 家用电脑系统上发行。"
+  },
+  "fade_to_black": {
+    "title": "F2bgl",
+    "desc": "《Fade to Black》游戏的重新实现版。"
+  },
+  "fares": {
+    "title": "Fares",
+    "desc": "与蓝发寻宝者 Fares 一起，在这款复古风格的 16 位平台游戏中展开一生一次的冒险。穿越失落的文明中危险的土地，发现隐藏的宝藏与文物。你能集齐 Fares 的收藏吗？来试试这段多彩又可爱的冒险吧！"
+  },
+  "fez": {
+    "title": "FEZ",
+    "desc": "Gomez 是生活在 2D 世界里的 2D 生物。真的是这样吗？当神秘的第三维度向他展现时，Gomez 踏上了一段旅程，直抵时空的本质。"
+  },
+  "fheroes2": {
+    "title": "Fheroes 2",
+    "desc": "fheroes2 是对《魔法门之英雄无敌 II》游戏引擎的复刻。"
+  },
+  "freaks": {
+    "title": "Freaks 2.x",
+    "desc": "一款 3D 迷宫与怪物粉碎冒险游戏，是 90 年代 MS-DOS 游戏《Freaks!》的重制版，支持自由旋转、深度提示光照和风暴效果。通过吞食你杀死的怪物尸体来恢复生命。"
+  },
+  "freeciv": {
+    "title": "FreeCiv",
+    "desc": "Freeciv 是一款受人类文明史启发的自由开源帝国建设策略游戏。"
+  },
+  "freecol": {
+    "title": "FreeCol",
+    "desc": "FreeCol 是一款 4X 游戏，是 Sid Meier《殖民帝国》的复刻版。FreeCol 重新设计了画面。此外，除经典《殖民帝国》规则外，它还加入了一套额外规则，纳入了未进入 Meier 游戏最终版本的想法。"
+  },
+  "freedink": {
+    "title": "FreeDink",
+    "desc": "《Dink Smallwood》是 RTsoft 制作的冒险/角色扮演游戏，类似经典《塞尔达》。除了扭曲的幽默感，它还包含真正的游戏编辑器，玩家可创作数百个新冒险，称为 Dink Modules，简称 D-Mods。"
+  },
+  "freedroid": {
+    "title": "FreedroidRPG",
+    "desc": "游戏讲述一个被机器人与其人类主人之间冲突摧毁的世界。扮演 Tux，踏上征途，从残暴无情、毫不留情的叛军机器人手中拯救世界。你可以选择想走的道路，游戏中处处体现选择的自由。"
+  },
+  "freegemas": {
+    "title": "Freegemas",
+    "desc": "Freegemas 是知名游戏《宝石迷阵》的开源版本。"
+  },
+  "freegish": {
+    "title": "Gish",
+    "desc": "Freegish 是一款 2D 平台游戏，玩家操控一个由沥青球构成的小家伙。角色可以变得黏稠、滑溜、沉重，并能跳跃。\n游戏仅包含单人战役的前七关，以及相扑或足球等小游戏的少量多人关卡。\nFreegish 基于著名游戏《Gish》的开源代码，"
+  },
+  "freeserf": {
+    "title": "FreeSerf",
+    "desc": "《FreeSerf》是经典模拟游戏《工人物语 1》（又名《Serf City》）的忠实复刻版。"
+  },
+  "freesiege": {
+    "title": "FreeSiege",
+    "desc": "一款紧张刺激的俄罗斯方块式战争游戏。"
+  },
+  "freesynd": {
+    "title": "Freesynd",
+    "desc": "《Syndicate》是一款备受喜爱的经典 DOS 动作/策略游戏，你扮演掌控世界的少数跨国集团（辛迪加）之一的杀手。画面风格让人联想到《X-COM》系列，但它是实时的：你带领小队完成任务，成功完成后赚钱升级队伍，迎接下一项任务。"
+  },
+  "gemrb": {
+    "title": "GemRB",
+    "desc": "GemRB（Game Engine Made with preRendered Background，使用预渲染背景制作的游戏引擎）是《博德之门》《冰风谷》与《异域镇魂曲》所依托的无限引擎（Infinity Engine）的便携式开源重新实"
+  },
+  "glob2": {
+    "title": "Globulation 2",
+    "desc": "一款实时策略游戏，你只需为殖民者设定目标，而不必逐个微操每个单位。"
+  },
+  "gnurobbo": {
+    "title": "GNU Robbo",
+    "desc": "《GNU Robbo》是一款免费的开源复刻游戏，原作由 Janusz Pelc 设计，LK Avalon 于 1989 年在 Atari XL/XE 计算机上发行。"
+  },
+  "grafx2": {
+    "title": "GrafX2",
+    "desc": "GrafX2 是一款受 Amiga 平台绘图软件 Deluxe Paint 与 Brilliance 启发的位图绘画程序。它专精 256 色绘制，内置大量工具与特效，特别适合像素画、游戏素材，以及任何用鼠标绘制的精细图形。"
+  },
+  "heboris-sdl": {
+    "title": "Heboris C7-EX",
+    "desc": "Heboris 是 Kenji Hosimoto（又名 Hosiken）于 2001 年开发的游戏。它的许多行为（但并非全部）与当时 TGM 系列最新作《Tetris The Absolute The Grand Master 2》相似。该"
+  },
+  "hex-a-hop": {
+    "title": "Hex-A-Hop",
+    "desc": "《Hex-A-Hop》是一款益智游戏，玩家要扮演一个女孩，通过踩踏来消灭绿色六边形。"
+  },
+  "hexa": {
+    "title": "HEXA",
+    "desc": "《HEXA》是一款独特、上手快且超级有趣的逻辑益智游戏，以人人都喜爱的多边形为核心。在街机模式中冲击高分，挑战变化莫测的每日之旅；或在任务模式中攻克数十个独特关卡！看看你能不能征服 HEXAPLEX、驾驭那些道具，甚至在此过程中成为宇宙之王"
+  },
+  "hexen2": {
+    "title": "Hexen 2",
+    "desc": "《Hexen II》是由 Raven Software 开发、id Software 发行的黑暗奇幻第一人称射击游戏。《Portal of Praevus》新增了关卡、敌人以及一个可玩的新职业——女恶魔。"
+  },
+  "hexon": {
+    "title": "heXon",
+    "desc": "一款双摇杆射击游戏，背景设定在六边形竞技场中，每条边都会与对面的边相连。飞得漂亮些，躲开 Notyous，并用你的 Whack-o-Slack 电击电池将它们消灭。"
+  },
+  "hijinx": {
+    "title": "Hijinx",
+    "desc": "《Hijinx》是一款平台游戏，主打“选你的毒药”主题：玩家在每一关都要从一组不利条件中做出选择，并得到笨手笨脚的乌龟卡尔的帮助。"
+  },
+  "hikoban": {
+    "title": "Hikoban",
+    "desc": "这是一款简短的益智游戏，包含 15 个关卡和 5 个奖励关卡。"
+  },
+  "hocoslamfy": {
+    "title": "Hocoslamfy",
+    "desc": "你是一只小蜜蜂，必须飞来飞去躲避竹笋。"
+  },
+  "hojiya": {
+    "title": "Hojiya",
+    "desc": "《Hojiya》是一款设定在沿海奇幻世界的 2D 冒险平台游戏，阳光对植物少年主角至关重要。\n剧情：\n诺加鲁和伊阿拉是两位勇敢的兄妹，他们将探索森林、丛林和沙漠；通过收集神器、挑战狡猾的生物、击败危险的恶棍，在这段穿越奇妙土地的动人冒险中寻"
+  },
+  "holonomy": {
+    "title": "Holonomy",
+    "desc": "扮演骰子表面上的一个点，借助完整群（Holonomy）的效应在非欧几里得环境中导航，找到属于你的位置。"
+  },
+  "holyshit": {
+    "title": "Holy Shit",
+    "desc": "在充满恶作剧机关的迷宫中穿行，粪球是你关键的盟友。仔细规划收集顺序、移动路线和合并时机，在混乱中找到最优解。"
+  },
+  "hoopervania": {
+    "title": "Hoopervania",
+    "desc": "德古拉伯爵向你发起挑战……你能胜任吗？\n\n欢迎来到 Hoopervania，这是一款免费非营利的法国同人游戏，向《恶魔城》、法国视频创作者 Hooper、他的社区以及整个电子游戏界致敬！使用著名的吸血鬼杀手在多个关卡中穿梭，击败众多敌人和大"
+  },
+  "hover": {
+    "title": "Hover!",
+    "desc": "微软 Windows 95 光盘中的夺旗悬浮艇迷宫竞速游戏，已从原始可执行文件静态重编译为原生代码。在迷宫中驾驶，趁无人机抢走你的旗帜前夺取对方的旗帜，利用跳跃、墙壁和隐身抢先到达。"
+  },
+  "hurrican": {
+    "title": "Hurrican",
+    "desc": "由 Thrimbor 移植的《Turrican》。"
+  },
+  "hylics": {
+    "title": "Hylics",
+    "desc": "《Hylics》是由 Mason Lindroth 创作的超现实主义定格风格日式角色扮演游戏。它拥有独特的黏土动画画面、RPG 战斗，以及“过度使用随机文本生成”，内容超过 2 小时。它因其抽象、诡异的艺术风格和异星氛围而备受赞誉。"
+  },
+  "iichantra_pear": {
+    "title": "iiChantra",
+    "desc": "《iiChantra》是一款跨平台的 2D 动作游戏，风格“复古”，玩法现代。"
+  },
+  "iii": {
+    "title": "iii",
+    "desc": "一款小小的“猫咪银河恶魔城”，讲述一只独眼猫离开舒适区的故事。探索地下洞穴，获得看见其他维度的能力，帮助居民，开阔你的视野。"
+  },
+  "ikemen": {
+    "title": "Ikemen",
+    "desc": "一款支持 M.U.G.E.N 资源的开源格斗游戏引擎。"
+  },
+  "ink": {
+    "title": "INK",
+    "desc": "《INK》是一款快节奏平台游戏，讲述利用彩色颜料揭示周围环境的故事。击败房间内的所有敌人并抵达终点！不过地形是隐形的，所以你需要通过身体碰撞、二段跳，或者……死亡来发现地形。"
+  },
+  "itta": {
+    "title": "ITTA",
+    "desc": "《ITTA》是一款弹幕冒险游戏，背景设定在一个充满怪物 Boss 的世界。当伊塔醒来发现自己被死去的家人包围时，唯一的引导者是一个奇怪的精灵，它化作家里的猫，送给她一把发光左轮手枪用于防身。"
+  },
+  "jugglrx": {
+    "title": "JUGGLRX",
+    "desc": "《JUGGLRX》讲的是尽可能多地抛球而不死掉！"
+  },
+  "juurru": {
+    "title": "Juurru",
+    "desc": "穿越古老植物的根系。24 个小洞穴等待解开，还有许许多多的根系等待生长！"
+  },
+  "jvgs": {
+    "title": "JVGS",
+    "desc": "一款复古风格的 2D 益智平台游戏，向 xkcd 致敬。"
+  },
+  "kaima": {
+    "title": "Kaima",
+    "desc": "《KAIMA》讲述一颗行星被怪物吞噬的故事，以及一个决心活下去的女孩。"
+  },
+  "kanon": {
+    "title": "Kanon",
+    "desc": "《Kanon》是一款视觉小说，讲述相泽佑一回到一座小镇，与童年玩伴重逢，并结识新朋友，她们各自都有隐藏的过去和超自然的牵绊。随着佑一解开她们的故事，爱与宽恕、第二次机会的主题在这部情感充沛的叙事中交织。"
+  },
+  "kikai": {
+    "title": "Kikai",
+    "desc": "一款画面滚动方式颇为特别的射击游戏。"
+  },
+  "klorets": {
+    "title": "Klorets",
+    "desc": "《Magic Vigilante》作者带来的简易弹幕射击游戏。"
+  },
+  "kobodeluxe": {
+    "title": "Kobo Deluxe",
+    "desc": "《Kobo Deluxe》是 Akira Higuchi 为带有 X11 的 Un*x 系统所开发游戏《XKobo》的增强版。新增了音效、更流畅的动画、高分辨率支持、OpenGL 加速（可选）、直观的菜单式用户界面、摇杆支持等特性。"
+  },
+  "koboldkastilla": {
+    "title": "Kobold Kastilla",
+    "desc": "本作受《La-Mulana》《L'Abbaye des Morts》以及 ZX Spectrum 游戏的启发，你将探索一座废弃天文台，了解它的历史，收集物品推进进度，并解开一些谜题。"
+  },
+  "kondor": {
+    "title": "Kondor",
+    "desc": "QSoft 于 1999 年推出的免费俯视角坦克游戏。穿越十二个关卡，摧毁所有炮塔和地面车辆，并躲避从空中袭来的喷气机与鹰。"
+  },
+  "kor": {
+    "title": "Kor",
+    "desc": "《Kor》是一款复古 RPG，拥有形形色色古怪的角色、搞笑的对话和回合制战斗——除了制定策略之外，玩家还必须熟练地输入按键组合才能发动攻击！"
+  },
+  "koreader": {
+    "title": "KOReader",
+    "desc": "KOReader 是一款极其灵活的阅读应用，让你按自己的方式享受电子书、PDF 等阅读内容。自定义字体、轻松缩放、内置词典等功能让阅读变得舒适又有趣。非常适合想在掌机上阅读的书迷📚💫"
+  },
+  "kuklomenos": {
+    "title": "Kuklomenos",
+    "desc": "一款抽象射击游戏。画面极简，流程很短。玩法介于《蜈蚣》和《星际飞船指挥》之间。高难度下极具挑战。你能达到“精英”评级吗？"
+  },
+  "la-mulana": {
+    "title": "La-Mulana",
+    "desc": "《La-Mulana》是一款致敬经典 MSX 平台游戏的“考古遗迹探索动作游戏”。作为一名大胆的考古学家，你深入玛雅古城 La-Mulana 的古代遗迹，寻找生命秘宝。除了重重机关陷阱，还有游荡的怪物守护遗迹。解开各种谜题、击退怪物、拆除陷"
+  },
+  "lbreakouthd": {
+    "title": "LBreakoutHD",
+    "desc": "《LBreakoutHD》是《LBreakout2》的可缩放 16:9 重制版。你要用挡板将球击向砖块，清空布满各类砖块和道具的关卡。"
+  },
+  "lgeneral": {
+    "title": "LGeneral",
+    "desc": "一款致敬《Panzer General》的回合制六角格策略游戏。指挥你的部队在单场战役或完整战局中对抗 AI，堑壕、补给、天气、意外遭遇和增援都会左右每一场战斗。"
+  },
+  "librespot": {
+    "title": "Spotify Connect",
+    "desc": "Spotify Connect 使用 Librespot，让你通过 Spotify Premium 将音乐串流到掌机上。它甚至在后台也能工作，无论你在掌机上做什么，都能播放音乐！"
+  },
+  "lierolibre": {
+    "title": "LieroLibre",
+    "desc": "《Liero》是一款简单的游戏。选好五把武器，释放内心的狂怒吧。"
+  },
+  "lilt": {
+    "title": "LILT",
+    "desc": "一款为小型电脑打造的音乐网格工具。在 16×8 的网格上放置音符并循环播放，再用回声、空间、节奏和颤动塑造声音，共有九个生成的声部。简单到孩子也能上手，又怪趣到足以吸引所有人。"
+  },
+  "lineoff": {
+    "title": "Lineoff",
+    "desc": "清理这条危险线条机器上的陈年灰尘！✿ 可解锁配色 ✿"
+  },
+  "littlegptracker": {
+    "title": "LittleGPTracker",
+    "desc": "LittleGPTracker（绰号“小猪”）是一款专为便携游戏机优化的音乐 tracker 软件。"
+  },
+  "lix": {
+    "title": "Lix",
+    "desc": "一款受《旅鼠》启发的益智游戏。为小生物分配技能，引导它们完成 700 多个单人谜题，或用内置编辑器设计自己的关卡。"
+  },
+  "locust": {
+    "title": "LOCUST USA",
+    "desc": "恐怖、悬疑、探索、打砖块，还有 BOSS 战和 80 年代彩蛋——对抗邪恶的超级计算机，翻遍死人的房子找线索，收集门禁卡，驱逐地下室恶魔！出自打砖块游戏大师 Harley Wilson（即 CURSED BOOTLEG INC.）之手：ht"
+  },
+  "lode": {
+    "title": "Lode",
+    "desc": "利用散布在世界各处的奇异科技，改变重力对你和周围环境的作用方式来探索。走过触手可及的每一处表面，或利用房间的重力移动物体。采用 64×64 像素分辨率，配有原创芯片音乐音效与乐曲。"
+  },
+  "loosepo": {
+    "title": "LOOSEPO",
+    "desc": "这是一款超轻量的俯视角射击游戏，带有 Roguelike 元素。你需要不断回收空酒瓶来补充弹药。利用游戏开局的属性卡和升级卡，打造一个强大的“屁股宝宝”，帮它击败邪恶的腐烂恶魔。"
+  },
+  "lose95": {
+    "title": "Lose95",
+    "desc": "在《Lose95》中迷失于文件夹深处，努力腾出下载空间！\n\n下载进度不停跳动，企图毁掉你的硬盘；点击文件删除它们，但小心程序错误和故障——它们会让你眩晕，浪费宝贵时间！你可以收集强化道具，点击它们来破解脱困。"
+  },
+  "love3": {
+    "title": "LOVE 3",
+    "desc": "《LOVE 3》是一款像素画面极简、操作精准的硬核平台游戏。迎接充满挑战的障碍，发现隐藏秘密，并在越过每一处新危险后设置自定义检查点。\n\n另外免费附赠 3 款游戏：\n包含《LOVE》《LOVE 2: kuso》和《LOVE Remaster"
+  },
+  "ltris": {
+    "title": "LTris",
+    "desc": "LGames 出品的《LTris2》，一款类俄罗斯方块落块益智游戏。在普通模式中尽可能久地生存，在图形模式中每关清除指定图形，或与一两个 CPU 对手对战，可选择经典或现代规则。"
+  },
+  "lucid": {
+    "title": "LUCID",
+    "desc": "《LUCID》是一款点按式与俯视角混合的冒险游戏，讲述一个小孩在极其古怪的世界里遭遇各色怪人和更加离奇事件的故事。"
+  },
+  "luftrausers": {
+    "title": "LUFTRAUSERS",
+    "desc": "在 Vlambeer 风格鲜明的街机射击游戏《LUFTRAUSERS》中，天空将被点燃，海面将被残骸覆盖！从武器、机身、推进系统的 125 种以上组合中挑选，飞上天空与敌方战机、战舰、潜艇和顶尖王牌交战，争夺荣耀、名誉和高分。主动挑战 10"
+  },
+  "lugaruhd": {
+    "title": "Lugaru HD",
+    "desc": "跟随特纳——一只武艺高强的叛逆兔子——踏上寻找屠杀村庄凶手的旅程。"
+  },
+  "lxdredhoney": {
+    "title": "LXD Red Honey",
+    "desc": "Liquid Xtal Dream。天空中出现了一台奇异的机器，把该地区的大部分植物分解成核心元素，连你简陋的花园也未能幸免。收集并利用这些碎片的力量，一点点重建你的世界。探索 6 个独特区域，找到并击败企图毁灭你世界的邪恶存在。\n\n为 M"
+  },
+  "magnibox": {
+    "title": "Magnibox",
+    "desc": "《Magnibox》是一款色彩缤纷、富有挑战的益智游戏，主角是一块同时也是盒子的磁铁。专为你的大脑精心打造，享受解谜乐趣！"
+  },
+  "mago": {
+    "title": "Mago",
+    "desc": "一场经典的魔法冒险，拥有精美像素画和直观操作。穿越广阔世界，体验众多关卡、小游戏和秘密地点！"
+  },
+  "maldita.castilla": {
+    "title": "Maldita Castilla",
+    "desc": "由 Locomalito 开发、2012 年 12 月发行的街机动作游戏。玩法灵感来自《忍者》与《魔界村》。"
+  },
+  "marryampic2": {
+    "title": "Marryampic2",
+    "desc": "一款带音效元素的记忆配对卡牌游戏：可以用经典方式找出配对，也可以先听声音再找到对应的牌。内置 49 种卡组主题，从官方 Marryampic2 卡组到完整的经典 Marryampic I 目录应有尽有。"
+  },
+  "megazeux": {
+    "title": "MegaZeux",
+    "desc": "MegaZeux 是一个游戏引擎，拥有数百款用户创作的游戏，大多采用复古的图块风格。这些游戏涵盖多种类型，包括角色扮演、平台跳跃、解谜和射击游戏。它们常利用引擎的脚本系统实现独特的机制与玩法。MegaZeux 以简洁的画面和丰富的创作可能，"
+  },
+  "meritous": {
+    "title": "Meritous",
+    "desc": "动作冒险地牢探索游戏。"
+  },
+  "mezzer": {
+    "title": "MEZZER",
+    "desc": "《MEZZER》是一款残酷血腥的游戏，主题就是把敌人切成两半。 "
+  },
+  "mindustry": {
+    "title": "Mindustry",
+    "desc": "《Mindustry》是一款开源沙盒塔防游戏，专注于资源管理与自动化。玩家设计工厂、搭建供应链，并通过策略规划与自定义防御工事抵御一波波敌人。游戏提供战役、多人游戏和创造模式，玩法多样。"
+  },
+  "minesector": {
+    "title": "MineSector",
+    "desc": "一款用 SDL2 打造的时髦扫雷游戏。"
+  },
+  "minetest": {
+    "title": "Luanti / Minetest - Mineclonia",
+    "desc": "Luanti（原名 Minetest）是一款自由软件游戏引擎，用于创作各种基于体素玩法的游戏，灵感来自 InfiniMiner、Minecraft 等作品。"
+  }
+}

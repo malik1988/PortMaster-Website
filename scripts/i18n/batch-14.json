@@ -1,0 +1,386 @@
+{
+    "stacktris": {
+        "title": "Stacktris",
+        "desc": "A twist on the classic game Tetris, but who needs a plan? Forget fitting pieces together perfectly. Just stack ’em as high as you can. Time your taps, keep the tower wide, and see how far you can climb."
+    },
+    "starboy": {
+        "title": "StarBoy",
+        "desc": "During a journey, StarBoy crashed and got lost on an unknown planet; help him return to its spaceship!"
+    },
+    "starcatcher": {
+        "title": "Starcatcher",
+        "desc": "Starcatcher is a platformer inspired by Kirby, Metroid, Gravitron Experiment. Your goal: Collect stars in outer space."
+    },
+    "stardewvalley": {
+        "title": "Stardew Valley Compatibility",
+        "desc": "Stardew Valley is an open-ended country-life RPG! You’ve inherited your grandfather’s old farm plot in Stardew Valley. Armed with hand-me-down tools and a few coins, you set out to begin your new life."
+    },
+    "stardewvalleymainline": {
+        "title": "Stardew Valley",
+        "desc": "You've inherited your grandfather's old farm plot in Stardew Valley. Armed with hand-me-down tools and a few coins, you set out to begin your new life. Can you learn to live off the land and turn these overgrown fields into a thriving home?"
+    },
+    "starfighter": {
+        "title": "Project: Starfighter",
+        "desc": "Project: Starfighter is a space shoot 'em up game originally developed\nby Parallel Realities in 2002, and released in 2003. You assume the role\nof Chris Bainfield in his quest to put an end to WEAPCO, the weapons\ncorporation which has enslaved the galaxy."
+    },
+    "stargrovescramble": {
+        "title": "Stargrove Scramble",
+        "desc": "Your son has been taken! Sling your eggs at foes and platform through three unique worlds in search of his captor. Though tread lightly, his henchmen will try to stop you at every turn."
+    },
+    "starvsthegame": {
+        "title": "Star vs. the Game",
+        "desc": "Star vs. the Game is a cross between top-down beat-em up action and 2D platforming. Play as both Star and Marco and fight against a threat from beyond reality! The game features 7 levels with four bosses, as well as some extra content once the game is beaten. "
+    },
+    "static": {
+        "title": "Static",
+        "desc": "Static is a fast paced puzzle platformer inspired by games such as 'Super Meat Boy' and 'N++'"
+    },
+    "steamworlddig": {
+        "title": "Steamworld Dig",
+        "desc": "SteamWorld Dig is a platform mining adventure with strong Metroidvanian influences. Take the role of Rusty, a lone mining steambot, as he arrives at an old mining town in great need. Dig your way through the old earth, gaining riches while uncovering the ancient threat that lurks below."
+    },
+    "steamworlddig2": {
+        "title": "Steamworld Dig 2",
+        "desc": "SteamWorld Dig 2 takes you on a platform mining adventure forged in Metroidvania flames. When an old trading town is struck by mysterious earthquakes, it’s up to a lone steambot and her unlikely companion to uncover what trembling terrors lie beneath."
+    },
+    "steamworldheist": {
+        "title": "Steamworld Heist",
+        "desc": "In SteamWorld Heist, you command a steam-driven pirate crew in a series of epic tactical shootouts. It’s turn-based strategy with a twist: You manually aim the guns of your robots, allowing for insane skill shots and bullet-bouncing action!"
+    },
+    "steelassault": {
+        "title": "Steel Assault",
+        "desc": "Punch, whip, and zipline your way through a post-apocalyptic America in this 16-bit retro-style action platformer!"
+    },
+    "stepbystep": {
+        "title": "Step by Step",
+        "desc": "In this game, you must reach the door to complete each level. But be careful! You have a limited number of moves to do so. This game is inspired by Warlock's Tower."
+    },
+    "stingyseating": {
+        "title": "Stingy Seating",
+        "desc": "Transport all of the students to school. You can only carry two at a time, so it might take a few trips."
+    },
+    "stop_the_eggspress": {
+        "title": "Stop The Egg Eggspress",
+        "desc": "A simple remake of Stop the Express mashed up with Chuckie Egg graphics.  Yes, it's a game based around a simple pun."
+    },
+    "strangeadventures": {
+        "title": "Strange Adventures in Infinite Space",
+        "desc": "Digital Eel's Strange Adventures in Infinite Space is an incredibly addictive space exploration game that plays like a cross between a board game and Star Control.\n\nThe game is best described as the condensed version of Star Control: imagine the same sense of humour you have come to know and love in Accolade's classic, minus the grand plot, mix with more intergalactic business savvy, and you'll have a good idea of what SAIS is all about."
+    },
+    "streetsofclaus": {
+        "title": "Streets of Claus",
+        "desc": "It was a beautiful Christmas night... Santa Claus was preparing to deliver the last gift of the year, when he was suddenly knocked and fell off his sled. Unfortunately, he fell in a dangerous neighborhood, and now he is going to punch some criminals to make the delivery."
+    },
+    "streetsofrage4": {
+        "title": "Streets of Rage 4",
+        "desc": "A hand-drawn side-scrolling beat 'em up set in Wood Oak City."
+    },
+    "strikeysisters": {
+        "title": "Strikey Sisters",
+        "desc": "Say hello to a fantasy themed action arcade brick breaker! Featuring cute characters, silly humor, powerful magic, crazy bosses, and even local 2 player co-op mode!\n-Fast-paced brick breaker action!\n-Intense boss battles!\n-Local 2 player co-op mode.\n-Three difficulty modes.\n-Travel and conquer the world map in any order you want!\n-Unique player, ball, and spell power-ups!\n-Highly replayable! Uncover all the map, collect gems, unlock secret areas and extra levels, and complete the bestiary!\n-Polished and colorful pixel art visuals.\n-Catchy synth-fantasy soundtrack.\n-Cheesy 90's game voice acting!"
+    },
+    "stuntcarracer": {
+        "title": "Stunt Car Racer",
+        "desc": "This is a port to Linux and OpenPandora of Stunt Car Racer Remake, a windows remake of the old Stunt Car Racer from the AtariST/Amiga time."
+    },
+    "submachinelegacy": {
+        "title": "Submachine: Legacy",
+        "desc": "Submachine is a hand-drawn puzzle adventure game . You will find yourself in a vast network of desolate locations containing puzzles, secrets, notes and items to collect to help you along the way."
+    },
+    "sudokul": {
+        "title": "SuDokuL",
+        "desc": "SuDokuL is a multiplatform Sudoku game."
+    },
+    "sulka": {
+        "title": "Sulka",
+        "desc": "A simple platformer. Help Sulka find a new home."
+    },
+    "sundog": {
+        "title": "SunDog: Frozen Legacy",
+        "desc": "SunDog: Frozen Legacy is FTL Software's 1985 space trading and exploration game, where you take over a starship to build a colony for a religious sect while trading, fighting and running your ship's systems in real time. This port runs the original Atari ST game code through laanwj's p-system interpreter."
+    },
+    "sunsetshaped": {
+        "title": "Sunset Shaped",
+        "desc": "Sunset Shaped is a tight and responsive platformer with five challenging levels and a calming atmosphere. Featuring interesting and tough level designs, simple and accessible controls - a singular jump and movement keys, flexible movement to nail the most precise of jumps, sweet and peaceful soundtrack and sound design, infinite opportunities for challenge runs and modifications."
+    },
+    "superbloodhockey": {
+        "title": "Super Blood Hockey",
+        "desc": "Relive the golden age of arcade sports gaming with Super Blood Hockey.\n\nCreate and manage your team in a violent, dystopic world of no-rules, fast-paced, arcade-style, ice hockey action. Adjust training regimens, control diets, administer black market pharmaceuticals, and provide healthcare (or not) to a ragtag team of convicts at the mercy of your underhanded tactics."
+    },
+    "supercakeboy": {
+        "title": "Super Cakeboy",
+        "desc": "Once again take the role of Cakeboy in this sequel to Khimera: Destroy all Monster Girls' \"game-within-a-game\". Run, jump, punch and use the variety of pastry-themed weapons at your disposal to blast through 9 action-packed stages. Face off against Cakeboy's eternal rival, the enigmatic Dark Cake and send him packing!"
+    },
+    "superchickenjumper": {
+        "title": "Super Chicken Jumper",
+        "desc": "A spy-chicken tries to save the world from doom in this runner/shooter game that has a little bit of everything with a touch of chicken and anime girls on top. Run for your life in 6 different worlds and shoot your way through tons of enemies until you become a legend."
+    },
+    "supercratebox": {
+        "title": "Super Crate Box",
+        "desc": "Vlambeer's SUPER CRATE BOX is coming to bring back the glory of the golden arcade age, when all that really mattered was getting on that high score list. Grab your baseball cap and loosen your pants, it's time to fight endless hordes of enemies and collect every weapon crate you can. Prepare for an arcade delight with tight controls, refreshing game mechanics, cracking retro art and a terribly hip chiptune soundtrack."
+    },
+    "superdrome.bugs": {
+        "title": "SuperDrome Bugs",
+        "desc": "One day, Simon Pray -- a down-on-his-luck pest exterminator in a strangely pest-free Mexico -- receives a mysterious job offer from a lavish mansion. Something feels off, but Simon doesn't have time for second thoughts. He needs the money."
+    },
+    "superdungeonmuncher": {
+        "title": "Super Dungeon Muncher",
+        "desc": "Super Dungeon Muncher combines puzzles and rogue-like action with a unique twist. The Muncher chases you in real time as you progress through the world. Act fast and think quick or the Muncher will get you. TATE mode is supported as of game version 1.4."
+    },
+    "supergaelicdodgeball": {
+        "title": "Super Gaelic Dodgeball",
+        "desc": "Mildly violent Dodgeball game made for Awful Winter Jam 2018"
+    },
+    "superglitter": {
+        "title": "Super Glitter Rush",
+        "desc": "Super Glitter Rush is a boss-rush style bullet hell shoot-em-up!\n\n30 cute and unique bosses are waiting for you in a colorful world of pixel art.\nThe hail of bullets might look hard.\nBut don't worry.\nWith special bullets that catch your opponent's bullets, you can shoot them all back!\nThe more you catch, the stronger you get!"
+    },
+    "superhaxagon": {
+        "title": "SuperHaxagon",
+        "desc": "SuperHaxagon is a cross platform, open source Super Hexagon clone. Avoid the falling walls and survive for as long as possible in this fast-paced arcade game!"
+    },
+    "superhelmknight": {
+        "title": "Super HelmKnight",
+        "desc": "Play as Walt, who must take back Helmland from the evil group of knights. A retro platformer with short, challenging levels."
+    },
+    "superhexagon": {
+        "title": "Super Hexagon",
+        "desc": "Super Hexagon is a fast-paced, minimalistic arcade game where you control a tiny triangle orbiting a central hexagon, dodging an onslaught of spinning walls. With intense music, rapid movement, and a constantly shifting geometric world, it’s a game of pure reflexes and precision. "
+    },
+    "supermazerobo": {
+        "title": "SUPER Maze Robo",
+        "desc": "A small Mega Man like platformer made for SNES graphics game jam 2. Follow Maze Robo on a quest to save his GREATEST TREASURE after a group called the Shooting Robbers stole it. Travel through giant trees and flying ships to get to their castle to take it back, NO MATTER HOW MANY TIMES IT TAKES."
+    },
+    "supermeatboy": {
+        "title": "Super Meat Boy",
+        "desc": "Get ready for a wild ride with Super Meat Boy! This tough as nails platform game is the brainchild of the dynamic duo, Edmund McMillen and Tommy Refenes, also known as 'Team Meat'. Born from the success of their 2008 Flash game, 'Meat Boy', this game promises thrills, spills, and maybe a few broken controllers. Are you up for the challenge?"
+    },
+    "supermegazero": {
+        "title": "Super Mega Zero",
+        "desc": "Super Mega Zero is a tight precision and puzzle platformer with shoot 'em up elements. Simply touch an upgrade and switch forms to go from classic, straight-forward platforming to the more puzzle-like action number system or Shoot' Em Up gameplay."
+    },
+    "supermethanebros": {
+        "title": "Super Methane Brothers",
+        "desc": "A conversion of Super Methane Brothers for the Commodore Amiga.  The gameplay is similar to Taito's Bubble Bobble."
+    },
+    "supermutantalienassault": {
+        "title": "Super Mutant Alien Assault",
+        "desc": "The Citizen Kane of Super Crate Box clones - dance with death through randomised rooms to clear your space freighter of irradiated aliens in a brutal arcade platformer shooter stuffed to the brim with unlockable weapons, explosives, special abilities and defense moves."
+    },
+    "superoffroad": {
+        "title": "Super Off Road",
+        "desc": "Ivan 'Ironman' Stewart's Super Off Road, the 1990 DOS version by Graftgold of Leland's arcade racer, rebuilt from the DOS program's own logic. Four trucks race eight dirt tracks, forwards and reversed, buying nitro, tires, shocks, acceleration and top speed in the Speed Shop between races. Up to three players."
+    },
+    "superpentagon": {
+        "title": "Super Pentagon",
+        "desc": "This is a fangame based on original game Super Hexagon by Terry Cavanagh, made for Nokia 3310 Jam 3. Be sure to give the original game a spin!."
+    },
+    "superraftboatclassic": {
+        "title": "Super Raft Boat Classic",
+        "desc": "The world's been flooded, and all you have is your Super Raft Boat. You keep sailing, hoping to find an island while fighting off the creatures of the sea. From the Clear Skies to the Sea of the Damned, can you reach The Final Island?"
+    },
+    "superrobotninjagirl": {
+        "title": "Super Robot Ninja Girl",
+        "desc": "Set out on an epic quest to save Japan from an evil yakuza corporation! Fight your way out of the imperial palace and all the way into the heart of Tokyo's red light district where you will encounter the mafioso himself in an intense danmaku battle!"
+    },
+    "superskelemania": {
+        "title": "Super Skelemania",
+        "desc": "A single-sitting metroidvania about an acrobatic skeleton. Jump over a pit of thorns, roll your skull like a bowling ball, or headbutt a spider like any good skeleton would!"
+    },
+    "superspyraccoon": {
+        "title": "Super Spy Raccoon",
+        "desc": "A retro arcade throwback where you hide, sneak, climb, and leap your way to victory! YOU MUST NOT BE SEEN! Do you have the skills to achieve a top score?"
+    },
+    "superstarpath": {
+        "title": "Super Star Path",
+        "desc": "Classic color match puzzle meets space shoot'em up action! Hop into your spaceship, open a path through huge waves of aliens and other hazards, and face intense boss battles!"
+    },
+    "superstarpunk": {
+        "title": "Super Star Punk",
+        "desc": "Some evil robots are causing trouble in your city. Go punch em'!"
+    },
+    "superstartrek": {
+        "title": "Super Star Trek meets 25th Anniversary",
+        "desc": "This free fan game is a remake/conversion of the 1978 strategy game Super Star Trek reimagined with the UI of the Star Trek 25th Anniversary."
+    },
+    "supertransball2": {
+        "title": "Super Transball 2",
+        "desc": "Super Transball 2 is a game which was inspired by ZARA THRUSTA for the Amiga 500. In each level the goal is to find the SPHERE, to capture it and to carry it to the upper part of the level. "
+    },
+    "supertux": {
+        "title": "SuperTux",
+        "desc": "SuperTux is a jump'n'run game with strong inspiration from the Super Mario Bros. games for the various Nintendo platforms.  !!!Warning!!! This is a 169MB package and will take a while to download and install."
+    },
+    "supertuxkart": {
+        "title": "SuperTuxKart",
+        "desc": "SuperTuxKart is a 3D open-source arcade racer with a variety characters, tracks, and modes to play."
+    },
+    "superxyx": {
+        "title": "SuperXYX",
+        "desc": "The year is 3999, humanity has long colonized itself across the galaxy, devouring new worlds for their resources, enjoying the interstellar life of luxury, more or less friendly interactions with other alien races. That was until an ancient threat has awakened from it's slumber.."
+    },
+    "swapwoodquestr": {
+        "title": "Swapwood Quest R",
+        "desc": "Swapwood Quest R is a unique block puzzle game with an RPG twist. Combo your enemies and match enough tiles to protect against opposing blows, but make haste, You only have 10 seconds to prepare before your turn ends!"
+    },
+    "switchfin": {
+        "title": "Switchfin",
+        "desc": "Switchfin is third-party player for Jellyfin that provides a native user interface to browse and play movies and series. "
+    },
+    "swordbounce": {
+        "title": "SwordBounce",
+        "desc": "Platform your way through over 150 ever more challenging rooms with your trusty sword in hand! Use obstacles to your advantage and traverse the treacherous depths."
+    },
+    "swordofjade": {
+        "title": "Sword of Jade",
+        "desc": "A lengthy fantasy adventure role playing game based around a day/night cycle, customizing your heroes, and a storyline where every choice has an impact on the story. A retro-inspired RPG built with the OHRRPGCE engine, blending modern mechanics with Super Nintendo-era style."
+    },
+    "swordwitchsapprentice": {
+        "title": "The Sword Witch's Apprentice",
+        "desc": "A brief sword-fighting adventure controlled entirely with the directional inputs. It offers about ten minutes of fast, focused action as you live the life of the Sword Witch's apprentice."
+    },
+    "syasokoban": {
+        "title": "Still Yet Another Sokoban",
+        "desc": "Still Yet Another Sokoban, a clone of the popular puzzle game in which the goal is to push the crates onto the designated squares"
+    },
+    "tabletanks": {
+        "title": "Table Tanks",
+        "desc": "Be a tank, shoot other thanks! But beware, ammo is scarce so use it wisely! Battle through 25 boards of increasing difficulty, while outfitting your tank with cool upgrades!\n1st Place Winner of HeartGameJam."
+    },
+    "tailsadventure": {
+        "title": "Tails Adventure Remake",
+        "desc": "Tails Adventure is a Sonic the Hedgehog spin-off adventure game, released for Sega Game Gear in 1995. Unlike classic Sonic gameplay, Tails Adventure is a slow-paced platformer with focus on solving puzzles, backtracking and collecting items, much like metroidvania games."
+    },
+    "tailspin": {
+        "title": "Tailspin!",
+        "desc": "Play as a treasure seeking canary and drill through 4 unique worlds of action packed platforming. Can you survive the infested depths below and attain everlasting glory?"
+    },
+    "taisei": {
+        "title": "Taisei Project",
+        "desc": "A free and open-source Touhou Project fan game. Dodge dense bullet patterns across six stages plus an extra stage, with a full story, spell practice and replays."
+    },
+    "talesfromtheotherside": {
+        "title": "Tales From The Other Side",
+        "desc": "In Tales From The Other Side, you wake up in an old attic in the \"FLYPSIDE\", a parallel dimension to ours, centuries ahead in the future of an alternate timeline... With no memories of anything beforehand, you have only one thing on your mind. You need to go back. Back to the abyss below you!"
+    },
+    "talumos": {
+        "title": "Fables of Talumos",
+        "desc": "Fables of Talumos is a pixel-art adventure game set in the fantasy world of Talumos. The game has fast-paced and challenging combat, interesting characters, powerful weapons and items, and a unique fantasy setting."
+    },
+    "tamashii": {
+        "title": "Tamashii",
+        "desc": " An ancient entity seeking help, a Witch, an unnamed soul and a Twisted Temple. A dark tale about inner discoveries set in a distorted and perverted world."
+    },
+    "tamatool": {
+        "title": "Tamatool",
+        "desc": "Tamatool is a Tamagotchi P1 emulator."
+    },
+    "tamiku": {
+        "title": "Tamiku",
+        "desc": "Help Tamiku to break all the balloons in the universe in this action-packed platform."
+    },
+    "tantibus": {
+        "title": "Tantibus",
+        "desc": "A neon lit world filled with nightmare creatures and bizarre situations exists by the name of Tantibus. Journey from your very normal and totally boring home where nothing weird ever happens of Cobble's Key to whatever exists past the first boss.\n\nBe there man eating clocks?\n\nBe there vomiting gardeners?\n\nBe there depressed lamps?\n\nBe there faceless men?\n\nYup!"
+    },
+    "taskforcekampas": {
+        "title": "Task Force Kampas",
+        "desc": "Task Force Kampas is inspired by the Golden Age of japanese shmups, and adds new mechanics, randomly generated levels and handcrafted bosses. It is an endless loop: you can finish it, but also find the way to continue past the ending and get the highest score!\nSpace shooters were never that punchy before. Task Force Kampas emphasizes music and game feel to create the perfect game you'd want to spend all your coins into (if that were still a thing, you know.)\nThe story revolves about a team of outcasts fighting for their future, who happened to be at the worst place during the Evil Invasion. Can you contain the breach? Can you save the whole universe before it becomes corrupted? More importantly, can you save your friends?"
+    },
+    "tboirebirth": {
+        "title": "The Binding Of Isaac: Rebirth",
+        "desc": "The Binding of Isaac: Rebirth is a 2D roguelike action-adventure where a boy named Isaac flees into a monster-filled basement after his mother, convinced by a divine message, attempts to sacrifice him. He fights using his tears while collecting power-ups in procedurally generated dungeons, offering high replayability and dark, absurd humor."
+    },
+    "techmaniac": {
+        "title": "Techmaniac",
+        "desc": "Techmaniac is a 1-bit style precision platformer made for the thirty-fifth Godot Wild Jam by JohnGabrielUK."
+    },
+    "tecnoballz": {
+        "title": "TecnoballZ",
+        "desc": "This is a Breakout or Arkanoid like game with a lot of bonus stages. You can buy weapons and bonus between stages. Sometimes you have to defeat a guardian."
+    },
+    "teeworlds": {
+        "title": "Teeworlds",
+        "desc": "A free, retro-style 2D multiplayer shooter with grappling-hook physics. Play deathmatch, team deathmatch, or capture the flag against players online."
+    },
+    "templeofkashteki": {
+        "title": "Temple of Kashteki",
+        "desc": "A short platformer where the player upgrades the environment!\nEscape the Temple of Kashteki!\nMade for the Pursuing Pixels James Jam Game Gam"
+    },
+    "tempuslocus": {
+        "title": "Tempus Locus",
+        "desc": "What if you could replay the past? A short puzzle-platformer where you can record and playback snapshots in time."
+    },
+    "tenjutsu48h": {
+        "title": "Tenjutsu",
+        "desc": "Your dojo has been attacked by mysterious armed men in black. You have to take it back! Fight enemies, collect DEATH MARKS (ie. skulls) and tag enemies with these marks. Every 10 seconds, marked enemies will die. Some stronger enemies will require more marks to get rid of."
+    },
+    "teocida": {
+        "title": "TEOCIDA",
+        "desc": "TEOCIDA is an esoteric experience focused on puzzles, cloning mechanics, platforming challenges and experimental elements. Explore the enigmatic passageways of a twisted microcosm filled with symbolic faith landscapes and erotic nightmares."
+    },
+    "terminus": {
+        "title": "Terminus",
+        "desc": "Terminus is a short-session coffee break roguelike game with pixel-art graphics and turn-based combat. Ascend into the depths, while fighting through hordes of alien creatures, both in melee and range combat."
+    },
+    "terraflame": {
+        "title": "Terra Flame",
+        "desc": "Terra Flame is a horizontal shoot ’em up inspired by the 1990s, featuring authentic pixel-art graphics and a chiptune soundtrack created with classic Mega Drive sound sources.”"
+    },
+    "thanksgiving": {
+        "title": "A Thanksgiving Game",
+        "desc": "A mini farming sim that lasts just 5 days, much like the game jam it was made for. You are tasked with preparing a small town's Thanksgiving feast by Thursday."
+    },
+    "theaspect": {
+        "title": "The Aspect",
+        "desc": "You are late to a mystic ceremony! Retrieve the items you need to start the event!"
+    },
+    "thecaribbeansail": {
+        "title": "The Caribbean Sail",
+        "desc": "Name your crew, purchase supplies, sail the world, harpoon fish, plunder your enemies, die horribly, unlock a new Captain and do it all over again!"
+    },
+    "thecitadel": {
+        "title": "The Citadel",
+        "desc": "Explore an alien citadel, fight its defenders, collect keycards and recover six bomb components in this free conversion of the Amiga first-person shooter."
+    },
+    "thecorruptionwithin": {
+        "title": "The Corruption Within",
+        "desc": "A psychological thriller, first-person point-and-click adventure game set in the Victorian era, with an emphasis on strong narrative, intriguing characters, and puzzle-solving."
+    },
+    "thecurseofissyos": {
+        "title": "The Curse Of Issyos",
+        "desc": "Defkalion was fishing on a quiet blue sea when he heard the voice of the Goddess Athena. Hurry up, she said, the isle of Issyos has been cursed by the Olympus. And so, fearing for his daughter Delia, his only family left, the fisherman sails back to his home, where the adventure is about to begin."
+    },
+    "thedeadprince": {
+        "title": "The Dead Prince",
+        "desc": "Play the role of a blood magic assassin fulfilling the pact his family made long ago. Use your assortment of magical abilities to sneak through bases, take down guards, and assassinate your target."
+    },
+    "thedeathofsanta": {
+        "title": "The Death of Santa",
+        "desc": "Santa must gather each gift along his way across and up treacherous platforms. Watch your step! Don't let the fat guy in red become the splat guy in red!"
+    },
+    "thedishwashervampiresmile": {
+        "title": "The Dishwasher: Vampire Smile",
+        "desc": "A fast-paced, combo-driven 2D action platformer by Ska Studios with a gritty graphic-novel art style. Play as Yuki or The Dishwasher and slash your way through the campaign, the arcade levels and the Dish Challenge."
+    },
+    "thefinalboss": {
+        "title": "The Final Boss",
+        "desc": "Play as the Final Boss and crush waves of heroes invading your lair. Features 6 bosses across fantasy, space, and modern scenarios in an '80s-style arcade tribute with unlockable Endless Mode."
+    },
+    "theflayedman": {
+        "title": "The Flayed Man",
+        "desc": "You are the Flayed Man. Awaking in a decayed, otherworldly house where your every waking moment is agony, you must uncover the sins of the past, pass judgement, and decide your fate in this unsettling, macabre adventure."
+    },
+    "theforceengine": {
+        "title": "Star Wars: Dark Forces",
+        "desc": "LucasArts 1995 FPS starring Kyle Katarn. Runs on The Force Engine (native Jedi Engine reimplementation) for ARM handhelds and x86_64 Linux. Requires original game files from GOG or Steam."
+    },
+    "thefoundersofredacted": {
+        "title": "The founders of [redacted]",
+        "desc": "The founders of [redacted] is a pixel-art point & click adventure. It's the fourth installment in a series, following Uncle Lee strikes again, Once upon a Möbius strip, and Not enough time. Knowledge of the previous games is not required, as it is a standalone story."
+    },
+    "thehermetictower": {
+        "title": "The Hermetic Tower",
+        "desc": "A dark fantasy visual novel. Climb a sealed tower floor by floor through branching dialogue, exploration and real-time battles, toward one of four endings."
+    }
+}

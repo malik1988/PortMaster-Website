@@ -1,0 +1,386 @@
+{
+    "rafkill": {
+        "title": "Rafkill",
+        "desc": "由 Jon Rafkind 制作的纵向卷轴射击游戏，风格类似《Raptor: Call of the Shadows》和《Tyrian》。在八个关卡中击落一波波外星敌人，赚取金钱，并在任务之间用它购买新武器和更坚固的船体。"
+    },
+    "ragingblasters": {
+        "title": "狂暴冲击炮",
+        "desc": "《Raging Blasters》是一款纵向卷轴射击游戏，以高速滚动和爽快的破坏感为特色。"
+    },
+    "railroadrampage": {
+        "title": "铁路狂暴",
+        "desc": "强盗们正想抢劫你的火车！在行驶的列车上建造炮塔和特殊车厢，在这款融合塔防与街机动作元素的游戏中杀出一条血路，抵御 20 波敌人的进攻。"
+    },
+    "rakuen": {
+        "title": "Rakuen（乐园）",
+        "desc": "《Rakuen》是一款关于一位住在医院里的小男孩的冒险游戏。有一天，男孩请妈妈陪他进入他最喜爱的故事书中的奇幻世界，好让他向森林守护者许一个愿望。为了实现愿望，男孩必须完成一系列挑战——在奇幻世界中通过与医院里邻居们的“另一个自己”互动来帮助他们……"
+    },
+    "rambleplanet": {
+        "title": "漫游星球",
+        "desc": "扮演一只困在危险星球 Badmark 上的生物——这是一颗环境恶劣的边境星球，却也是旅游热点。想要逃离，你必须搜遍这个异世界的荒野、废墟和聚落，寻找飞船的替换零件。"
+    },
+    "randungeon": {
+        "title": "Randungeon",
+        "desc": "一款为游戏 Jam 制作的简单 Roguelike 游戏。"
+    },
+    "raptor": {
+        "title": "猛禽",
+        "desc": "《Raptor: Call of the Shadows》的逆向工程源码移植版。"
+    },
+    "raptorsprint": {
+        "title": "猛禽冲刺",
+        "desc": "扮演一只迅猛龙，以第一人称视角穿越史前森林。跨越 6 个区域和 24 条赛道，跳跃、俯身、闪避原木、倒下的树木和滚落的巨石；提供三种难度等级以及无尽的野外赛道。"
+    },
+    "ratcheteerdx": {
+        "title": "Ratcheteer DX",
+        "desc": "在这款低保真动作冒险游戏中，探索冰封地表下相互连通的洞穴以及上方广阔的“雪海”（Snowcean），踏上拯救朋友、敌人乃至陌生人的旅程！"
+    },
+    "ravenshike": {
+        "title": "渡鸦的远足",
+        "desc": "帮助渡鸦攀登塔顶，恢复平衡，将世界从湮灭中拯救出来。你可以依靠反射神经，也可以为每个房间找到最安全的通关路线，收集所有宝石并成功脱身。谁知道下一关会有什么在等着你？60 多个精心手工打造、开放式结局的关卡分布在 4 个阶段中，充满解谜与战斗，并配有 Vincent Colavita 创作的动感配乐。"
+    },
+    "rawgl": {
+        "title": "RAWGL",
+        "desc": "游戏《Another World》（在北美名为《Out of this World》）所用引擎的重新实现。"
+    },
+    "rebound": {
+        "title": "反弹",
+        "desc": "《Rebound》是一款横版卷轴角色扮演游戏，灵感来自《Lisa the Painful》《BBQ Quest》和《纸片马里奥》。"
+    },
+    "recursiverun": {
+        "title": "递归奔跑",
+        "desc": "一款节奏明快的平台跳跃游戏，带有速通计时器，每一关都是前一关加上一点变化或新元素。为 IcoJam 2024 制作，主题是“模式”（Patterns）。在 https://bump-dev.itch.io 分享你的成绩吧！"
+    },
+    "redhandsomehood": {
+        "title": "红衣帅气兜帽侠",
+        "desc": "与红衣帅气兜帽侠一同踏上旅程，他只有兜帽、丁字裤和一双拳头，没有什么能阻止这位硬汉！真的没有吗？旅途中布满危险的对手，但他本人同样危险！\n\n这是一段未为人知的迷人冒险，不过我们可不打算讲给你听——你来告诉我们，你觉得这个故事讲了什么！"
+    },
+    "redneck.rampage": {
+        "title": "乡巴佬横冲直撞 1",
+        "desc": "《乡巴佬横冲直撞 1》，使用 Alexey Khokholov 开发的 rednukem 开源移植版运行。"
+    },
+    "redneck.rampage.rides.again": {
+        "title": "乡巴佬横冲直撞 2",
+        "desc": "《乡巴佬横冲直撞 2》，使用 Alexey Khokholov 开发的 rednukem 开源移植版运行。"
+    },
+    "redo": {
+        "title": "REDO!",
+        "desc": "《REDO！》是一款黑暗科幻类银河恶魔城游戏，灵感来自贰瓶勉、洛夫克拉夫特等作家的作品。游戏中，一位女孩在被生物机械侵占的反乌托邦世界里寻找另一个人类。这是一段孤独而引人深思的旅程，探索未知、跨越障碍，只为看看还剩下了什么。"
+    },
+    "redpulse": {
+        "title": "REDPULSE",
+        "desc": "《REDPULSE》是一款受弹幕射击游戏启发的跑射（run 'n gun）游戏，鼓励玩家快速而激进地作战。"
+    },
+    "redronin": {
+        "title": "红色浪人",
+        "desc": "《红色浪人》是一款回合制但节奏紧凑的冲刺斩击游戏，讲述一位嗜血浪人与她的机器同伴追寻复仇的故事。"
+    },
+    "redstrings": {
+        "title": "红线俱乐部",
+        "desc": "《红线俱乐部》是一款关于命运与幸福的赛博朋克叙事游戏，你大量用到陶艺、调酒以及通过电话冒充他人等手法，来摧毁一场企业阴谋。"
+    },
+    "redtrees": {
+        "title": "红树",
+        "desc": "在一座被树木环绕的小镇上，神秘事件接连发生：宠物兔子接连失踪，有人受伤，镇民们窃窃私语，说树林里潜伏着什么东西……既然大人们都不愿采取行动，那就只能由你来查个水落石出。不过在那之前，光是走进树林可能就是个难题。"
+    },
+    "redtrianglesc": {
+        "title": "红三角超级合集",
+        "desc": "Red Triangle Games 的短篇 OHRRPGCE 游戏合集，一网打尽！九款精彩游戏，总有一款适合你！"
+    },
+    "relichunters": {
+        "title": "遗物猎人",
+        "desc": "《Relic Hunters Zero: Remix》是那款免费、拥有百万玩家的热门游戏的重制版，讲述用小巧可爱的枪支轰击邪恶太空鸭和乌龟的故事。节奏飞快、讲究战术，玩起来畅快淋漓。解锁新武器、新角色和新遗物，击败杜坎指挥官！"
+    },
+    "reminiscence": {
+        "title": "Reminiscence",
+        "desc": "使用 Alex Chermenin 开发的 reminiscence 引擎对《Flashback》游戏的重新实现。"
+    },
+    "remoteplanets": {
+        "title": "遥远星球",
+        "desc": "《遥远星球》是一款设定在神秘外星系中的可爱休闲解谜游戏。\n探索这个色彩斑斓的世界，利用独特机制解开逻辑难题，帮助友善的村民们为家园恢复供电。借助神秘的外星科技重塑关卡空间。"
+    },
+    "repose": {
+        "title": "REPOSE",
+        "desc": "在这座设施里，每一步、每一枪、每一次失误都会消耗宝贵的能量。全黑白画面呈现，这个谜团可以被解开，谜题可以有答案。别问之前有谁试过解开它。做好你的工作。找到氧气和睡眠。继续深入。还有，别问亚伦（Aaron）的事。"
+    },
+    "residentvania": {
+        "title": "Residentvania",
+        "desc": "《Residentvania》是粉丝自制的《生化危机 8》降格重制版，以经典《恶魔城》系列的风格重新演绎。玩家操控伊森·温特斯（Ethan Winters）在城堡中探索，与怪物战斗，玩法机制让人联想到 NES 上的《恶魔城》游戏。"
+    },
+    "residual": {
+        "title": "Residual",
+        "desc": "在这款程序化生成的生存平台游戏中，探索外星星球、收集资源并修复你的飞船。"
+    },
+    "resistor": {
+        "title": "Resistor",
+        "desc": "你扮演一名全民公敌，被一支只听命于自己的警察部队追捕，必须在被抓住之前证明自己的清白，逃离“正义”的魔爪。《Resistor》是 John Gabriel 为第 45 届 Godot Wild Jam 创作的赛博朋克版《吃豆人》。"
+    },
+    "restore.portmaster": {
+        "title": "修复 PortMaster",
+        "desc": "Restore PortMaster 是一个用于修复损坏的 PortMaster 安装的脚本。"
+    },
+    "retrobowl": {
+        "title": "Retro Bowl",
+        "desc": "《Retro Bowl》是让“键盘四分卫”们最终证明自己的完美游戏。以华丽的复古风格呈现，游戏提供简单的阵容管理，包括应对媒体和照顾脆弱的自尊心；而在球场上，一切由你说了算。你能过关斩将，带领球队一路拿下最终大奖吗？你能赢得复古碗（Retro Bowl）吗？"
+    },
+    "retrocityrampagedx": {
+        "title": "复古城市大狂飙 DX",
+        "desc": "一部对复古游戏与 80/90 年代流行文化的戏仿，也是对 8 位时代《侠盗猎车手》式开放世界混乱场面的深情致敬。在“盗贼城”（Theftropolis）里偷车、甩掉警察、制造混乱，尽可能刷新你的最高分！"
+    },
+    "retrohighway": {
+        "title": "复古公路",
+        "desc": "回到纯粹街机乐趣的年代！\n《Retro Highway》是一款怀旧赛车游戏，力求将现代游戏的易上手特性与昔日的高技巧挑战和迷人美学相结合。"
+    },
+    "retrotime": {
+        "title": "复古时光",
+        "desc": "《RetroTime》是一款包含 8 款复古风格小游戏的合集，可通过 3 种游戏模式游玩：复古轮盘（Retro Carousel）、计时挑战（Time Attack）和生命模式（Lives）。"
+    },
+    "retsend": {
+        "title": "retsend",
+        "desc": "使用 LocalSend 协议，通过本地 Wi-Fi 在掌机、手机和电脑之间传输文件。可与官方应用配合使用。收到的 ROM 会放入各自对应的主机文件夹，其他文件则进入 ROMs 根目录（可在设置中配置）。"
+    },
+    "return": {
+        "title": "Return",
+        "desc": "在这场氛围浓郁、以美术驱动的冒险中，历经 200 年太空旅行后返回你的母星。射击、劈砍、翻滚，闯过危险的敌人与古老的 Boss；购买道具、解锁强力武器，并在陌生的家乡探索，寻找修复飞船的零件。\n注意：仅适用于 Steam 版本！"
+    },
+    "revbros": {
+        "title": "Reverse Bros",
+        "desc": "为两个角色清出道路，让他们都能拿到奖品\n\n规则\n白色角色只能走在黑色地砖上，反之亦然；\n白色角色会把黑色地砖变成白色，反之亦然；"
+    },
+    "revengeofthetitans": {
+        "title": "泰坦的复仇",
+        "desc": "《泰坦的复仇》是 Puppygames 出品的一款融合塔防与即时战略元素的游戏。你需要建造并升级炮塔、开采资源、研究新技术，保卫地球基地免受一波波外星“泰坦”的侵袭。游戏拥有漫长的战役、庞大的科技树以及复古风格的画面。"
+    },
+    "rez": {
+        "title": "Rez",
+        "desc": "由 United Game Artists 开发、世嘉（Sega）在 Dreamcast 上发行的音乐节奏轨道射击游戏。"
+    },
+    "ri_li": {
+        "title": "Ri-li",
+        "desc": "一款简单有趣的街机风格游戏，你操控一列木质玩具火车，在躲避障碍的同时收集木质字母。"
+    },
+    "rick.dangerous": {
+        "title": "Rick Dangerous",
+        "desc": "使用 xrick libretro RetroArch 核心对传奇游戏《Rick Dangerous》的开源实现。"
+    },
+    "riddledcorpses": {
+        "title": "弹痕累累的尸体",
+        "desc": "狂热的街机风格双摇杆射击游戏。独自一人或与好友并肩，在成群的敌人中杀出一条血路！"
+    },
+    "rigelengine": {
+        "title": "Rigel Engine",
+        "desc": "经典 DOS 游戏《毁灭公爵 II》（Duke Nukem II）的现代重新实现。"
+    },
+    "riptale": {
+        "title": "Riptale",
+        "desc": "《Riptale》是一款极具挑战性的 2D Roguelike 动作游戏，力求让剑术战斗尽可能地血腥而富有打击感。玩家收集宝石，从而按自己选择的顺序施展不同攻击。这一切最终汇成一首连招交响曲，让屏幕上满是鲜血与内脏。"
+    },
+    "riseofthepenguinsgb": {
+        "title": "企鹅崛起 GB",
+        "desc": "专为 Game Boy 打造的复古企鹅平台跳跃游戏。非常适合企鹅爱好者，以及想在冰冷场景中迎接适度挑战的玩家！"
+    },
+    "riskofrain": {
+        "title": "雨中冒险（2013）",
+        "desc": "《雨中冒险》是一款带有 Roguelike 元素的动作平台游戏。以永久死亡为核心特色，玩家必须全力以赴才能走得更远。在神秘的星球上战斗，敌人和 Boss 会随机出现。"
+    },
+    "rite": {
+        "title": "RITE",
+        "desc": "《RITE》是一款高速精准平台跳跃游戏，你必须完成一系列严苛的试炼，这是每个 Nim 的成人礼。找到钥匙、抵达出口即可进入下一关，途中或许还能收集一些黄金。谁知道呢，对于喜欢残酷挑战的人来说，它们可能大有用处……\n"
+    },
+    "rlone": {
+        "title": "Rlone：Rogue 克隆版",
+        "desc": "《Rlone》是《Rogue》的实时克隆版，诞生于一场为期两周的友好竞赛——用任何我们想用的工具制作一款 Roguelike 游戏。\n\n本游戏具有程序化地图生成、随机的武器与敌人属性，并且随着你深入更低的楼层，难度和复杂度也会不断提升。此外，你还可以通过“res/cfg/”中的配置文件修改图像、音效等内容。"
+    },
+    "rlvm": {
+        "title": "Rlvm（已弃用）",
+        "desc": "Rlvm 是 Key 社 RealLive 视觉小说解释器的自由软件重新实现。代表作包括《CLANNAD》《AIR》和《KANON》。（已被各视觉小说的专属移植版取代。）"
+    },
+    "road.invaders": {
+        "title": "公路入侵者",
+        "desc": "一款融合纵向卷轴竞速与三消玩法的动作游戏。移动你的赛车并击打方块，将相同的方块配对即可换挡，一路冲击最高分！"
+    },
+    "roadwarriors2": {
+        "title": "Road Warriors 2",
+        "desc": "《Road Warriors 2》是一款纵向街机风格射击游戏，灵感来自《Giga Wing》和《斑鸠》等作品，玩法紧凑、节奏飞快，注重在有限的关卡中拿到尽可能高的分数。"
+    },
+    "rockbot": {
+        "title": "Rockbot",
+        "desc": "一款自由取材于经典老式 8 位跳跃射击游戏的作品，其中也不时融入现代元素。Rockbot 和 RockDroid 由 Upperlands 创作，灵感来自早期的 NES《洛克人》游戏。"
+    },
+    "rockbot#1": {
+        "title": "RockDroid",
+        "desc": "一款自由取材于经典老式 8 位跳跃射击游戏的作品，其中也不时融入现代元素。Rockbot 和 RockDroid 由 Upperlands 创作，灵感来自早期的 NES《洛克人》游戏。"
+    },
+    "rockbox": {
+        "title": "Rockbox",
+        "desc": "Rockbox 是一款免费、开源的数字音频播放器（DAP）固件替代品，可取代原厂操作系统。它高度可定制，具备高级均衡器、主题以及对多种文件格式的支持等功能。"
+    },
+    "rockdodger": {
+        "title": "Rockdodger",
+        "desc": "《Rock Dodger》是一款横向卷轴动作游戏，你需要驾驶飞船穿过从右侧不断飞来的岩石流。你唯一的帮手是摧毁岩石的激光，以及数量有限的护盾。这款游戏曾在 NoStarch 游戏竞赛中获得第四名。"
+    },
+    "rockheads": {
+        "title": "ROCKHEADS",
+        "desc": "阻止讨厌的矮人们在你的城镇开采矿产。在这款《打砖块》风格的游戏中，利用他们自己的炸弹和绞盘把他们炸成碎片。"
+    },
+    "rocksndiamonds": {
+        "title": "Rocks N Diamonds",
+        "desc": "由 Holger Schemel 制作的《Boulder Dash》类型游戏，具有许多独特功能，例如可以游玩《Boulder Dash》《Emerald Mine》和《Supaplex》的重制关卡，以及更多其他关卡。"
+    },
+    "roguelegacy": {
+        "title": "盗贼遗产",
+        "desc": "《盗贼遗产》是一款以家族传承为特色的轻度 Roguelike 游戏，人人都能成为英雄。每次你死亡，你的孩子都会继承你的事业。每个孩子都独一无二：有的可能是色盲，有的可能是患有眩晕症的侏儒。不过没关系，因为没有人是完美的，而你也不需要完美才能成功。"
+    },
+    "roguelight": {
+        "title": "Roguelight",
+        "desc": "你走得越深，四周就越黑暗，而只有你的箭矢能照亮前路。"
+    },
+    "roguesentry": {
+        "title": "失控哨兵",
+        "desc": "《Rogue Sentry》是一款高难度双摇杆冒险射击游戏，讲述一个失控的哨兵机器人为了拯救人类而“背叛”的故事。"
+    },
+    "rollingbird": {
+        "title": "Rolling Bird",
+        "desc": "《Rolling Bird》是一款复古街机射击游戏，深受南梦宫（Namco）1986 年经典游戏《Rolling Thunder》的影响。"
+    },
+    "roswyn": {
+        "title": "Roswyn 与巨龙",
+        "desc": "《Roswyn 与巨龙》是一款精彩的动作角色扮演游戏（采用直接战斗）。作为 Roswyn，你的目标（你并不清楚原因，但这不重要 :)）就是击败 9 条巨龙，拯救世界（再一次……）。\n\n在冒险中，你将穿越 500 个关卡（画面），包括平原、沼泽、地牢、洞穴、山川等等。通过寻找新的心之碎片，或升级你的剑以击碎罐子和岩石、甚至投掷火球，你会变得越来越强大！！"
+    },
+    "rota": {
+        "title": "ROTA",
+        "desc": "走过边缘时旋转重力！\n推、拉并旋转重力方块，穿越关卡、解开谜题。\n收集全部 50 颗宝石，解锁大门，探索 8 个缤纷世界！\n聆听原创氛围配乐，让你在挑战烧脑谜题时依然放松。(:\n小心尖刺！0:"
+    },
+    "rotationalshift": {
+        "title": "轮班轮换",
+        "desc": "一队工人负责处理箱子，必须在规定时间内完成配额。难点在于？每当轮盘转动，就会随机选出一名工人来上下一班。时间如此紧迫，所有工人都必须互相配合、尽可能提高效率，一秒钟也不能浪费。"
+    },
+    "rott": {
+        "title": "Rise of the Triad",
+        "desc": "由 icculus 制作的《Rise of the Triad》开源移植版。已包含第一章的共享软件文件。游玩 Dark War 需要注册版游戏文件。"
+    },
+    "rott#1": {
+        "title": "Rise of the Triad：狩猎开始",
+        "desc": "《Rise of the Triad》是由 Apogee Software 于 1995 年开发并发行的一款第一人称射击游戏。玩家可以从五个不同角色中选择一个进行游戏，每个角色都拥有身高、速度和耐力等独特属性。"
+    },
+    "rrootage": {
+        "title": "rRootage",
+        "desc": "《rRootage》是一款街机风格的纵向射击游戏，配有相应的音乐。躲避如雨的弹幕，用激光摧毁敌方的战舰。《rRootage》共有 40 个关卡，每关都可以用四种不同模式游玩。"
+    },
+    "runmaverick": {
+        "title": "快跑，Maverick，快跑！",
+        "desc": "《快跑，Maverick，快跑！》是一款关于我家的狗 Maverick 的游戏，它永远跑个不停、吃个不停。这款游戏是为 Patch Notes v1.0 Jam 在 48 小时内制作完成的。"
+    },
+    "russiansubwaydogs": {
+        "title": "俄罗斯地铁狗",
+        "desc": "一款节奏飞快的街机游戏，灵感来自莫斯科地铁里真实存在的流浪狗。抛接伏特加、喷出吠叫火焰、烹饪熊，还有更多玩法！你能偷到足够的食物活下去吗？"
+    },
+    "rustyseas": {
+        "title": "Rusty Seas",
+        "desc": "一款复古风格游戏，让人想起 16 位主机时代，并带有一丝 90 年代电脑游戏的味道。你扮演餐馆女服务员 Mirig，她接受了一份前往 Northshore 海滩收集高科技残骸的工作，与形形色色的对手竞争。游戏包含动作玩法、视觉小说剧情片段以及等距视角像素画。"
+    },
+    "rvgl": {
+        "title": "RVGL",
+        "desc": "由 RV Team 制作的《Re-Volt》开源移植版。"
+    },
+    "rwatch": {
+        "title": "R&Watch-Dobtopus",
+        "desc": "一场紧凑的 Boss 连战，富有挑战性却不会过于残酷。画面采用简洁的极简主义风格，视觉效果丰富。"
+    },
+    "sadgod": {
+        "title": "SAD GOD",
+        "desc": "在这款融合平台跳跃、射击与 Roguelike 元素的游戏中，我们邀请你深入布满怪物和陷阱的深渊。从金币中获得力量，从祭坛上取得武器。触碰一颗宝珠，然后在岩浆追上你之前冲回地面。"
+    },
+    "salvagette": {
+        "title": "Salvagette",
+        "desc": "回合制弹幕阶级战争！\n向四个方向滑动以移动。撞击物体可以将其摧毁，但要躲开危险的弹幕。"
+    },
+    "samuraibrothers": {
+        "title": "武士兄弟",
+        "desc": "《武士兄弟》是一款节奏飞快的同屏多人游戏。除单人模式外，还提供两种多人游戏模式。你想与朋友对战？还是组队对抗成群的敌人？"
+    },
+    "sandtrix": {
+        "title": "Sandtrix",
+        "desc": "《Sandtrix》是一款复古落沙解谜游戏，为俄罗斯方块式的玩法带来了独特变化：方块落地后会依照真实物理效果化作沙子，填充周围的空间。要消除线条，你必须让同一种颜色的沙子从屏幕一端连接到另一端，因此比传统的堆方块游戏更具挑战性。"
+    },
+    "santassurprise": {
+        "title": "圣诞老人的惊喜",
+        "desc": "那是平安夜的清晨。整个北极都在为那个送礼与传递欢乐的大夜晚做准备，唯独圣诞老人不见踪影……他跑到森林里执行一项非常重要的任务——给圣诞太太准备一份礼物。她一直想要一只可爱的小狗，但问题是：作坊里可不做小狗！于是今年，圣诞老人深入树林，去拜访当地的雪橇主人，领养一只他家可爱的哈士奇幼犬。这可不容易，但为了让心爱的人开心，一切都是值得的。"
+    },
+    "saprophyte": {
+        "title": "SAPROPHYTE",
+        "desc": "一款科幻潜行恐怖游戏，灵感来自《Zygote》（Oats Studios）、《怪形》（The Thing）、《异形》（Alien）等作品……画面风格则受 Spectrum 平台《Laser Squad》启发。"
+    },
+    "satlovecake": {
+        "title": "撒旦爱吃蛋糕",
+        "desc": "撒旦挥舞着一把能射出电光束的三叉戟，可以把敌人变成蛋糕。迎战成群的敌人和 Boss——然后把他们全都吃掉！"
+    },
+    "satryn": {
+        "title": "Satryn",
+        "desc": "一款混乱而无限的双摇杆射击游戏！12 个可怕的坏蛋（一点也不可爱）、9 种让你忍不住微笑说“我玩得很开心”的强化道具、5 种让这个奇怪之地更加混乱的危险，还有一本随着你的探索逐步揭示有用提示和无用传说的手册，而朋友们的爱会让你变得更强。"
+    },
+    "savant": {
+        "title": "Savant 登塔",
+        "desc": "一颗邪恶的宝珠把 Savant 赶出了他的塔，并将周围的一切变成了危险的敌人！\n\n一路闪避、射击，重新杀回塔顶，在向顶端进发的同时击落一波又一波的敌人！随着进度推进，你会解锁 CD，它们不仅能提供新的背景音乐，还会赋予你强大的新能力！\n\n你能登上塔顶吗？"
+    },
+    "savingprincess": {
+        "title": "拯救公主",
+        "desc": "你是波西亚·克兰（Portia Crane），资产回收专家。\n关于任务，你所知道的全部信息是：\n“如果他们抓到了公主，战争就输了。\n这一切就靠你了。”\n探索一座遍布失控机器的空间站，甚至还有与你目标相同、但意图截然不同的竞争对手——赏金猎人！\n收集升级部件，扩充你可靠的臂炮和盔甲，壮大你的武器库！\n挑战数位 Boss，检验你的实力——其中还有一位超级太空忍者！\n你能救出公主吗？"
+    },
+    "sawa": {
+        "title": "超级神奇马车大冒险",
+        "desc": "《超级神奇马车大冒险》是一款节奏飞快的 2D 射击游戏，故事随机生成。你操控三名沿着马车小径向西迁徙的移民。游戏由一系列短小场景组成，以半随机的方式串联，讲述一段疯狂的冒险故事。"
+    },
+    "scaletheskulltower": {
+        "title": "攀登骷髅塔",
+        "desc": "你能爬上高塔、击败邪恶的死灵法师吗？在平台之间跳跃，把剑掷入墙中，就能造出更多落脚点！对了，还可以在史莱姆身上弹跳。"
+    },
+    "scavenger": {
+        "title": "Scavenger",
+        "desc": "SDL Scavenger 是一款有趣的 2D 游戏，类似《淘金者》（Lode Runner），包含 196 个非常出色的解谜关卡。"
+    },
+    "scavengerofdunomini": {
+        "title": "Dunomini 拾荒者",
+        "desc": "《机器人总动员》遇上俄罗斯方块，再遇上塔防游戏。配对方块、积累资源、守护你的垃圾堆！"
+    },
+    "scottpilgrimex": {
+        "title": "歪小子斯科特 EX",
+        "desc": "扮演斯科特·皮尔格里姆（Scott Pilgrim）、雷蒙娜·弗劳尔斯（Ramona Flowers）及其伙伴，在支离破碎的多伦多展开冒险。这是一款像素风动作冒险格斗游戏：连击、使用武器、完成任务，并用徽章自定义你的角色。"
+    },
+    "sdlbomber": {
+        "title": "SDL Bomber",
+        "desc": "Dave Ashley 制作的《原子炸弹人》（Atomic Bomberman）克隆版。"
+    },
+    "sdlpal": {
+        "title": "仙剑奇侠传",
+        "desc": "《仙剑奇侠传》是一个中文奇幻游戏系列及媒体品牌，核心是姚壮宪创作的九款以中国神话／仙侠为题材的冒险角色扮演电脑游戏。"
+    },
+    "sdlpop": {
+        "title": "SDLPoP",
+        "desc": "《波斯王子》的开源移植版，基于 DOS 版本的反汇编制作，并由 NagyD 扩展了新功能。"
+    },
+    "sdlsopwith": {
+        "title": "SDL Sopwith",
+        "desc": "SDL Sopwith 是游戏《Sopwith》的移植版，原作由加拿大 BMB CompuScience 公司开发。"
+    },
+    "sdlzombies": {
+        "title": "SDLZombies",
+        "desc": "一款僵尸游戏的 Linux 克隆版。你是一只企鹅，僵尸们想抓住你。唯一的生存之道——就是让它们掉进坑里。"
+    },
+    "searchrescue2": {
+        "title": "搜救行动 II",
+        "desc": "开源直升机模拟器。驾驶直升机和飞机，在科西嘉岛、马德里的瓜达拉马山脉、洛杉矶和沙漠地区执行 25 个任务以及自由飞行，在山间、着火建筑和海上定位并营救受难者。"
+    },
+    "secretteagarden": {
+        "title": "秘密茶园",
+        "desc": "一场看似温馨的茶会，你必须为镇民们奉上茶水，同时躲避障碍、巧妙穿行。"
+    },
+    "self": {
+        "title": "Self",
+        "desc": "你是谁？一款关于迷失灵魂的短篇游戏。找回你“自我”的碎片。被更高的存在所触动。"
+    },
+    "septuple": {
+        "title": "Septuple",
+        "desc": "一款关于“七连跳纸片”的精准平台跳跃游戏！由 NNB 创作。"
+    }
+}

@@ -1,0 +1,18 @@
+services:
+  portmaster-website:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: portmaster-website:latest
+    container_name: portmaster-website
+    ports:
+      - "8080:8080"
+    environment:
+      - PORT=8080
+    volumes:
+      # 启用完整 1536 个游戏列表与"导入/已安装管理"功能（需要 game source）。
+      # 没有这个目录时网站仍可用（内置静态 235 个 port），但不能导入。
+      - ../PortMaster-New/ports:/app/PortMaster-New/ports:ro
+      # 离线模式：把 SD 卡挂进容器（可选，按需修改路径）
+      # - /volume1/usbshare:/media/sdcard
+    restart: unless-stopped

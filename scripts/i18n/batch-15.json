@@ -1,0 +1,386 @@
+{
+    "theimpossiblegame": {
+        "title": "The Impossible Game",
+        "desc": "The Impossible Game is a brutally challenging rhythm-based platformer where you control a square navigating a course of obstacles. One wrong move and you start from the very beginning. With pulse-pounding music, pixel-perfect timing, and a built-in level editor, it's simple to learn but nearly impossible to master."
+    },
+    "thelastgame": {
+        "title": "The Last Game",
+        "desc": "Traverse the dungeon in this awesome action / bullet-hell roguelite where every choice could make or break your run. Stack over 130 different items and create powerful synergies to become truly overpowered with 13 unique characters!"
+    },
+    "thelastsummerprologue": {
+        "title": "The Last Summer: Prologue",
+        "desc": "The first three chapters of a cozy isometric story game about a seaside hotel closed for twenty years. Free, in eight languages; the world zooms in on small handheld screens."
+    },
+    "thelegendoflumina": {
+        "title": "The Legend Of Lumina",
+        "desc": "Explore an ancient forest, push blocks to solve puzzles, and search for a way to end the curse on your land."
+    },
+    "thermomorph": {
+        "title": "Thermomorph",
+        "desc": "An Alien-inspired survive-the-night horror game, created in Love2D.\n\nYour crew is dead. Unidentified creatures stalk the halls of your mining ship. Armed with a motion sensor and a flamethrower, you must survive until the escape pod is repaired."
+    },
+    "therush": {
+        "title": "The Rush",
+        "desc": "The Rush is a horizontally scrolling shoot 'em up with graphics inspired by classic space shooters of the MSX. Buckle up and see if you have what it takes to master the highly adaptive Chameleon Quartz space fighter and single-handedly obliterate the alien invaders!"
+    },
+    "thesaloon": {
+        "title": "The Saloon",
+        "desc": "Another reverse-sheepherder game. Rolling rolls your gun; rolling reloads your gun."
+    },
+    "thesphinxoftime": {
+        "title": "The Sphinx of Time",
+        "desc": "Time slowed down -- a little at first, and no one noticed. Then the leaves began to stall in the sky. Join the crew of The Bahamut on a desperate voyage to the end of the universe to restart time itself in this sci-fi, time-warping mystery adventure. Features 30–60 minutes of fiendish puzzles, exploration, and point-and-click storytelling."
+    },
+    "thestarlitescape": {
+        "title": "The Starlit Escape",
+        "desc": "The Starlit Escape! A Game Boy style Metroidvania about exploring a haunted space station and meeting ghosts along the way! Made in the month of October for Halloween"
+    },
+    "thesunandmoon": {
+        "title": "The Sun and Moon",
+        "desc": "The Sun and Moon, the winner of Ludum Dare 29, is a platformer with a unique mechanic: you can dive into the ground. Momentum is conserved but gravity is reversed, letting you fling yourself high into the air or deep beneath the surface. The goal is always straightforward - collect the three orbs in the level and jump into the wormhole - but spikes, endless drops and impossible heights make this more and more difficult.\n\nNote: This is the paid version from Steam"
+    },
+    "theswapper": {
+        "title": "The Swapper",
+        "desc": "A puzzle-platformer set aboard an abandoned space station, built around creating and swapping between clones."
+    },
+    "thewind": {
+        "title": "The Wind",
+        "desc": "The story of Lizzy, a tough and resourceful plainswoman, and her struggle against supernatural forces around her isolated home. A short retro-inspired pixel horror game based on The Wind (2018) directed by Emma Tammi."
+    },
+    "threecoins": {
+        "title": "Insert Three Coins",
+        "desc": "Welcome, rookie. Get your three coins and try your best shot to beat all the arcade machines. This arcade have a single rule: You beat a machine, you get your coin back.\n\nDo you have what it takes to be the arcade king?"
+    },
+    "thunderpunch": {
+        "title": "Thunder Punch",
+        "desc": "Evil alien creatures have invaded!  It's up to you to unleash your THUNDER powers and PUNCH them back to the abyss!\n\nAND REMEMBER: more POWER = more PUNCH!"
+    },
+    "thwack": {
+        "title": "Thwack",
+        "desc": "A funky-legged tennis game. Thwack demo/jam files are already included and ready to go. Optionally, you can purchase the full game and play that instead."
+    },
+    "thysword": {
+        "title": "Thy Sword",
+        "desc": "Thy Sword is a hack n' slash platformer with procedural levels and roguelike elements."
+    },
+    "ticoban": {
+        "title": "Ticoban",
+        "desc": "A Sobokan clone make with Pyxel"
+    },
+    "tileworld": {
+        "title": "Tile World",
+        "desc": "Tile World is a source port clone of Chip's Challenge.\n\nHandheld edition based on: https://github.com/senquack/tileworld-for-handhelds \nUpdated to use 640x480: https://github.com/Slayer366/tileworld-for-handhelds"
+    },
+    "timespinner": {
+        "title": "Timespinner",
+        "desc": "Travel back in time to change fate itself, in this beautifully crafted story-driven adventure, inspired by classic 90s action-platformers."
+    },
+    "tinamp": {
+        "title": "TINAMP",
+        "desc": "TINAMP - This Is Not A Music player is an audio book player application meant to play DRM free audio books.\nIt remembers listening positions, sorts alpha numerically, supports different play speeds, has a sleep timer and equalizer presets.\nIt features a simplistic 16x4 ASCII character UI that adapts to fill the screen as much as possible. It comes with a free English and German audiobook from LibriVox."
+    },
+    "tiny-crate": {
+        "title": "Tiny Crate",
+        "desc": "Tiny Crate is a cute little precision platformer with puzzle elements! Lift and toss crates to traverse over spike pits and reach higher ground! Push yourself and make tight jumps! You got this!"
+    },
+    "tinyrally": {
+        "title": "Tiny Rally: Turbo Tour",
+        "desc": "Start your engines! It's time to race! Tiny Rally: Turbo Tour is a small arcade rally racing game made for #LOWREZJAM2020."
+    },
+    "tinystg": {
+        "title": "TinySTG",
+        "desc": "TinySTG is a vertical scrolling shooting game, reminiscent of titles such as 1942 ﻿and the ﻿Raiden﻿ series. Maneuver enemy bullets, earn powerups, and defeat epic bosses!"
+    },
+    "tinytowndefense": {
+        "title": "Tiny Town Defense",
+        "desc": "Follow the command of mayor L.T. and defend your tiny town from the hordes of imps.\n\nAddicting gameplay with meta progression and upgrades will make sure you will have a great time!"
+    },
+    "tinyworldracing": {
+        "title": "Tiny World Racing",
+        "desc": "Blast your way through a variety of environments in 20 tracks across 5 different tournaments. From crumbling castles to volcanic islands, you'll need to master all kinds of terrain to become the world's best racer."
+    },
+    "titan_tactics": {
+        "title": "Titan Tactics",
+        "desc": "A follow up to Pocket Tactics, Titan Tactics is inspired by the awesome tactic games of the 90s. Fight with your allies and uncover the mysteries of the kingdoms of Tyrmyr and Skathi!"
+    },
+    "titanion": {
+        "title": "Titanion",
+        "desc": "Strike down super high-velocity swooping insects.\n\nFixed shooter in the good old days, 'Titanion'.\n\nAvoid incoming bullets and strike down all enemies. At the title screen, you can select a game mode (CLASSIC, BASIC, MODERN)."
+    },
+    "tmntsr": {
+        "title": "TMNT: Shredder's Revenge",
+        "desc": "Shredder's Revenge is a side-scrolling action brawler with a pixelated artstyle. The player assumes control of Leonardo, Donatello, Michelangelo, Raphael, April O'Neil, Master Splinter, and unlockable character Casey Jones as they combat opponents including the Foot Clan, Krang, Bebop and Rocksteady, and Shredder in locations ranging from New York City sewers to Dimension X."
+    },
+    "to_the_moon": {
+        "title": "To the Moon",
+        "desc": "A unique & non-combat story-driven experience · Innovative mix between adventure game elements and classic RPG aesthetics. A story-driven experience about two doctors traversing backwards through a dying man's memories to artificially fulfill his last wish."
+    },
+    "tohoumeijinka": {
+        "title": "Touhou Meijinka ~ Song of Divine Tempest",
+        "desc": "Based on an original screenplay by Emiko Hosokawa, you take control of one of four humanoids to set out and find the source of the concert. Originally based on a fangame album featuring an original score by Chuhou Joutai creator Susumu Takajima, you must traverse six stages of varying terrain to find the concert's mastermind. Whether you're alone or with a friend*, your own danmaku is imperative. This will not be an easy journey - you must dodge your enemies' danmaku and overcome their spell cards."
+    },
+    "tomb.raider.1": {
+        "title": "Tomb Raider I",
+        "desc": "An open source port of Tomb Raider 1 using OpenLara engine by xProger."
+    },
+    "tombrobo": {
+        "title": "Tomb Robo",
+        "desc": "A platformer-puzzler. Robo-hop n' roll  your way through each tricky stage! But beware, don't waste your jumps!"
+    },
+    "tomomi": {
+        "title": "TOMOMI",
+        "desc": "A new superweapon has been developed by the evil organization Animalia.\nEnter Tomomi, a hero for hire. Joining her is Riko, the supporter.\nTheir mission...infiltrate the Animalia complex and stop their evil plans!\nWill Tomomi and Riko be able to find and destroy the new weapon!?"
+    },
+    "topnep": {
+        "title": "Dimension Tripper Neptune TOP NEP",
+        "desc": "Guide Older Neptune as she takes to the skies with the help of her state-of-the-art Generator Unit! Combat through five unique stages and bosses based on the Gamindustri Nations. Blast through fast-moving obstacles and even fight some familiar Neptunia enemies and bosses! And if you gather enough coins on each stage, a friend will assist you on attacks. Challenge yourself and see what your highest score can be! Now, put on your gaming goggles, Maverick, and ready up for the wildest Neptunia ride of your life!"
+    },
+    "torustrooper": {
+        "title": "Torus Trooper",
+        "desc": "Speed! More speed! Race a ship down a twisting torus, shoot through barrages of bullets and beat the clock. Destroying bosses and reaching score targets adds time; losing a ship takes it away."
+    },
+    "touhoucirno": {
+        "title": "Touhou: Cirno in Streets of Frog",
+        "desc": "Yokai Mountain Megacity is under attack by the criminal Frog Syndicate, and it's up to the strongest undercover fairy police officer to stop it! Punch, kick and parry your way through an onslaught of pizza-throwing knights, pop culture references, frogs and breakable crates in this smash hit that'll make your fingers bleed! Battle your way through 10 stages of frogs, fairies and ghost cosplayers in this frantic arcade action game!"
+    },
+    "touhoumeishuugeki": {
+        "title": "Touhou Meishuugeki ~ Cursed Sweeper and Bewildering Parallel",
+        "desc": "Touhou Meishuugeki ~ Cursed Sweeper and Bewildering Parallel is a Touhou Project fangame developed by Drillimation Systems in collaboration with E. Enthusiasm. The game centers on a mysterious substance created by the Gensokyo Socialite Order under the name of glohm, who plans to use it to sabotage an upcoming autumn equinox festival hosted by Queen Marisa in Kozankyo in the Federal Kingdom of Gensokyo. Unlike the previous two SNES-style fangames, the graphics are more detailed complete with CD-quality audio."
+    },
+    "towardsthepantheones": {
+        "title": "Towards The Pantheon: Escaping Eternity",
+        "desc": "A prequel mystery game that follows the journey of a soldier before the events of the full-length RPG, Towards The Pantheon. Players must solve puzzles, explore bizarre environments, and make sense of the soldier's situation."
+    },
+    "towerbabe": {
+        "title": "Tower Babe",
+        "desc": "The evil wizard, Doodldorf, has taken your hot girlfriend and trapped her at the top of his tower. Run and jump to the top to save her! Developed by Keyslam and poltergasm for the 1-BIT JAM #4."
+    },
+    "towerbag": {
+        "title": "TowerBag",
+        "desc": "Play as a little lonely skull, carry your TowerBag and face the evil creatures of the forest. This is a Tower Defense Game, but with only one Tower. Made by Matheus Cunegato and Rodolfo Salazar."
+    },
+    "towerfall": {
+        "title": "TowerFall Ascension",
+        "desc": "\nTowerFall Ascension redefines archery combat, delivering adrenaline-pumping versus matches for up to 4 players. With its intense battles and easy-to-grasp mechanics, every moment is filled with heart-pounding action. And now, dive into the solo or duo Quest mode for an electrifying single-player adventure like never before."
+    },
+    "towerfortress": {
+        "title": "Tower Fortress",
+        "desc": "A mysterious tower has risen! It emits plumes of noxious green smoke from\nits summit making people sick. Strange creatures infest the tower but if\nnobody tries to ascend it we will all be doomed!\n\nAre you that hero?....."
+    },
+    "towerjumper": {
+        "title": "TowerJumper",
+        "desc": "A clone of the popular tower-jumping mobile game: spin the tower to guide a bouncing ball down through the gaps, avoiding the coloured danger segments. Levels are randomly generated."
+    },
+    "toziuha": {
+        "title": "Toziuha Night: Dracula's Revenge",
+        "desc": "Toziuha Night Dracula's Revenge is a 2D side-scrolling action platformer with classicvania style. Travel through different linear maps set in a dark fantasy world; such as a gloomy forest and  Count Dracula's castle. Play as Xandria, a beautiful and skilled alchemist who, using an iron whip, fights against the most fearsome demons and other alchemists. Find out more about this tragic story of a girl who fights with a whip of iron chains, a cruel reminder of a tragic past. "
+    },
+    "toziuha2": {
+        "title": "Toziuha Night - Order of the Alchemists",
+        "desc": "This is the story of Xandria, an iron alchemist. She seeks revenge regardless of the consequences. To achieve it, Xandria fights with a powerful whip and the power of chemical elements. Find out more about her in this modern metroidvania adventure"
+    },
+    "trasmoz": {
+        "title": "Trasmoz Legends Arcade Edition",
+        "desc": "Step into the final chapter of the Trasmoz saga, a story that began with critically acclaimed homebrew hits on ZX Spectrum and Amstrad CPC. Now, in this arcade-style adventure, you will experience the definitive version of the Trasmoz series as it would have been imagined in the golden age of arcades. Trasmoz Legends Arcade Edition is a special edition of the game intended for arcade cabinets and CRT screens. "
+    },
+    "treehouse": {
+        "title": "The Treehouse Man",
+        "desc": "A horrible corruption has forced the children of the forest into hiding. They confide in the Treehouse Man, but their prayers remain unanswered. Baptized into the group, you must take the hallowed boat on an odyssey to save your brothers and sisters before the silence kills them.  \nThe Treehouse Man offers a seamless combination of real-time and turn-based combat, requiring equal amounts of execution and strategy to overcome. Configure the hallowed boat to your liking with different weapons, upgrades and travel companions. Explore the winding rivers of the corrupt forest, meeting all of its quirky inhabitants, friends and foes alike. "
+    },
+    "trianglerun": {
+        "title": "Triangle Run",
+        "desc": "Run as far as you can, Triangle! Made by Terry Cavanagh for the #stopwaitingforgodot game jam."
+    },
+    "trickykeys": {
+        "title": "Tricky Keys",
+        "desc": "Your computer has been infected! Go through level to level platforming and solving puzzles with a Virus looming over your shoulder, restricting your movement and even outright taking control!"
+    },
+    "trickykeys2": {
+        "title": "Tricky Keys 2",
+        "desc": "Replay and reestablish your connection to the world of Tricky Keys in this old-school puzzle platforming adventure!\n\nEquip your AI assistant with the right combination of instructions and collaborate to solve each level, avoiding the hazards along the way."
+    },
+    "triggerrally": {
+        "title": "Trigger Rally",
+        "desc": "Trigger is a free 3D rally car racing game. Fun for all the family!\nTrigger comes with a number of challenges where you have to race several tracks to finish each challenge."
+    },
+    "tripleswaptower": {
+        "title": "Triple Swap Tower",
+        "desc": "Triple Swap Tower is a frantic roguelite which puts you in control of three different heroes. Swap fast between them as you fell waves of enemies, then power them up! How will you build your party?"
+    },
+    "tripletrouble": {
+        "title": "Triple Trouble",
+        "desc": "\"Triple Trouble\" is a short pixel-art point & click adventure. It's the fifth installment of our running series featuring Ines and her uncle Lee. As usual it can be enjoyed as a standalone game, and this time with 78% more pixels!\n\nYou play as aspiring writer Ines, on the day of her 20th birthday. Uncle Lee had the most amazing idea for a birthday present, which can only mean trouble. As if it wasn't enough, he just triplicated himself—it can only mean TRIPLE TROUBLE.\n"
+    },
+    "trogdorrb": {
+        "title": "Trogdor Reburninated",
+        "desc": "Trogdor Reburninated is a fan-made recreation of Trogdor for PC and consoles."
+    },
+    "trolley.delayma": {
+        "title": "Trolley Delayma",
+        "desc": "A compact puzzle game where you reroute tracks to save victims and stall the inevitable. Combine quick thinking with fast reactions as you try to rescue everyone -- yourself included."
+    },
+    "tsc": {
+        "title": "The Secret Chronicles of Dr. M.",
+        "desc": "A 2D side-scrolling platformer, forked from Secret Maryo Chronicles, with hand-drawn graphics, its own soundtrack, an overworld map and a full level editor with in-game scripting."
+    },
+    "tsunderswap": {
+        "title": "TS Underswap",
+        "desc": "TS!Underswap is an unofficial fan-made reimagining of Toby Fox's UNDERTALE, made by Team Switched (TS).\n\nThe official DEMO features the first two areas, Ruined Home and Starlight Isles!"
+    },
+    "tube64": {
+        "title": "Tube64",
+        "desc": "Tube is a little known game from Bullfrog developed for M$ DOS, released in 1994.\n"
+    },
+    "tukiyono": {
+        "title": "TUKIYONO",
+        "desc": "This is a fairly high difficulty bullet hell shooter. It is a total of 4 stages + a last boss. Let's go for it..."
+    },
+    "tumbledown": {
+        "title": "Tumbledown Drive",
+        "desc": "Drive, jump, and honk your way to the top of this exceedingly punishing platformer. Be careful, it's a long, long way down if you fall. Includes controller support, a speedrun timer, regular secrets, and secret secrets."
+    },
+    "tumikifighters": {
+        "title": "TUMIKI Fighters",
+        "desc": "Tumiki Fighters brings a different twist to the side-scrolling shooter genre. With simple 3D graphics, the player has to control a ship and shoot down the enemies. The player can swoop in and attach the wreckage to its own hull for bonus points and protection from enemy attacks. ."
+    },
+    "turbotabletennis": {
+        "title": "TurboTableTennis",
+        "desc": "Ping pong return challenge."
+    },
+    "tutoretta": {
+        "title": "Tutoretta's Easy Quest",
+        "desc": "Short First Person Dungeon Crawler with PixelArt and Paper-like graphics."
+    },
+    "tuxaqfh": {
+        "title": "Tuxedo T. Penguin: A Quest for Herring",
+        "desc": "Tuxedo T. Penguin: A Quest for Herring is a 3D platformer where you guide Tux (or his girlfriend Gown) through island levels collecting hidden herring while dodging killer whales and leopard seals."
+    },
+    "tuxfootball": {
+        "title": "Tux Football",
+        "desc": "Tux Football is a great 2D soccer (sometimes called football) game. It's bringing old style gameplay from DOS times back to your handheld with up to date graphics! It's gameplay is similar to old classics such as Amco's Kick Off and Sensible Software's Sensible Soccer."
+    },
+    "tuxpuck": {
+        "title": "TuxPuck",
+        "desc": "TuxPuck is an air hockey game and clone of the Amiga/Atari ST game Shufflepuck Café. The player moves a bat around a table and tries to knock the puck past the opponent's defense. After either party has reached 15 points, the match is over."
+    },
+    "tvruhh": {
+        "title": "The Void Rains Upon Her Heart",
+        "desc": "Help her heart battle tough bosses in this Boss Rush, Bullet-hell with rogue-like elements. Fight through several randomly chosen boss battles leading up to a final battle. Each defeated monster will give her random gifts that power up her heart. Don't let her heart break!"
+    },
+    "twill": {
+        "title": "Twill Studio",
+        "desc": "A groovebox for handhelds. Write songs in a piano roll with synths built on Emilie Gillet's open-source eurorack code (MIT) and sampler kits, arrange clips, automate sounds and effects, mix, and render to WAV. Plays along with USB MIDI keyboards and synths."
+    },
+    "twodie": {
+        "title": "Two Die",
+        "desc": "Two Die is a turn-based, tactical, roguelike RPG where every action is determined by the roll of two six sided dice and every action requires to spend points. You choose a character out of 3 standard classes (warrior, rogue and mage) and embark on a quest where all encounters will be played through dice rolls.  Battle enemies to upgrade your character and discover what hides in your lost memories."
+    },
+    "ubermoshcollection": {
+        "title": "Ubermosh Collection",
+        "desc": "Collection of all the 8 games of the saga.\nOmega and Vol7 suggested only with device with 2 gb or more of ram, but works also on lower specs devices, often with very long boot time (up to 3 min for these two for the first boot). Jelos could have weird visualization of some menu sometimes but the interaction works and the gameplay works as espected."
+    },
+    "udlrmodify": {
+        "title": "UDLR_Modify",
+        "desc": "Aberration: A temporary change from the typical or usual way of behaving. To reach your goal, you must change yourself.\n\nThis game can be difficult, but the difficulty curve dips down every time a new mechanic is introduced. If you get stuck, don't be afraid to skip ahead - there is no penalty for doing so!"
+    },
+    "udongeinx": {
+        "title": "Udongein X",
+        "desc": "Mega Man X inspired Touhou fan game starring Reisen Udongein Inaba!"
+    },
+    "ultimatestunts": {
+        "title": "Ultimate Stunts",
+        "desc": "Ultimate Stunts is a remake of the famous DOS-game stunts. Racing in Ultimate Stunts involves some really spectacular stunts, like loopings, corkscrews, bridges to jump over."
+    },
+    "ultimatetapankaikki": {
+        "title": "Ultimate Tapan Kaikki",
+        "desc": "A simple top-down shooter."
+    },
+    "ultionus": {
+        "title": "Ultionus",
+        "desc": "The galactic heroine Serena S and her best friend Balzac have saved the Universe again! She posts her victory on Spacebook only to be trolled by a misogynistic self proclaimed space prince. Time to make him pay! Ultionus is a love-letter to the home computer and arcade games of the late 80s and early 90s! It's kinda a spiritual successor to Phantis/Game Over II. Huge Thanks goes to Darkfalzx for making this game!"
+    },
+    "ultracoredive": {
+        "title": "ULTRA CORE DIVE",
+        "desc": "SHOOT AND DODGE your way through the underground arenas in this Dark Chaotic Arcade Twinstick Shooter! Don't get consumed by the noise! "
+    },
+    "unciv": {
+        "title": "Unciv",
+        "desc": "Unciv is a free, open-source remake of Civilization V with a simple, lightweight design. It focuses on strategy, exploration, and building your empire"
+    },
+    "undergrave": {
+        "title": "Undergrave",
+        "desc": "Undergrave is a tactical roguelike in which every try will challenge you with a new adventure, where moving, jumping, managing your stamina, dashing and throwing your sword away strategically is vital for success."
+    },
+    "undertale": {
+        "title": "Undertale",
+        "desc": "UNDERTALE! The RPG game where you don't have to destroy anyone."
+    },
+    "undivine": {
+        "title": "Undivine",
+        "desc": "A dark metroidvania with RPG elements, Undivine challenges you to explore, battle, and uncover secrets in a desolate, interconnected world. Customize your abilities, wield unique weapons, and delve into deep lore filled with mystery."
+    },
+    "unfathomable": {
+        "title": "Unfathomable!",
+        "desc": "Unfathomable! is a first person dungeon crawler featuring 13 randomly generated levels. Delve into ancient and forgotten labyrinths. Explore and collect gear while facing unearthly monsters inspired by Lovecraftian fiction."
+    },
+    "ungratefulbirdsngd": {
+        "title": "Ungrateful Birds: No Good Deed",
+        "desc": "Late one night, you walk through a forest and hear the distressed cries of caged birds echoing around you. Someone must set them free, and you're the only one there. But be warned: when freed, these confused and angry birds will turn on you. Journey through five environments, rescuing ten types of birds across dozens of stages."
+    },
+    "unlevel": {
+        "title": "Unlevel",
+        "desc": "Unlevel is a small puzzley platformer where you control a cute little penguin. They cannot do much except going left and right, but you can tilt the level to help them reach new heights."
+    },
+    "unlikely": {
+        "title": "Unlikely",
+        "desc": "Unlikely is a dice game with a hungry clown. Roll the dice to score points; reach 10 points to advance. If you exceed 10 points, you get an extra roll. You can also roll the big die for a bonus card, but there’s only a 66.6% chance of success."
+    },
+    "unwin": {
+        "title": "Unwin",
+        "desc": "Unwin is a one screen Sokoban puzzle game where you use the 'Unwin' button to uncollect stars, independent of Undo. Use the Stars to collect the Stars then make it to the exit."
+    },
+    "upaon": {
+        "title": "Upaon: A Snake's Journey",
+        "desc": "Help this sympathetic Snake on her journey to the hidden treasure, solve puzzles that mix mechanics of the classic game Snake with Sokoban"
+    },
+    "upo": {
+        "title": "Upo",
+        "desc": "Upo is a procedurally generated music game.\nYour goal is to avoid collision with flying objects in rhytm to the music.\n"
+    },
+    "uqm": {
+        "title": "Ur-Quan Masters",
+        "desc": "The Ur-Quan Masters is a 2002 open source fangame modification, based on the action-adventure science fiction game Star Control II.\n\n!!!Warning!!! This is a 369MB package and will take a while to download and install."
+    },
+    "urguys": {
+        "title": "U R 4 GUYS",
+        "desc": "You are four guys, but you only have two thumbs. This \"single-player co-op\" game will test the relationship between your brain and your hands. Each of the four guys is bound to a different input (left stick, right stick, dpad, face buttons), and you control them all simultaneously. Survive waves of foes, climb the leaderboard, and clear the game to unlock a secret."
+    },
+    "ut99": {
+        "title": "Unreal Tournament '99",
+        "desc": "Unreal Tournament is Epic's 1999 arena first-person shooter. This PortMaster package runs the OldUnreal 469e Linux ARM64 update with a native OpenGL ES 2 renderer and handheld controls inspired by UT99-Android."
+    },
+    "vacuoussugarquest": {
+        "title": "Vacuous Sugar Quest",
+        "desc": "Play as Vac, an adventurer trying to climb Sugar Mountain to prove her sugar gliding abilities!"
+    },
+    "valhalla": {
+        "title": "VA-11 Hall-A: Cyberpunk Bartender Action",
+        "desc": "VA-11 HALL-A: Cyberpunk Bartender Action is a booze em' up about waifus, technology, and post-dystopia life. In this world, corporations reign supreme, all human life is infected with nanomachines designed to oppress them, and the terrifying White Knights ensure that everyone obeys the laws.."
+    },
+    "vampiregarden": {
+        "title": "Vampire Garden",
+        "desc": "You are a vampire tending to your garden. Be wary of the sun; the light that gives your plants life will take yours away. Grow your garden across 83 levels."
+    },
+    "vampiresbestfriend": {
+        "title": "Vampire's Best Friend",
+        "desc": "Vampire hunters are after a mischievous vampire girl, and it's up to her pet bat to save the day. Flap through peril in this open-ended precision “batformer” with a unique control scheme that re-contextualizes precision platformer trappings and flips them upside-down!"
+    },
+    "vanillara": {
+        "title": "VanillaRA",
+        "desc": "Vanilla Conquer is a fully portable version Command and Conquer Red Alert."
+    },
+    "vanillatd": {
+        "title": "VanillaTD",
+        "desc": "Vanilla Conquer is a fully portable version Command and Conquer Tiberium Dawn."
+    }
+}

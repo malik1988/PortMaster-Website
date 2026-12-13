@@ -15,6 +15,12 @@ async function fetchText(url) {
     return portsResponse.text();
 }
 
+// Local preview: serve.js exposes the checked-out PortMaster-New/ports tree
+// under /api, so localhost reads game data from disk instead of GitHub.
+const PM_LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/i.test(window.location.hostname)
+    ? { data: '/api/', ports: '/api/ports/' }
+    : null;
+
 function updateElement(element, props, children) {
     if (props) {
         for (const [name, value] of Object.entries(props)) {
@@ -175,7 +181,9 @@ function getFirmwareNames() {
 
 async function fetchDeviceInfo() {
     try {
-        return await fetchJson('https://raw.githubusercontent.com/PortsMaster/PortMaster-Info/main/device_info.json'); // Replace 'YOUR_JSON_URL_HERE' with the actual URL of your JSON data.
+        return await fetchJson(PM_LOCAL
+            ? `${PM_LOCAL.data}device_info.json`
+            : 'https://raw.githubusercontent.com/PortsMaster/PortMaster-Info/main/device_info.json');
     } catch (error) {
         console.error('Error fetching JSON data:', error);
         return {};
@@ -207,7 +215,9 @@ function deviceInfoToDevices(deviceInfo, deviceCounts) {
 
 async function fetchPorters() {
     try {
-        return await fetchJson('https://raw.githubusercontent.com/PortsMaster/PortMaster-Info/main/porters.json'); // Replace 'YOUR_JSON_URL_HERE' with the actual URL of your JSON data.
+        return await fetchJson(PM_LOCAL
+            ? `${PM_LOCAL.data}porters.json`
+            : 'https://raw.githubusercontent.com/PortsMaster/PortMaster-Info/main/porters.json');
     } catch (error) {
         console.error('Error fetching JSON data:', error);
         return {};
@@ -217,8 +227,12 @@ async function fetchPorters() {
 async function fetchPorts() {
     try {
         const [portsData, statsData] = await Promise.all([
-            fetchJson('https://raw.githubusercontent.com/PortsMaster/PortMaster-Info/main/ports.json'), // Replace 'YOUR_JSON_URL_HERE' with the actual URL of your JSON data.
-            fetchJson('https://raw.githubusercontent.com/PortsMaster/PortMaster-Info/main/port_stats.json'), // Replace 'YOUR_JSON_URL_HERE' with the actual URL of your JSON data.
+            fetchJson(PM_LOCAL
+                ? `${PM_LOCAL.data}ports.json`
+                : 'https://raw.githubusercontent.com/PortsMaster/PortMaster-Info/main/ports.json'),
+            fetchJson(PM_LOCAL
+                ? `${PM_LOCAL.data}port_stats.json`
+                : 'https://raw.githubusercontent.com/PortsMaster/PortMaster-Info/main/port_stats.json'),
         ]);
 
         const ports = Object.values(portsData.ports);
@@ -237,7 +251,11 @@ async function fetchPorts() {
 function fetchReadme(port) {
     try {
         const name = port.name.replace('.zip', '');
-        
+
+        if (PM_LOCAL && port.source.repo !== 'multiverse') {
+            return fetchText(`${PM_LOCAL.ports}${encodeURIComponent(name)}/README.md`);
+        }
+
         if (port.source.repo === 'multiverse') {
             return fetchText(`https://raw.githubusercontent.com/PortsMaster-MV/PortMaster-MV-New/main/ports/${encodeURIComponent(name)}/README.md`);
         }
@@ -318,6 +336,9 @@ function getImageUrl(port) {
     const name = port.name.replace('.zip', '');
     const imageName = port.attr.image.screenshot;
     if (imageName !== null) {
+        if (PM_LOCAL) {
+            return `${PM_LOCAL.ports}${encodeURIComponent(name)}/${encodeURIComponent(imageName)}`;
+        }
         if (port.source.repo === 'main') {
             return `https://raw.githubusercontent.com/PortsMaster/PortMaster-New/main/ports/${encodeURIComponent(name)}/${encodeURIComponent(imageName)}`;
         } else if (port.source.repo === 'multiverse') {
@@ -325,7 +346,7 @@ function getImageUrl(port) {
         }
     }
 
-    return 'https://raw.githubusercontent.com/PortsMaster/PortMaster-Website/main/no.image.png';
+    return PM_LOCAL ? 'no.image.png' : 'https://raw.githubusercontent.com/PortsMaster/PortMaster-Website/main/no.image.png';
 }
 
 function getPorterUrl(porter) {
@@ -364,6 +385,49 @@ function createContainerError(message) {
 //#endregion
 
 //#region Create and update cards
+// Multi-select for the import page. Persisted so a choice made on the games
+// list is still there when import.html opens (same origin, same browser).
+const IMPORT_SELECTION_KEY = 'pm_import_selection';
+
+function getImportSelection() {
+    try {
+        const saved = JSON.parse(localStorage.getItem(IMPORT_SELECTION_KEY) || '[]');
+        return new Set(Array.isArray(saved) ? saved : []);
+    } catch (error) {
+        return new Set();
+    }
+}
+
+function saveImportSelection(selection) {
+    try {
+        localStorage.setItem(IMPORT_SELECTION_KEY, JSON.stringify([...selection]));
+    } catch (error) {
+        // storage unavailable (private mode / quota)
+    }
+}
+
+function createImportCheckbox(port) {
+    const checkbox = createElement('input', {
+        type: 'checkbox',
+        className: 'form-check-input import-select position-absolute top-0 end-0 m-2',
+        title: '选择此游戏用于导入',
+        checked: getImportSelection().has(port.name),
+    });
+    checkbox.value = port.name;
+    checkbox.addEventListener('click', event => event.stopPropagation());
+    checkbox.addEventListener('change', () => {
+        const selection = getImportSelection();
+        if (checkbox.checked) {
+            selection.add(port.name);
+        } else {
+            selection.delete(port.name);
+        }
+        saveImportSelection(selection);
+        window.dispatchEvent(new CustomEvent('pm-selection-change', { detail: { size: selection.size } }));
+    });
+    return checkbox;
+}
+
 function createCard(port) {
     const cardUrl = getCardUrl(port);
     const imageUrl = getImageUrl(port);
@@ -379,7 +443,8 @@ function createCard(port) {
     
 
     return createElement('div', { className: 'col' }, [
-        createElement('div', { className: 'card h-100 shadow-sm' }, [
+        createElement('div', { className: 'card h-100 shadow-sm position-relative' }, [
+            createImportCheckbox(port),
             createElement('a', { href: cardUrl, className: 'ratio ratio-4x3 update-anchor' }, [
                 createElement('img', {
                     src: imageUrl,
@@ -441,6 +506,11 @@ function createCard(port) {
 }
 
 function updateCard(card, port, selectedDevices, firmwareNames) {
+    const importBox = card.querySelector('.import-select');
+    if (importBox) {
+        importBox.checked = getImportSelection().has(port.name);
+    }
+
     const deviceDetails = port.attr.avail.map(support => {
         const [deviceCode, firmwareCode] = support.split(':');
         const device = selectedDevices[deviceCode];

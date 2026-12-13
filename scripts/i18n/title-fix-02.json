@@ -1,0 +1,374 @@
+{
+  "minidoom": {
+    "title": "MiniDoom",
+    "desc": "《MiniDOOM》是一款非常简短的致敬游戏，基于《毁灭战士 1》。它将这款经典第一人称射击游戏改造成 2D 动作平台游戏。收集钥匙，用《毁灭战士》经典的武器、强化道具和敌人闯过 5 个关卡。"
+  },
+  "minidoom2": {
+    "title": "Mini Doom II",
+    "desc": "如果《毁灭战士》不是第一人称射击游戏，而是平台跳跃游戏呢？答案就是《MiniDoom 2》——一款向《毁灭战士》系列致敬的同人游戏，将其重新想象为 2D 复古平台游戏。它把深受喜爱的经典 DOOM 敌人和武器，与《魂斗罗》《合金弹头》等 8"
+  },
+  "minit": {
+    "title": "Minit",
+    "desc": "《Minit》是一款奇特的小冒险，每次只能玩六十秒。走出家门，帮助古怪的居民，揭开无数秘密，击败危险的敌人，所有努力都为了解除那个每过一分钟就结束一天的倒霉诅咒。"
+  },
+  "mire": {
+    "title": "Mire",
+    "desc": "《Mire》就像一个非常袖珍的银河恶魔城游戏，但没有任何区域被锁住。你可以按任意顺序前往任何地方。有些「升级」也许有用，但并非必需，你只挑自己想要的拿就行。游戏更侧重于探索：看到屏幕角落里的某样东西，然后想办法过去。"
+  },
+  "mobility": {
+    "title": "Mobility",
+    "desc": "《Mobility》是一款讲究杂技般精准操作的平台跳跃游戏。扮演一名正在受训的飞船机械师，在「Mobility」——这个闻名整个银河系的传奇维修工联盟中步步高升。"
+  },
+  "momo": {
+    "title": "MOMO",
+    "desc": "一只住在你掌机里的小型电子生物。它会注意到你、做出反应，用自己的声音叽叽喳喳，打盹、做梦，并在你离开期间记着你。每一只 MOMO 都与众不同。"
+  },
+  "moonstriker": {
+    "title": "MoonStriker",
+    "desc": "《MoonStriker》是一款纵向卷轴射击游戏。玩家飞船既可以用普通射击攻击，也可以用锁定激光：在按住射击键的同时把瞄准框移到敌人身上即可。初始可锁定 5 道激光，通过收集强化道具可以增加数量。游戏提供 7 关街机模式（含 3 个难度等级"
+  },
+  "motionrec": {
+    "title": "MotionRec",
+    "desc": "《MotionRec》是一款录制类解谜动作游戏，通过录制并回放自己的动作来推进关卡。"
+  },
+  "mreader": {
+    "title": "mReader",
+    "desc": "适用于 PortMaster 设备的 .epub 和 .txt 阅读器。由 ealang 从 pixel-reader 移植而来。把书籍放到 /ports/mreader/Books，或通过图形界面导航到任意位置。额外字体可添加到 /mre"
+  },
+  "multris": {
+    "title": "Multris",
+    "desc": "《俄罗斯方块》的一个版本，使用随机生成的、大小不一的多连方块。"
+  },
+  "murtop": {
+    "title": "Murtop",
+    "desc": "节奏飞快的街机游戏，动作元素满满，仿佛直接从 80 年代穿越而来——《打空气》遇上《炸弹人》。"
+  },
+  "musudoku": {
+    "title": "muSudoku",
+    "desc": "数独游戏，谜题在设备上生成，每道题都只有一个解，并按解题所需技巧分为从「简单」到「大师」的等级。支持钢笔和铅笔笔记、撤销与重做、可选的解析提示、九种主题、统计信息和谜题包。"
+  },
+  "nam": {
+    "title": "NAM",
+    "desc": "《NAM》使用 Alexey Khokholov 开发的 Rednukem 开源移植引擎。"
+  },
+  "nebulus": {
+    "title": "Nebulus",
+    "desc": "在这款解谜平台游戏中，你要帮助一个可爱的绿色小家伙关掉某种「邪恶」装置。「断电开关」藏在\n高塔的某处。在通往目标的路上，你需要躲开许多\n守卫高塔的奇怪机器人。"
+  },
+  "nehonobasa": {
+    "title": "NEHONOBASA",
+    "desc": "这是一款弹幕射击游戏。它可能很难。击败全部 4 关以及最终首领。"
+  },
+  "ner": {
+    "title": "Ner",
+    "desc": "《Ner》是一款氛围恐怖游戏，场景设在一座荒凉的地下设施，你唯一的选择就是不断向更深的黑暗未知下潜。"
+  },
+  "netouchezpas5": {
+    "title": "Ne Touchez Pas 5",
+    "desc": "用六个各具特色的角色闯过 100 个关卡，每个角色的操作方式都不同。躲开致命风扇、避开激光、按下开关、收集比特，纵身跃入虚空以继续前进。"
+  },
+  "neverball": {
+    "title": "Neverball",
+    "desc": "倾斜地面，让球在限定时间内滚过障碍赛道。如果球掉落或时间耗尽，就会失去一颗球。\n\n收集硬币可打开出口并获得额外球体。红色硬币值 5 枚，蓝色硬币值 10 枚。集满 100 枚硬币可奖励一颗球。\n\n包含 Neverputt。 "
+  },
+  "neverball#1": {
+    "title": "Neverputt",
+    "desc": ""
+  },
+  "nezumidash": {
+    "title": "NEZUMIDASH ",
+    "desc": "控制老鼠，向目标冲刺。每关散落着 5 枚硬币，尽量多收集。通关全部 20 关并至少收集 70 枚硬币！ "
+  },
+  "nicechess": {
+    "title": "NiceChess",
+    "desc": "《NiceChess》以 Brutal Chess 0.5.2 为基础，更新为使用 SDL2，并加入了一些贴心的易用性改进。\n"
+  },
+  "nidhogg": {
+    "title": "Nidhogg",
+    "desc": "《Nidhogg》是一款屡获殊荣的史诗级击剑拉锯战游戏，充满优雅的杂技动作和笨拙的刺击。线下对骂与兴奋尖叫在所难免，在这场终极双人对决中展开快节奏的击剑与近战交锋。\n竞技场向两个方向延伸，但击败对手只能让你推进一段距离。胜负不由一次击杀决定"
+  },
+  "njam": {
+    "title": "NjAM",
+    "desc": "最令人上瘾的免费吃豆人游戏"
+  },
+  "nkaruga": {
+    "title": "nKaruga",
+    "desc": "一款超酷的2D弹幕射击游戏。"
+  },
+  "noiz2sa": {
+    "title": "Noiz2sa",
+    "desc": "抽象的射击游戏《Noiz2sa》。"
+  },
+  "nonny": {
+    "title": "Nonny",
+    "desc": "《Nonny》是一款简单的数织（nonogram）游戏，让你可以游玩并创作数织谜题！"
+  },
+  "noskin": {
+    "title": "NO-SKIN",
+    "desc": "《NO-SKIN》是一款以恐怖氛围和流畅而复杂玩法为特色的 Roguelike 游戏。直面这座房子每个角落隐藏的恐怖，揭开“无皮人”的真实身份！ "
+  },
+  "nox-decomp": {
+    "title": "Nox-Decomp",
+    "desc": "这可能是你从未玩过的最有趣的动作角色扮演游戏，并且支持多人游戏。这是一款出色的动作/RPG 混合游戏，玩法非常独特。你名叫杰克·莫尔（Jack Mower），是个20世纪的家伙，碰巧通过电视机被吸进了 Nox 的世界。世界陷入危险，你必须拯"
+  },
+  "npuzzle": {
+    "title": "NPuzzle",
+    "desc": "《NPuzzle》是一款类似15数码的滑块游戏，你需要按顺序重新排列方块。"
+  },
+  "ocda": {
+    "title": "OCDA",
+    "desc": "《OCDA》是一款精准平台跳跃游戏，你要扮演一个会动的土豆——而且不知怎么的，它还识字。\n在各个关卡中奔跑跳跃，寻找秘密，掌握冲刺能力。这里只有你、游戏，以及你坚持到底的毅力。\n游戏短小精悍，但还提供了寻找收藏品和秘密等更多内容。\n通关后还"
+  },
+  "omegabot": {
+    "title": "OmegaBot",
+    "desc": "一款节奏紧凑的动作横版过关游戏，拥有颇具挑战性的机器人 Boss。躲避金属危险，获取强力武器，在一个遍布致命机器的废墟世界中杀出一条路——能量耗尽即意味着失败。"
+  },
+  "omnispeak": {
+    "title": "OmniSpeak",
+    "desc": "OmniSpeak 是《指挥官基恩：告别银河》的开源重新实现。"
+  },
+  "openblok": {
+    "title": "OpenBlok",
+    "desc": "一款可自定义、跨平台的开源落块游戏，包含大量功能。"
+  },
+  "openchaos": {
+    "title": "Open Chaos",
+    "desc": "粉丝自制的《Urban Chaos》现代化版本。《Urban Chaos》将你置于千禧年之交现代都市丛林的中心。要想成功，你需要将潜行、身手与武术技巧致命地结合起来，与周围的城市互动。"
+  },
+  "openclaw": {
+    "title": "OpenClaw",
+    "desc": "1997年平台游戏《船长克劳》（Captain Claw）的重新实现版本。"
+  },
+  "opendefender": {
+    "title": "OpenDefender",
+    "desc": "OpenDefender 是一款用 GameMaker: Studio 1 制作的开源《Defender》仿制作品。 "
+  },
+  "openenroth": {
+    "title": "OpenEnroth",
+    "desc": "《魔法门7：血与荣耀》是1999年由 3DO 发行、New World Computing 开发的 Windows 角色扮演游戏，属于科幻奇幻系列《魔法门》。OpenEnroth 是一个重新实现项目，让你能在现代平台上游玩《魔法门7》。"
+  },
+  "openfodder": {
+    "title": "OpenFodder",
+    "desc": "Open Fodder 是《炮灰》（Cannon Fodder）引擎的开源版本。"
+  },
+  "openggs": {
+    "title": "Open Great Giana Sisters",
+    "desc": "Open Great Giana Sisters 是《伟大的吉安娜姐妹》（The Great Giana Sisters）的自由软件/开源实现与重制版。"
+  },
+  "opengolf": {
+    "title": "Open Golf",
+    "desc": "一款轻松的3D迷你高尔夫游戏：20个球洞，带有移动平台和水障碍。从球处向后拖动来瞄准并设定力度，然后松手推杆。"
+  },
+  "openhexagon": {
+    "title": "Open Hexagon",
+    "desc": "《Open Hexagon》是 Vittorio Romeo 开发的一款开源街机游戏，灵感来自 Terry Cavanagh 的《Super Hexagon》。玩家控制一个三角形，通过旋转躲避袭来的墙壁，尽可能生存更久。游戏引入了180°瞬"
+  },
+  "openjazz": {
+    "title": "OpenJazz",
+    "desc": "Alister Thomson 经典《Jazz Jackrabbit》游戏的免费开源版本。"
+  },
+  "openmrac": {
+    "title": "OpenMRac",
+    "desc": "OpenMRac 是一款分屏赛车游戏，是 MultiRacer 源码发布版经过调整的版本。"
+  },
+  "opennotrium": {
+    "title": "OpenNotrium",
+    "desc": "你在诺特里姆（Notrium）坠机着陆。食物供应即将耗尽，一群掠食性外星人已经嗅到了你的气味。手枪子弹打光了，你唯一的武器只剩几块石头。寒冷的夜晚即将降临，你正拼命寻找柴火。你能活下来吗？"
+  },
+  "openomf": {
+    "title": "OpenOMF",
+    "desc": "Diversions Entertainment《One Must Fall 2097》的开源重制版。"
+  },
+  "openra": {
+    "title": "OpenRA",
+    "desc": "OpenRA 是一个开源项目，重新创造并现代化了《红色警戒》《命令与征服》和《沙丘2000》等经典即时战略游戏。"
+  },
+  "openrct2": {
+    "title": "OpenRCT2",
+    "desc": "OpenRCT2 是《过山车大亨2》的开源重新实现版本。"
+  },
+  "opensupaplex": {
+    "title": "OpenSupaplex",
+    "desc": "OpenSupaplex 是用 C 和 SDL 对原版游戏进行的一比一重新实现，只做了少量改动，方便使用游戏手柄，也便于移植到任何平台。"
+  },
+  "opensurge": {
+    "title": "Open Surge",
+    "desc": "《Open Surge》是一款受索尼克系列启发的有趣2D复古平台游戏，同时也是一套游戏创作系统。你将扮演兔子 Surge，一位使用电力能力从邪恶机器人手中拯救朋友的英雄。"
+  },
+  "opensyobon": {
+    "title": "OpenSyobon",
+    "desc": "基于 SDL 的《Syobon Action》跨平台移植版"
+  },
+  "openttd": {
+    "title": "OpenTTD",
+    "desc": "OpenTTD 是一款开源模拟游戏，基于1994年11月发行的《运输大亨豪华版》（Transport Tycoon Deluxe）。"
+  },
+  "opentyrian": {
+    "title": "OpenTyrian",
+    "desc": "OpenTyrian 是 DOS 游戏《泰里安》（Tyrian）的开源移植版。  "
+  },
+  "opentyrian2000": {
+    "title": "Open Tyrian 2000",
+    "desc": "OpenTyrian2000 是 DOS 游戏《泰里安》的开源移植版。它是 OpenTyrian 的一个分支，最终目标是尽可能忠实地还原《泰里安2000》的体验。\n\n《泰里安》是一款街机风格的纵向卷轴射击游戏。故事设定在公元20031年，你"
+  },
+  "openxcom": {
+    "title": "OpenXcom Extended",
+    "desc": "OXCE 是一个开源引擎，用于运行《XCOM：UFO 防御》和《深海恐惧》（Terror From the Deep）。"
+  },
+  "operius": {
+    "title": "Operius",
+    "desc": "《Operius》是一款在隧道内射击并躲避敌人的游戏，关卡无穷无尽！\n"
+  },
+  "operiusdx": {
+    "title": "Operius DX",
+    "desc": "启程进入《Operius DX》——广受喜爱、以复古为灵感的高速街机射击游戏《Operius》的终极进化版！\n穿越蜿蜒的多边形隧道，与无尽波次的敌人交战，在无穷的扇区中迎战充满挑战的 Boss。每一次游玩都能带来新鲜刺激的动作挑战。\n在这个"
+  },
+  "oquonie": {
+    "title": "Oquonie",
+    "desc": "一款没有文字的等距视角益智游戏。\n\n你必须穿过一连串看似无穷无尽的房间。你并不孤单——你的化身会得到一些古怪角色的帮助，它们说着晦涩难懂的语言。"
+  },
+  "orbo": {
+    "title": "orbo",
+    "desc": "利用轨道移动。这是一款简单却富有挑战性的单键游戏。"
+  },
+  "orthodon": {
+    "title": "Orthodon",
+    "desc": "在被遗弃的人类地球上旅行，找回回家的路！扮演魔术师奥托（Otto），他身负一项挑战，失败就会失去魔力。\n\n在30多个关卡中运用重力之力影响周围环境、操控世界，从而抵达传送门。但要小心，奥托的能力既能救命，也可能致命！"
+  },
+  "osmos": {
+    "title": "Osmos",
+    "desc": "《Osmos》是一款宁静的物理益智游戏，你控制一个微小的“粒子”，通过吸收更小的粒子来成长，同时躲避更大的捕食者，而移动全靠喷出自身质量来推进。每个关卡都考验你如何在成长与移动之间取得平衡，72个关卡分布在环境、感知、反物质和引力等多种场景"
+  },
+  "ot": {
+    "title": "Ot",
+    "desc": "秋天来了，Ot 必须收集落叶。这是一款2D网格益智游戏，共22个关卡。"
+  },
+  "ottomatic": {
+    "title": "Otto Matic",
+    "desc": "这是 Pangea Software 的《Otto Matic》。操控机器人 Otto Matic，从来自 X 星球的外星人手中拯救地球"
+  },
+  "outlawn": {
+    "title": "OutlawN",
+    "desc": "准备好迎接16关的“西部割草大行动”了吗！？你够厉害吗，能一边对付4种执法者和蛇，一边照看草坪！？那么，《OutlawN》就是为你准备的！"
+  },
+  "overbowed": {
+    "title": "Overbowed",
+    "desc": "在这款受 Game Boy 启发的银河恶魔城游戏中，探索一个被魔法腐化的王国。流畅的弓箭战斗、相互连通的遗迹，以及对战黑暗巫师仆从时可发掘的秘密，都在等待你。"
+  },
+  "overgun": {
+    "title": "OverGun",
+    "desc": "《OverGun》是一款2D射击平台游戏，你的角色拥有的武器大到难以驾驭！操控这个疯狂的像素射手，帮助他在地牢中控制好自己的枪和子弹。"
+  },
+  "oxytone": {
+    "title": "Oxytone",
+    "desc": "《Oxytone》是终极益智游戏，上手容易，精通同样充满挑战。你准备好体验独一无二的冒险了吗？Oxytone 邀请你探索内心深处，同时为想要放松的玩家提供远离日常喧嚣的宁静港湾。对于更有决心的玩家，还有99项挑战、可解锁的缤纷主题，以及12"
+  },
+  "papilio": {
+    "title": "Papilio",
+    "desc": "《Papilio》是一款经典街机风格的2D射击游戏，带你进入一个正遭受神秘神力实体威胁的魔法世界。扮演 Naajira——一位拥有魔法增强飞行能力和惊人毁灭法术的神秘守护者——飞上天空，与可怕的生物和强大的 Boss 交战，追击那个企图发掘"
+  },
+  "parsec47": {
+    "title": "PARSEC47",
+    "desc": "《PARSEC47》是一款复古与现代结合的高速射击游戏，让你用现代方式击败复古敌人。玩家必须消灭敌人，同时躲避它们的弹幕，并收集绿色的方块群来获得分数。"
+  },
+  "rafkill": {
+    "title": "Rafkill",
+    "desc": "由 Jon Rafkind 制作的纵向卷轴射击游戏，风格类似《Raptor: Call of the Shadows》和《Tyrian》。在八个关卡中击落一波波外星敌人，赚取金钱，并在任务之间用它购买新武器和更坚固的船体。"
+  },
+  "randungeon": {
+    "title": "Randungeon",
+    "desc": "一款为游戏 Jam 制作的简单 Roguelike 游戏。"
+  },
+  "ratcheteerdx": {
+    "title": "Ratcheteer DX",
+    "desc": "在这款低保真动作冒险游戏中，探索冰封地表下相互连通的洞穴以及上方广阔的“雪海”（Snowcean），踏上拯救朋友、敌人乃至陌生人的旅程！"
+  },
+  "rawgl": {
+    "title": "RAWGL",
+    "desc": "游戏《Another World》（在北美名为《Out of this World》）所用引擎的重新实现。"
+  },
+  "redo": {
+    "title": "REDO!",
+    "desc": "《REDO！》是一款黑暗科幻类银河恶魔城游戏，灵感来自贰瓶勉、洛夫克拉夫特等作家的作品。游戏中，一位女孩在被生物机械侵占的反乌托邦世界里寻找另一个人类。这是一段孤独而引人深思的旅程，探索未知、跨越障碍，只为看看还剩下了什么。"
+  },
+  "redpulse": {
+    "title": "REDPULSE",
+    "desc": "《REDPULSE》是一款受弹幕射击游戏启发的跑射（run 'n gun）游戏，鼓励玩家快速而激进地作战。"
+  },
+  "reminiscence": {
+    "title": "Reminiscence",
+    "desc": "使用 Alex Chermenin 开发的 reminiscence 引擎对《Flashback》游戏的重新实现。"
+  },
+  "repose": {
+    "title": "REPOSE",
+    "desc": "在这座设施里，每一步、每一枪、每一次失误都会消耗宝贵的能量。全黑白画面呈现，这个谜团可以被解开，谜题可以有答案。别问之前有谁试过解开它。做好你的工作。找到氧气和睡眠。继续深入。还有，别问亚伦（Aaron）的事。"
+  },
+  "residentvania": {
+    "title": "Residentvania",
+    "desc": "《Residentvania》是粉丝自制的《生化危机 8》降格重制版，以经典《恶魔城》系列的风格重新演绎。玩家操控伊森·温特斯（Ethan Winters）在城堡中探索，与怪物战斗，玩法机制让人联想到 NES 上的《恶魔城》游戏。"
+  },
+  "residual": {
+    "title": "Residual",
+    "desc": "在这款程序化生成的生存平台游戏中，探索外星星球、收集资源并修复你的飞船。"
+  },
+  "resistor": {
+    "title": "Resistor",
+    "desc": "你扮演一名全民公敌，被一支只听命于自己的警察部队追捕，必须在被抓住之前证明自己的清白，逃离“正义”的魔爪。《Resistor》是 John Gabriel 为第 45 届 Godot Wild Jam 创作的赛博朋克版《吃豆人》。"
+  },
+  "retrobowl": {
+    "title": "Retro Bowl",
+    "desc": "《Retro Bowl》是让“键盘四分卫”们最终证明自己的完美游戏。以华丽的复古风格呈现，游戏提供简单的阵容管理，包括应对媒体和照顾脆弱的自尊心；而在球场上，一切由你说了算。你能过关斩将，带领球队一路拿下最终大奖吗？你能赢得复古碗（Retr"
+  },
+  "retsend": {
+    "title": "retsend",
+    "desc": "使用 LocalSend 协议，通过本地 Wi-Fi 在掌机、手机和电脑之间传输文件。可与官方应用配合使用。收到的 ROM 会放入各自对应的主机文件夹，其他文件则进入 ROMs 根目录（可在设置中配置）。"
+  },
+  "return": {
+    "title": "Return",
+    "desc": "在这场氛围浓郁、以美术驱动的冒险中，历经 200 年太空旅行后返回你的母星。射击、劈砍、翻滚，闯过危险的敌人与古老的 Boss；购买道具、解锁强力武器，并在陌生的家乡探索，寻找修复飞船的零件。\n注意：仅适用于 Steam 版本！"
+  },
+  "revbros": {
+    "title": "Reverse Bros",
+    "desc": "为两个角色清出道路，让他们都能拿到奖品\n\n规则\n白色角色只能走在黑色地砖上，反之亦然；\n白色角色会把黑色地砖变成白色，反之亦然；"
+  },
+  "rez": {
+    "title": "Rez",
+    "desc": "由 United Game Artists 开发、世嘉（Sega）在 Dreamcast 上发行的音乐节奏轨道射击游戏。"
+  },
+  "ri_li": {
+    "title": "Ri-li",
+    "desc": "一款简单有趣的街机风格游戏，你操控一列木质玩具火车，在躲避障碍的同时收集木质字母。"
+  },
+  "rick.dangerous": {
+    "title": "Rick Dangerous",
+    "desc": "使用 xrick libretro RetroArch 核心对传奇游戏《Rick Dangerous》的开源实现。"
+  },
+  "rigelengine": {
+    "title": "Rigel Engine",
+    "desc": "经典 DOS 游戏《毁灭公爵 II》（Duke Nukem II）的现代重新实现。"
+  },
+  "riptale": {
+    "title": "Riptale",
+    "desc": "《Riptale》是一款极具挑战性的 2D Roguelike 动作游戏，力求让剑术战斗尽可能地血腥而富有打击感。玩家收集宝石，从而按自己选择的顺序施展不同攻击。这一切最终汇成一首连招交响曲，让屏幕上满是鲜血与内脏。"
+  },
+  "rite": {
+    "title": "RITE",
+    "desc": "《RITE》是一款高速精准平台跳跃游戏，你必须完成一系列严苛的试炼，这是每个 Nim 的成人礼。找到钥匙、抵达出口即可进入下一关，途中或许还能收集一些黄金。谁知道呢，对于喜欢残酷挑战的人来说，它们可能大有用处……\n"
+  },
+  "roadwarriors2": {
+    "title": "Road Warriors 2",
+    "desc": "《Road Warriors 2》是一款纵向街机风格射击游戏，灵感来自《Giga Wing》和《斑鸠》等作品，玩法紧凑、节奏飞快，注重在有限的关卡中拿到尽可能高的分数。"
+  },
+  "rockbot": {
+    "title": "Rockbot",
+    "desc": "一款自由取材于经典老式 8 位跳跃射击游戏的作品，其中也不时融入现代元素。Rockbot 和 RockDroid 由 Upperlands 创作，灵感来自早期的 NES《洛克人》游戏。"
+  },
+  "rockbot#1": {
+    "title": "RockDroid",
+    "desc": "一款自由取材于经典老式 8 位跳跃射击游戏的作品，其中也不时融入现代元素。Rockbot 和 RockDroid 由 Upperlands 创作，灵感来自早期的 NES《洛克人》游戏。"
+  },
+  "rockbox": {
+    "title": "Rockbox",
+    "desc": "Rockbox 是一款免费、开源的数字音频播放器（DAP）固件替代品，可取代原厂操作系统。它高度可定制，具备高级均衡器、主题以及对多种文件格式的支持等功能。"
+  }
+}

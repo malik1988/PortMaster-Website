@@ -19,7 +19,7 @@ function displayPorter(porter) {
     document.getElementById('support').href = porter.support;
     
     const avatar = document.getElementById('avatar');
-    avatar.src = porter.image || 'https://raw.githubusercontent.com/PortsMaster/PortMaster-Website/main/default.jpg';
+    avatar.src = porter.image || (PM_LOCAL ? 'default.jpg' : 'https://raw.githubusercontent.com/PortsMaster/PortMaster-Website/main/default.jpg');
     avatar.setAttribute('width', '25%');
     avatar.setAttribute('height', '25%');
 }

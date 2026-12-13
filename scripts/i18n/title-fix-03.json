@@ -1,0 +1,370 @@
+{
+  "rockdodger": {
+    "title": "Rockdodger",
+    "desc": "《Rock Dodger》是一款横向卷轴动作游戏，你需要驾驶飞船穿过从右侧不断飞来的岩石流。你唯一的帮手是摧毁岩石的激光，以及数量有限的护盾。这款游戏曾在 NoStarch 游戏竞赛中获得第四名。"
+  },
+  "rockheads": {
+    "title": "ROCKHEADS",
+    "desc": "阻止讨厌的矮人们在你的城镇开采矿产。在这款《打砖块》风格的游戏中，利用他们自己的炸弹和绞盘把他们炸成碎片。"
+  },
+  "rocksndiamonds": {
+    "title": "Rocks N Diamonds",
+    "desc": "由 Holger Schemel 制作的《Boulder Dash》类型游戏，具有许多独特功能，例如可以游玩《Boulder Dash》《Emerald Mine》和《Supaplex》的重制关卡，以及更多其他关卡。"
+  },
+  "roguelight": {
+    "title": "Roguelight",
+    "desc": "你走得越深，四周就越黑暗，而只有你的箭矢能照亮前路。"
+  },
+  "rollingbird": {
+    "title": "Rolling Bird",
+    "desc": "《Rolling Bird》是一款复古街机射击游戏，深受南梦宫（Namco）1986 年经典游戏《Rolling Thunder》的影响。"
+  },
+  "rota": {
+    "title": "ROTA",
+    "desc": "走过边缘时旋转重力！\n推、拉并旋转重力方块，穿越关卡、解开谜题。\n收集全部 50 颗宝石，解锁大门，探索 8 个缤纷世界！\n聆听原创氛围配乐，让你在挑战烧脑谜题时依然放松。(:\n小心尖刺！0:"
+  },
+  "rott": {
+    "title": "Rise of the Triad",
+    "desc": "由 icculus 制作的《Rise of the Triad》开源移植版。已包含第一章的共享软件文件。游玩 Dark War 需要注册版游戏文件。"
+  },
+  "rrootage": {
+    "title": "rRootage",
+    "desc": "《rRootage》是一款街机风格的纵向射击游戏，配有相应的音乐。躲避如雨的弹幕，用激光摧毁敌方的战舰。《rRootage》共有 40 个关卡，每关都可以用四种不同模式游玩。"
+  },
+  "rustyseas": {
+    "title": "Rusty Seas",
+    "desc": "一款复古风格游戏，让人想起 16 位主机时代，并带有一丝 90 年代电脑游戏的味道。你扮演餐馆女服务员 Mirig，她接受了一份前往 Northshore 海滩收集高科技残骸的工作，与形形色色的对手竞争。游戏包含动作玩法、视觉小说剧情片段以"
+  },
+  "rvgl": {
+    "title": "RVGL",
+    "desc": "由 RV Team 制作的《Re-Volt》开源移植版。"
+  },
+  "rwatch": {
+    "title": "R&Watch-Dobtopus",
+    "desc": "一场紧凑的 Boss 连战，富有挑战性却不会过于残酷。画面采用简洁的极简主义风格，视觉效果丰富。"
+  },
+  "sadgod": {
+    "title": "SAD GOD",
+    "desc": "在这款融合平台跳跃、射击与 Roguelike 元素的游戏中，我们邀请你深入布满怪物和陷阱的深渊。从金币中获得力量，从祭坛上取得武器。触碰一颗宝珠，然后在岩浆追上你之前冲回地面。"
+  },
+  "salvagette": {
+    "title": "Salvagette",
+    "desc": "回合制弹幕阶级战争！\n向四个方向滑动以移动。撞击物体可以将其摧毁，但要躲开危险的弹幕。"
+  },
+  "sandtrix": {
+    "title": "Sandtrix",
+    "desc": "《Sandtrix》是一款复古落沙解谜游戏，为俄罗斯方块式的玩法带来了独特变化：方块落地后会依照真实物理效果化作沙子，填充周围的空间。要消除线条，你必须让同一种颜色的沙子从屏幕一端连接到另一端，因此比传统的堆方块游戏更具挑战性。"
+  },
+  "saprophyte": {
+    "title": "SAPROPHYTE",
+    "desc": "一款科幻潜行恐怖游戏，灵感来自《Zygote》（Oats Studios）、《怪形》（The Thing）、《异形》（Alien）等作品……画面风格则受 Spectrum 平台《Laser Squad》启发。"
+  },
+  "satryn": {
+    "title": "Satryn",
+    "desc": "一款混乱而无限的双摇杆射击游戏！12 个可怕的坏蛋（一点也不可爱）、9 种让你忍不住微笑说“我玩得很开心”的强化道具、5 种让这个奇怪之地更加混乱的危险，还有一本随着你的探索逐步揭示有用提示和无用传说的手册，而朋友们的爱会让你变得更强。"
+  },
+  "scavenger": {
+    "title": "Scavenger",
+    "desc": "SDL Scavenger 是一款有趣的 2D 游戏，类似《淘金者》（Lode Runner），包含 196 个非常出色的解谜关卡。"
+  },
+  "sdlbomber": {
+    "title": "SDL Bomber",
+    "desc": "Dave Ashley 制作的《原子炸弹人》（Atomic Bomberman）克隆版。"
+  },
+  "sdlpop": {
+    "title": "SDLPoP",
+    "desc": "《波斯王子》的开源移植版，基于 DOS 版本的反汇编制作，并由 NagyD 扩展了新功能。"
+  },
+  "sdlsopwith": {
+    "title": "SDL Sopwith",
+    "desc": "SDL Sopwith 是游戏《Sopwith》的移植版，原作由加拿大 BMB CompuScience 公司开发。"
+  },
+  "sdlzombies": {
+    "title": "SDLZombies",
+    "desc": "一款僵尸游戏的 Linux 克隆版。你是一只企鹅，僵尸们想抓住你。唯一的生存之道——就是让它们掉进坑里。"
+  },
+  "self": {
+    "title": "Self",
+    "desc": "你是谁？一款关于迷失灵魂的短篇游戏。找回你“自我”的碎片。被更高的存在所触动。"
+  },
+  "septuple": {
+    "title": "Septuple",
+    "desc": "一款关于“七连跳纸片”的精准平台跳跃游戏！由 NNB 创作。"
+  },
+  "sudokul": {
+    "title": "SuDokuL",
+    "desc": "《SuDokuL》是一款跨平台数独游戏。"
+  },
+  "superhaxagon": {
+    "title": "SuperHaxagon",
+    "desc": "《SuperHaxagon》是一款跨平台的开源《超级六边形》仿作。躲避不断落下的墙壁，在这款快节奏街机游戏中尽可能活得更久！"
+  },
+  "supertux": {
+    "title": "SuperTux",
+    "desc": "《SuperTux》是一款跳跃奔跑类游戏，深受任天堂各平台《超级马力欧兄弟》系列的影响。注意！！！这是一个 169MB 的安装包，下载和安装都需要一段时间。"
+  },
+  "supertuxkart": {
+    "title": "SuperTuxKart",
+    "desc": "《SuperTuxKart》是一款 3D 开源街机赛车游戏，拥有众多角色、赛道和模式可供游玩。"
+  },
+  "superxyx": {
+    "title": "SuperXYX",
+    "desc": "公元 3999 年，人类早已在银河系各处殖民，为获取资源吞噬新的世界，享受着星际间的奢华生活，与其他外星种族的往来也算友好。直到某个古老威胁从沉睡中苏醒……"
+  },
+  "switchfin": {
+    "title": "Switchfin",
+    "desc": "《Switchfin》是 Jellyfin 的第三方播放器，提供原生用户界面来浏览和播放电影与剧集。"
+  },
+  "tamatool": {
+    "title": "Tamatool",
+    "desc": "《Tamatool》是一款拓麻歌子 P1 模拟器。"
+  },
+  "tecnoballz": {
+    "title": "TecnoballZ",
+    "desc": "这是一款类似《打砖块》或《亚奇诺》（Arkanoid）的游戏，包含大量奖励关卡。你可以在关卡之间购买武器和奖励。有时你还必须击败守护者。"
+  },
+  "teeworlds": {
+    "title": "Teeworlds",
+    "desc": "一款免费的复古风格 2D 多人射击游戏，带有钩爪物理机制。可与在线玩家进行死斗、团队死斗或夺旗对战。"
+  },
+  "teocida": {
+    "title": "TEOCIDA",
+    "desc": "《TEOCIDA》是一款侧重谜题、克隆机制、平台跳跃挑战与实验性元素的深奥体验。探索一个扭曲微观世界中神秘的通道，那里满是象征性的信仰景观与情色梦魇。"
+  },
+  "ticoban": {
+    "title": "Ticoban",
+    "desc": "用 Pyxel 制作的推箱子克隆游戏。"
+  },
+  "tileworld": {
+    "title": "Tile World",
+    "desc": "《Tile World》是《Chip's Challenge》的开源移植克隆版。\n\n掌机版基于：https://github.com/senquack/tileworld-for-handhelds \n更新为 640x480：https:/"
+  },
+  "tinamp": {
+    "title": "TINAMP",
+    "desc": "TINAMP——这不是音乐播放器，而是一款用于播放无 DRM 有声书的音频播放器应用。\n它能记住收听位置、按字母数字排序、支持不同播放速度、带有睡眠定时器和均衡器预设。\n它采用简洁的 16x4  ASCII 字符界面，会尽可能适配填满屏幕。"
+  },
+  "tinystg": {
+    "title": "TinySTG",
+    "desc": "TinySTG 是一款纵向卷轴射击游戏，让人想起《1942》和《雷电》系列等作品。躲避敌方弹幕，获取强化道具，击败史诗级 Boss！"
+  },
+  "titanion": {
+    "title": "Titanion",
+    "desc": "击落以超高速度俯冲的昆虫。\n\n怀旧经典固定射击游戏《Titanion》。\n躲避迎面而来的子弹，击落所有敌人。在标题画面可选择游戏模式（CLASSIC、BASIC、MODERN）。"
+  },
+  "tomomi": {
+    "title": "TOMOMI",
+    "desc": "邪恶组织 Animalia 研发出了一种新武器。\n于是佣兵女英雄友美登场。支援者莉可也加入她的行列。\n她们的任务……潜入 Animalia 基地，阻止其邪恶计划！\n友美和莉可能否找到并摧毁这件新武器！？"
+  },
+  "tube64": {
+    "title": "Tube64",
+    "desc": "Tube 是 Bullfrog 开发、面向 M$ DOS 的一款鲜为人知的游戏，1994 年发行。\n"
+  },
+  "tukiyono": {
+    "title": "TUKIYONO",
+    "desc": "这是一款难度相当高的弹幕射击游戏。总共 4 关加一个最终 Boss。来挑战吧……"
+  },
+  "turbotabletennis": {
+    "title": "TurboTableTennis",
+    "desc": "乒乓回球挑战。"
+  },
+  "twill": {
+    "title": "Twill Studio",
+    "desc": "一款掌机用Groovebox。用钢琴卷帘创作歌曲，合成器基于 Emilie Gillet 开源的 eurorack 代码（MIT），并配有采样器套件；编排片段、自动化声音与效果、混音，并渲染为 WAV。还能与 USB MIDI 键盘和合成器"
+  },
+  "udlrmodify": {
+    "title": "UDLR_Modify",
+    "desc": "Aberration：指偏离典型或通常行为方式的暂时改变。要想达成目标，你必须改变自己。\n\n这款游戏可能较难，但每当引入新机制，难度曲线都会回落。如果卡关，别害怕跳过去——这样做没有任何惩罚！"
+  },
+  "ultionus": {
+    "title": "Ultionus",
+    "desc": "银河女英雄塞雷娜·S 和她最好的朋友巴尔扎克再次拯救了宇宙！她把胜利消息发到 Spacebook 上，却被一个自称太空王子的厌女者恶搞。是时候让他付出代价了！《Ultionus》是对 80 年代末和 90 年代初家用电脑与街机游戏的一封情书"
+  },
+  "unciv": {
+    "title": "Unciv",
+    "desc": "《Unciv》是一款免费、开源的《文明 5》重制版，设计简洁轻量。专注于策略、探索与建立你的帝国。"
+  },
+  "undivine": {
+    "title": "Undivine",
+    "desc": "一款带有 RPG 元素的黑暗银河恶魔城游戏，《Undivine》挑战你在一个荒凉而相互连通的世界中探索、战斗并揭开秘密。自定义你的能力，挥舞独特武器，深入充满神秘色彩的厚重背景故事。"
+  },
+  "upo": {
+    "title": "Upo",
+    "desc": "《Upo》是一款程序生成的音乐游戏。\n你的目标是随着音乐节奏躲避飞行物体。\n"
+  },
+  "vanillara": {
+    "title": "VanillaRA",
+    "desc": "Vanilla Conquer 是《命令与征服：红色警戒》的完全可移植版本。"
+  },
+  "vanillatd": {
+    "title": "VanillaTD",
+    "desc": "Vanilla Conquer 是《命令与征服：泰伯利亚黎明》的完全可移植版本。"
+  },
+  "vertsky": {
+    "title": "VertSky",
+    "desc": "天空塌下来了……而且再也升不回去！在这款 roguelite 纵向射击游戏中，把它轰回原位吧。"
+  },
+  "vesaball": {
+    "title": "VesaBall",
+    "desc": "一款《打砖块》/《Arkanoid》风格的弹球游戏，包含 50 个关卡、20 多种奖励道具（如火球、多球和爆炸砖块），并内置关卡编辑器。"
+  },
+  "vitasnake": {
+    "title": "vitaSnake",
+    "desc": "一款为 PS Vita 用 LibVita2D 打造的顺滑转向贪吃蛇游戏。左右转动，尽可能多地收集苹果，但别咬到自己的尾巴，否则游戏结束。"
+  },
+  "vodovod": {
+    "title": "Vodovod",
+    "desc": "《Vodovod》是一款类似《Pipe Mania》和《Pipe Dream》的游戏，你需要把水从房子引到储水罐。每一关的管道数量有限，必须把它们组合起来，将屏幕顶部房子里的水引到底部的储水罐。"
+  },
+  "vortexion": {
+    "title": "Vortexion",
+    "desc": "《Vortexion》是一款受 MSX/SG-1000 启发的射击游戏，使用 Python 编写，基于 Pyxel 游戏引擎。"
+  },
+  "vvvvvv": {
+    "title": "VVVVVV",
+    "desc": "《VVVVVV》是 Terry Cavanagh 于 2010 年创作的益智平台游戏。"
+  },
+  "vylan": {
+    "title": "Vylan",
+    "desc": "在这款基于图块的平台游戏中，帮助 Vylan 踏上找回失去记忆的旅程。游戏包含 100 个关卡，将平台游戏类型彻底颠覆。"
+  },
+  "wargus": {
+    "title": "Wargus",
+    "desc": "《Wargus》是一个《魔兽争霸 2》模组，让你用 Stratagus 引擎游玩《魔兽争霸 2》。游戏的画面和音效几乎与原版完全一致，玩法也非常接近，只是在向《星际争霸》等更现代的即时战略游戏方向做了些许增强。"
+  },
+  "wetspot2": {
+    "title": "Wetspot 2",
+    "desc": "由 Angelo Mottola 制作的 QuickBasic 4.5 游戏《Wetspot 2》的移植版。"
+  },
+  "widelands": {
+    "title": "Widelands",
+    "desc": "一款实时建设策略游戏\n你是一个小氏族的统治者。你的任务是建设不断壮大的定居点。氏族的每一位成员都会各尽所能，生产更多资源来推动发展。\n\n《Widelands》提供单人模式及讲述部落故事、展现 Widelands 宇宙中纷争的战役。不过，真正"
+  },
+  "wizardwizard": {
+    "title": "WizardWizard",
+    "desc": "《WizardWizard》是一款充满挑战又让人上瘾的平台游戏，操作手感扎实、机制简单。出色的像素画面和才华横溢的制作人 _TWC 的带感节拍，为游戏增色不少。它上手容易，无论在学校还是午休时间都能带来有趣的社交体验。这款倾注了大量心血与个"
+  },
+  "wizball": {
+    "title": "Wizball",
+    "desc": "Sensible Software 经典 Commodore 64 游戏《Wizball》的重制版。"
+  },
+  "wizorb": {
+    "title": "Wizorb",
+    "desc": "曾经和平的戈鲁多王国受到邪恶势力的威胁。唯一的拯救希望是塞拉斯——一位精通名为 Wizorb 的秘术的巫师！探索众多奇异之地，从怪物横行的破败三叶草镇，到锅峰顶上的戈鲁多城堡。危险潜伏在每个角落，你必须保持头脑清醒、反应敏捷才能活下来。"
+  },
+  "wizznic": {
+    "title": "Wizznic",
+    "desc": "《Wizznic!》是一款开源免费重制版游戏，源自《Puzznic》，复刻了原版街机关卡和 NES 关卡，并收录了粉丝制作的新关卡包。玩法完全不变：玩家需要移动单块方块，在有限空间里把相同方块排成一组，让它们相互接触并全部消除。随着关卡推进"
+  },
+  "wordlesdl": {
+    "title": "Wordle SDL",
+    "desc": "《Wordle SDL》是用 SDL 制作的 Wordle 克隆版移植作品。\n\nWordle 是威尔士软件工程师 Josh Wardle 创作开发的一款网页文字游戏，自 2022 年起由《纽约时报》公司持有并运营。玩家有六次机会猜出一个五字"
+  },
+  "wuppo": {
+    "title": "Wuppo",
+    "desc": "在这个奇异却迷人的世界里，扮演一只被放逐的\"wum\"，寻找新家。这里满是奇怪的生物、谜题、怪物和政治乱象。"
+  },
+  "xanthiom": {
+    "title": "Xanthiom Zero",
+    "desc": "扮演格里沙姆船长，调查未被勘测的 4-514 号行星。收集物品助你深入星球内部，升级武器以对抗强敌与 Boss！探索多个生物群系，每个都有各自的危险等待你应对，揭开地表之下隐藏的秘密！"
+  },
+  "xargon": {
+    "title": "Xargon",
+    "desc": "一位名叫马尔维尼奥斯·哈弗希姆的考古学家正在研究马达加斯加的奇怪遗迹，那是神秘的\"蓝色建造者\"文明早已被遗忘的建筑遗存。一天，马尔维尼奥斯在其中一座建筑上发现了象形文字。当他试图解读时，一股气体袭来，他当场昏倒。梦中，一只能说话的鹰\"银舌\""
+  },
+  "xenofightersr": {
+    "title": "Xeno Fighters R",
+    "desc": "《Xeno Fighters R》是一款开发中的射击游戏同人作品，灵感来自西武开发的《雷电斗士》（Raiden Fighters）系列。游戏有四个原创机体：Amada Vipros、Phyxius、Zaiva 和 Xelcor，还收录了来自"
+  },
+  "xenonvalkyrie": {
+    "title": "Xenon Valkyrie",
+    "desc": "《Xenon Valkyrie》是一款融入大量 RPG 元素的 Roguelike 游戏，你需要深入月球最深处，完成邪恶女巫的计划。在一张每次游玩都会重新生成的世界中战斗，随机获得大量武器。"
+  },
+  "xenosensory": {
+    "title": "Xenosensory",
+    "desc": "《Xenosensory》是一款带恐怖主题的短篇增量休闲游戏。用光标击溃 Xenos、拯救囚犯，然后把研究点数花在技能树升级、行动、装置上，揭开这座空间站噩梦真正令人恐惧的本质。"
+  },
+  "xess": {
+    "title": "Xess",
+    "desc": "喜欢国际象棋的点子，但想让它更丰富、更狂野？丰富到甚至可能过头？《XESS》提供 16 个可选角色/阵营，各有独特单位与开局布置。包含在线多人、谜题关卡、简短剧情模式、无尽挑战模式，以及最多只能算平庸的对战 AI。\""
+  },
+  "xga": {
+    "title": "XGA",
+    "desc": "这款银河恶魔城游戏试图延续《银河战士 融合》对恐怖氛围与 SA-X 的侧重。探索一座庞大且相互连通的空间站，与各种怪物战斗、获取升级、迎战 Boss。避开 XGA——被它抓到必死无疑……"
+  },
+  "xmoto": {
+    "title": "Xmoto",
+    "desc": "《Xmoto》是一款极具挑战的 2D 越野摩托平台游戏，物理效果在玩法中起着至关重要的作用。想有机会完成较难的挑战，你就得把摩托车操控到极限。\n\n起初你只需设法通关，之后则会和自己以及他人一起计时竞速。"
+  },
+  "xroar": {
+    "title": "XRoar",
+    "desc": "XRoar 可模拟 Dragon 32/64、Tandy Colour Computers 1/2/3、Tandy MC-10，以及其他一些相似机型或兼容机。将 coco 的 BIOS .rom 文件放入 bios 文件夹，将游戏 .cas"
+  },
+  "xskat": {
+    "title": "XSkat",
+    "desc": "按照官方 Skat 规则与电脑对手对弈，体验经典的德国三人叫牌游戏 Skat。支持 Ramsch、Bock 轮、Kontra 和 Re、法式或德式牌组、游戏提示与回放。"
+  },
+  "xye": {
+    "title": "Xye",
+    "desc": "《Xye》是一款益智游戏，目标是帮助一个看起来像绿色圆圈的角色收集房间里的所有宝石。当然，这可不像听上去那么简单；Xye 既要解开各种谜题，又要躲开各种陷阱和野兽。《Xye》与《推箱子》或《Boulder Dash》等益智游戏相似，但也加入"
+  },
+  "xyze": {
+    "title": "X-YZE",
+    "desc": "关机程序被打断……记忆被抹除……无法说话……脑中的声音……被下令杀人……在监狱中醒来……到底怎么回事？X-YZE（读作 \"excise\"）是一款碰撞战斗动作游戏，附带一段神秘短篇故事。"
+  },
+  "yarntown_pm": {
+    "title": "Yarntown",
+    "desc": "《Yarntown》是一款迷人的 16 位俯视角复刻作品，将《血源诅咒》的哥特世界改造成复古的塞尔达式动作 RPG。探索像素风的亚南街道，翻滚闪避危险，在快节奏且极具挑战的战斗中直面标志性 Boss。"
+  },
+  "yatka": {
+    "title": "YATKA",
+    "desc": "《YATKA》是众多俄罗斯方块实现版本之一。开发它的初衷，一方面是打造一款符合现代规则的俄罗斯方块游戏，另一方面是让它能在资源有限的平台（如 Bittboy 或基于 JZ4760 的掌机）上运行。\n收录了 Tekkenfede 制作的两个经"
+  },
+  "yellowjacket": {
+    "title": "Y E L L O W - J A C K E T",
+    "desc": "《Y E L L O W - J A C K E T》（简称 yellow jacket）是一款蒸汽波风格街机射击游戏，讲述一名摩托车手在经典 80 年代风格街机射击游戏中被政府追捕的故事！你能拿到最高分吗？"
+  },
+  "yknytt": {
+    "title": "YKnytt",
+    "desc": "氛围型平台游戏《Knytt Stories》的重制版，原作由 Nifflas 开发。包含 1200 多个社区关卡！"
+  },
+  "ytc": {
+    "title": "YTC",
+    "desc": "YTC（Your Tube Client）是一款为掌机打造的原生手柄操控 YouTube 客户端。使用其独立的匿名客户端浏览、搜索和观看 YouTube。"
+  },
+  "z-warp": {
+    "title": "Z-Warp",
+    "desc": "《Z-Warp》是一款紧张的纵向射击游戏，采用复古像素美术风格，呈现令人血脉喷张的街机式动作——爆破枪、炸弹和致命特殊武器是你唯一的盟友。\n"
+  },
+  "zenodeath": {
+    "title": "Zenodeath",
+    "desc": "《Zenodeath》是 Zeno 系列的最终作，也是最终的进化，由 HeavyViper 带来现代风格原声音乐，并包含两种玩法类型。"
+  },
+  "zenohell": {
+    "title": "Zenohell",
+    "desc": "《Zenohell》是一款受 90 年代启发的射击游戏，主打简单玩法：闪避、射击、冲分，搭配鲜艳的像素画面、带感的 28 首配乐，以及大量内容。"
+  },
+  "zeroranger": {
+    "title": "ZeroRanger",
+    "desc": "《ZeroRanger》是一款纵向卷轴 2D 射击游戏，极度强调射击、闪避以及……谜团？"
+  },
+  "zgloom": {
+    "title": "ZGloom",
+    "desc": "《ZGloom》是 Amiga 平台 FPS《Gloom》的重新实现版，支持《Gloom 3》《Gloom Deluxe》和《Zombie Massacre》。"
+  },
+  "zimlite": {
+    "title": "Zimlite",
+    "desc": "把维基百科、维基词典、维基文库等装进口袋！Zimlite 是一款快速轻量的离线 ZIM 阅读器，支持手柄友好浏览、按字母排序的条目树、带历史的链接导航，在掌机上即开即用——无需联网。"
+  },
+  "znax": {
+    "title": "Znax",
+    "desc": "《Znax》是 Nick Kouvaris 一款游戏的重制版。它是一款益智/街机类游戏，玩家要选择 4 个同色方块，尽可能拼出大矩形。"
+  },
+  "zniwadventure": {
+    "title": "Zniw Adventure",
+    "desc": "《Zniw Adventure》是一款手绘点击式冒险游戏，充满浓厚的 90 年代气息和卡通动画。扮演 Zniw——一只黄色的雌性恐龙，她的任务是给妈妈找到最棒的孵化生日礼物！"
+  },
+  "zzt": {
+    "title": "ZZT",
+    "desc": "《ZZT》是 Potomac Computer Systems 为 MS-DOS 开发并发行的一款 1991 年动作冒险益智游戏兼游戏创作系统。"
+  }
+}

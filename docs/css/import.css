@@ -1,0 +1,56 @@
+.game-list {
+  max-height: 62vh;
+  overflow-y: auto;
+  background: var(--bs-body-bg);
+}
+
+.game-item {
+  cursor: pointer;
+  user-select: none;
+}
+
+.game-item:hover {
+  background: var(--bs-tertiary-bg);
+}
+
+.import-log {
+  max-height: 38vh;
+  overflow-y: auto;
+  font-family: var(--bs-font-monospace);
+  white-space: pre-wrap;
+  word-break: break-all;
+  background: var(--bs-tertiary-bg);
+  border-radius: .375rem;
+  padding: .5rem .75rem;
+  min-height: 4rem;
+}
+
+.import-log .log-ok { color: var(--bs-success); }
+.import-log .log-err { color: var(--bs-danger); }
+.import-log .log-warn { color: var(--bs-warning-text-emphasis); }
+.import-log .log-info { color: var(--bs-secondary-color); }
+
+/* Installed-games cards on manage.html. */
+.mg-cover {
+  width: 104px;
+  height: 78px;
+  object-fit: cover;
+  border-radius: .375rem;
+  flex: 0 0 auto;
+  background: var(--bs-tertiary-bg);
+}
+
+.mg-cover-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--bs-secondary-color);
+  font-size: 1.5rem;
+}
+
+.mg-desc {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

@@ -1,0 +1,386 @@
+{
+    "chocolate-keen": {
+        "title": "Chocolate Keen",
+        "desc": "Chocolate Keen is a reverse engineering of Commander Keen in C/C++ and SDL. The goal is to be as accurate to the original as possible."
+    },
+    "chocolate-keen#1": {
+        "title": "Chocolate Keen - Keen 2",
+        "desc": "Commander Keen 2 - The Earth Explodes. Chocolate Keen is a reverse engineering of Commander Keen in C/C++ and SDL. The goal is to be as accurate to the original as possible."
+    },
+    "chocolate-keen#2": {
+        "title": "Chocolate Keen - Keen 3",
+        "desc": "Commander Keen 3 - Keen Must Die! Chocolate Keen is a reverse engineering of Commander Keen in C/C++ and SDL. The goal is to be as accurate to the original as possible."
+    },
+    "chokysuppression": {
+        "title": "Choky Suppression!",
+        "desc": "Choky Suppression! is a minimalistic, fast-phased first person shooter.\nInfiltrate a mystery fortress with your hover tank and fight with deadly killer drones!"
+    },
+    "choochootracker": {
+        "title": "ChooChooTracker",
+        "desc": "A free, open-source 8-track tracker and groovebox for handhelds, based on ChipNomad. Build songs with AY/YM and SID chips, FM, Braids and Plaits synths, Achchid acid bass, Bogie and Sintered drums, wavetables and SoundFonts. Edit and slice samples, record joystick movements, and shape sounds with modulation, track inserts and shared effects. Sync over Ableton Link and export WAV mixes or individual stems."
+    },
+    "chroma": {
+        "title": "Chroma",
+        "desc": "Chroma is an abstract puzzle game. A variety of colourful shapes are arranged in a series of increasingly complex patterns, forming fiendish traps that must be disarmed and mysterious puzzles that must be manipulated in order to give up their subtle secrets. Initially so straightforward that anyone can pick it up and begin to play, yet gradually becoming difficult enough to tax even the brightest of minds."
+    },
+    "chromavescence": {
+        "title": "Chromavescence",
+        "desc": "Chromavescence is a retro puzzle platformer where you need to swap between 2 intertwined worlds to get past obstacles on your way. Created  by Barnes for the Kenney Game Jam. "
+    },
+    "chromium_bsu": {
+        "title": "Chromium BSU",
+        "desc": "fast paced, arcade-style, top-scrolling space shooter"
+    },
+    "circainfinity": {
+        "title": "Circa Infinity",
+        "desc": "Circa Infinity is a brain-melting circular platformer by Kenny Sun, with a pulse-pounding soundtrack by Jack + Jim Fay."
+    },
+    "circlebreaker": {
+        "title": "Circle Breaker Madness",
+        "desc": "Circle Breaker Madness is a brick destroying game. Use balls to destroy the bricks but watch out in this circular playing field, as the ball is always on its way out!\nCatch it and send it back into the center on its mission to destroy the bricks.\nSimple graphics, catchy music and captivating gameplay with arcade and retro feeling."
+    },
+    "cityglitch": {
+        "title": "cityglitch",
+        "desc": "Cityglitch is an indie puzzle game where you play as a sorcerer saving a glitching city. Navigate fragmented urban landscapes, solve intricate puzzles, and use magic to restore harmony. With a minimalist art style and soothing soundtrack, Cityglitch offers a captivating and thought-provoking experience."
+    },
+    "clannad": {
+        "title": "Clannad",
+        "desc": "The story follows the life of Tomoya Okazaki, a high school delinquent who meets many people in his last year at school, including five girls, and helps resolve their individual problems. Follows a branching plot line which offers pre-determined scenarios with courses of interaction, and focuses on the appeal of the five female main characters by the player character."
+    },
+    "clashmastery": {
+        "title": "Clash Mastery",
+        "desc": "This boss fight is too hard. You'll need some practice. Master each attack pattern, one-by-one. Practice makes you tough!"
+    },
+    "classicube": {
+        "title": "ClassiCube",
+        "desc": "ClassiCube is a custom Minecraft Classic compatible client written in C from scratch."
+    },
+    "cleavingcaliber": {
+        "title": "Cleaving Caliber",
+        "desc": "A Brick-Beaking, Rail-Shooting game trying to be a mixture of Silent Scope and Arkanoid. Get Powerups and use your best mental trigonometry to land Critical Shots!"
+    },
+    "cliff_hanger": {
+        "title": "Cliff Hanger",
+        "desc": "Traverse the different levels of this huge cave, in less than 12 seconds, or else, you die!\n\nFor some reason tho, time doesnt seem to keep going when you grab on ledges and maybe some other things, idk.\n\nMake sure to collect all of those shiny diamond thingies, they surely are important for you, I assure you!"
+    },
+    "climb": {
+        "title": "Climb",
+        "desc": "Climb is a bullet-ridden 2D platformer in which you play a knight fighting and climbing out of a prison tower with the help of a magical sword that shoots bullets! Includes 5 levels of increasing difficulty! Various enemy types! Traps! A unique mechanic where you shoot at the floor to jump higher! Single life challenge!"
+    },
+    "clockwind": {
+        "title": "Clockwind",
+        "desc": "The mechanic of this game is time travel. Make your way through 4 levels utilizing the passage of time in different ways. This may involve making trees grow or turning a car in to a flying car."
+    },
+    "cmdungeon": {
+        "title": "CMDungeon",
+        "desc": "CMDungeon is a platform puzzle game where you need to \"cheat\" to win, using the terminals around the rooms planning your strategy based on your keys. Developed by Lucas \"Cuca\" Coelho."
+    },
+    "cognizance": {
+        "title": "Cognizance",
+        "desc": "Live life as a cog."
+    },
+    "coincrypt": {
+        "title": "Coin Crypt",
+        "desc": "A roguelite deckbuilding adventure game about magical coins. You play as a lootmancer, who can unlock the hidden power inside of coins and use them in magical duels. The loots you take from chests and enemies also become your next moves, so plan carefully!"
+    },
+    "colorlines": {
+        "title": "ColorLines",
+        "desc": "A forked and updated version of SDL re-implementation of classic Color Lines game, originally written by Nikita Zimin in 2010."
+    },
+    "comeback": {
+        "title": "COMEBACK",
+        "desc": "In a cold and empty world, only you and your peculiar light weapon can help you survive. Use it to trap enemies, kill them and return home.\n"
+    },
+    "cometstrikerdx": {
+        "title": "CometStriker DX",
+        "desc": "CometStriker DX is a fast-paced arcade-style shooter where you boost through danger and blast everything in your way!"
+    },
+    "commander.genius": {
+        "title": "Commander Genius",
+        "desc": "Commander Genius is an open-source clone of Commander Keen, originally developed by Id Software.\n\nPlay as Billy Blaze, an eight-year-old genius who becomes Commander Keen to save the galaxy! Grab your pogo stick, neural stunner, and blast off in your homemade Megarocket to stop deadly foes and dodge cosmic dangers—or risk becoming space toast!\n\nIncludes episodes 1, 4, 6, and Keen Dreams. Supports additional official/community-made content."
+    },
+    "cookservedelicious": {
+        "title": "Cook, Serve, Delicious!",
+        "desc": "One of the few hardcore restaurant sims in existence, Cook, Serve, Delicious! is a deceptively easy game to learn but incredibly challenging to master as you progress through your career from owning a terrible zero star cafe into a five star world famous restaurant."
+    },
+    "copter": {
+        "title": "Copter",
+        "desc": "A fast-paced retro helicopter arcade game where you navigate your chopper through an endless cavern."
+    },
+    "corsairs": {
+        "title": "Corsairs",
+        "desc": "J2ME pirate trading and naval combat game originally developed by Akella for Nokia 6230i. Trade, sail, and fight naval battles in a pixel-art Caribbean setting. Includes English translation (original game is Russian only)."
+    },
+    "corsixth": {
+        "title": "CorsixTH",
+        "desc": "An opensource clone of Theme Hospital."
+    },
+    "cortexcommand": {
+        "title": "Cortex Command",
+        "desc": "A 2D side-scrolling action-strategy sandbox with fully destructible, pixel-simulated terrain. Command a brain in a jar, buy and dig in your troops, drop ships full of reinforcements and fight for gold. This is the open-source Cortex Command Community Project."
+    },
+    "cortexcommandos": {
+        "title": "Cortex Commandos",
+        "desc": "What? A Crash Bandicoot arena shooter?!\n\nChoose from 9 dastardly Crash Bandicoot villains and wreak havoc against a massive bandicoot-clone army! Upgrade your villain and wipe every bandicoot off the face of the earth! Test your mettle in story mode, arena mode and deathmatch mode and catch the thief who stole the master crystal and built the clone army!"
+    },
+    "cosmiccleaning": {
+        "title": "Cosmic Cleaning Crew",
+        "desc": "3000 AD: Earth is polluted to the point of being uninhabitable. Humans have constructed rockets to convey the populace to Mars. Catastrophe! The heavens have been crammed with trash, barring all escape. It is up to you, the Galactic Garbage Man, to save all humanity! This game was created for the GBJam 11."
+    },
+    "cosmicwheel": {
+        "title": "The Cosmic Wheel Sisterhood",
+        "desc": "Immerse yourself in an enchanting narrative experience as Fortuna, a fortune-teller Witch condemned to exile on her asteroid home. Craft your own Tarot deck, regain your freedom, and shape the fate of the cosmic Witch society."
+    },
+    "cosmo-engine": {
+        "title": "Cosmo-Engine",
+        "desc": "A new game engine to play the MS-DOS game Cosmo's Cosmic Adventure on modern systems."
+    },
+    "cosmo-engine#1": {
+        "title": "Cosmo's Cosmic Adventure 2 - Forbidden Planet",
+        "desc": "What's green with red spots, has suction hands, and has an overbite like Bart Simpson? Of course, the answer is Cosmo! Cosmo is a young alien on his way to visit Disney World with his parents. That is, until their ship is struck by a blazing comet, forcing them to land on an uncharted planet."
+    },
+    "cosmo-engine#2": {
+        "title": "Cosmo's Cosmic Adventure 3 - Forbidden Planet",
+        "desc": "What's green with red spots, has suction hands, and has an overbite like Bart Simpson? Of course, the answer is Cosmo! Cosmo is a young alien on his way to visit Disney World with his parents. That is, until their ship is struck by a blazing comet, forcing them to land on an uncharted planet."
+    },
+    "cosmosmash": {
+        "title": "Cosmosmash",
+        "desc": "Cosmosmash, a space rock shooting video game. It is a clone of the 1981 Astrosmash game for the Intellivision by Mattel Electronics."
+    },
+    "counter-strike": {
+        "title": "Counter-Strike 1.6",
+        "desc": "An iconic tactical shooter that shaped online multiplayer gaming, Counter-Strike delivers fast-paced, objective-based combat built around teamwork and skill."
+    },
+    "crabjuice": {
+        "title": "Crabjuice",
+        "desc": "Play as the monster for once in this fast-paced action game where you consume, smash, and escape through increasingly chaotic levels, featuring tight gameplay and addictive speedrun potential."
+    },
+    "crashlands": {
+        "title": "Crashlands",
+        "desc": "Crash land and craft, battle, and quest your way through this story-driven Crafting ARPG overflowing with sass!\nBecome Flux Dabes, a galactic trucker whose latest shipment gets derailed by a chin-strapped alien menace named Hewgodooko, leaving you stranded on an alien planet. As you hustle to retrieve your packages you’ll become enmeshed in a nefarious plot of world domination, which will require all of your wits and both of your glutes to overcome. Learn recipes from the local sentient life, make new friends, uncover ancient secrets and deadly bosses, tame everything and build yourself a home-away-from-home as you learn to thrive after crash landing on planet Woanope."
+    },
+    "crashpsychedout": {
+        "title": "Crash Bandicoot Psyched Out",
+        "desc": "Crash Bandicoot is back in another fan-game adventure! This time the evil N.Trance has brainwashed the entire planet and brought his army of interdimensional aliens to wreak havoc across the globe. Only Crash and his nemesis Dr. Neo Cortex are spared from being N.Trance's slaves, and must once again team up to put an end to his twisted reign! Play as both characters as you travel the planet and quite literally pick the brains of your favorite characters from the crash-verse! Are you ready to get psyched?"
+    },
+    "crazycook": {
+        "title": "Crazy Cook",
+        "desc": "Cook burgers and throw them into the mouths of your impatient customers. But be cautious! They have specific preferences. If you feed a vegetarian beef, he'll vomit it back at your face! Your goal is to earn enough money before the time expires. Cook fast and become the best chef!"
+    },
+    "crimsonland": {
+        "title": "Crimsonland",
+        "desc": "A faithful rewrite of crimsonland 1.9.93 from 2003"
+    },
+    "criticalcore2": {
+        "title": "Critical Core 2",
+        "desc": "The core has been flooded and its Deadly Doom™ is back to destroy everything! Use bubbles of power to keep the core from doing something bad."
+    },
+    "critter": {
+        "title": "Critter",
+        "desc": "Critical Mass (aka Critter) is a fast-paced arena shoot-'em-up similar to Galaxian: move your ship and blast waves of space critters attacking from above."
+    },
+    "cromagrally": {
+        "title": "Cro-Mag Rally",
+        "desc": "This is a port of Pangea Software’s racing game Cro-Mag Rally. Take control of the caveman Brog as you race through the  Stone, Bronze, and Iron Ages in primitive vehicles."
+    },
+    "crop_and_claw": {
+        "title": "Crop and Claw",
+        "desc": "Crop and Claw is a classic-style JRPG all about dragons. Delve into swamps, temples, and ruins and fend off flora, fauna, and unsavory dragonfolk.\n\nIf you'd like to buy the game and support Dinoleaf, you can purchase it on either Steam and itch.io. The full game is provided by Dinoleaf for Portmaster's distribution free of charge."
+    },
+    "cropandclaw2": {
+        "title": "Crop and Claw 2",
+        "desc": "Many years after the events of Crop and Claw have passed. A hermit dragon by name of Wend and his friends set sail to a far away continent in search of a new home. But an ominous wind carries news that Wend's past has come to haunt him, even across the ocean itself."
+    },
+    "cropsmare": {
+        "title": "Cropsmare!",
+        "desc": "A Sokoban-like puzzle game inspired by Adventures of Lolo."
+    },
+    "crossbowcavern": {
+        "title": "Crossbow Cavern",
+        "desc": "A recently uncovered network of caverns is rumored to contain the legendary \"greatest treasure!\" Take up the challenge of being the first one to explore this underground labyrinth and see if you can discover the untold riches that are said to lie in wait. Take care, however, as dangerous beasts and deadly traps stand in your way to glory! Crossbow Cavern is an exploratory platformer mainly revolving around the mechanic of utilizing your own projectiles as makeshift platforms. "
+    },
+    "crunkyfun": {
+        "title": "Crunky's Fun Rager",
+        "desc": "In Crunky's Fun Rager, you play as Crunky, a bouncy energetic bunny seeking revenge against the mischievous Crunko Pops. Your goal? Keep Crunky hopping, dodge obstacles, and defeat enemies. Jump on Crunko Pops to squash them or collect power-ups that grant Crunky unique abilities."
+    },
+    "crushborgs": {
+        "title": "CrushBorgs",
+        "desc": "\"Run and Gun\" oldschool single-player platformer with NES aesthetics, including an authentic 8-bit chiptune."
+    },
+    "cryptrio": {
+        "title": "Cryptrio",
+        "desc": "Match three of the same type of monster to defeat them. Their weird and wobbly shapes mean you'll have to think hard about where to connect each piece, lest you find yourself backed into a corner ..."
+    },
+    "crysalis": {
+        "title": "Crysalis",
+        "desc": "Crysalis – the water of life. For generations, people lived their lives, blessed by the divine water. After finding out from the king that the town Ciuna’s Crysalis spring has run dry, Mio, a Crysalis researcher, is called in.\n\nGo on an epic journey with Mio, and friends. Beautiful maps, elegant music, and fun areas to explore!"
+    },
+    "crystalbreaker": {
+        "title": "Crystal Breaker",
+        "desc": "Shoot the enemy at close range! Crystal Breaker is a vertically scrolling shmup that focuses on close range attack and quick destruction important for both stage clear and score attacks. "
+    },
+    "crystalien": {
+        "title": "Crystalien Conflict Remake",
+        "desc": "A Crystalien Conflict Remake made in the Godot game engine. (Crystalien Conflict was a cult classic flash game made by the Lego group to promote the \"Mars Misson\" toyline, with gameplay similar to Command & Conquer.) Special thanks to B1er0l14m sharing the source code and agreeing to let the game be ready-to-run."
+    },
+    "crystalsamalgam": {
+        "title": "Crystals of Amalgam",
+        "desc": "Your ship has been pulled into an interdimensional gap and is now trapped within a field of crystal orbs.\n\nMatch 3 or more orbs to destroy them. Mix primary colors to get a secondary color, or secondary colors to get a silver orb!\n\nSilver orbs will give you special powers when you match them.\n\nBut be aware that time is your enemy. Don't let the orb wall reach the limit range or your ship will be destroyed.\n"
+    },
+    "crystalstoryawakening": {
+        "title": "Crystal Story Awakening",
+        "desc": "Crystal Story: Awakening is an Action-RPG that blends charming retro-style graphics with fast-paced action, heavily inspired by 16-bit classics! "
+    },
+    "ctp2": {
+        "title": "Call to Power 2",
+        "desc": "Call to Power II is a 4X turn-based strategy game where players guide a civilization from ancient times through to the far future, building cities, researching technologies, and competing with rival nations"
+    },
+    "cubes": {
+        "title": "Cubes",
+        "desc": "Explore a collection of twisty puzzles in a 3D environment! Rotate, inspect, and solve different cubes, including classic 2×2 and 3×3 cubes, Mirror Cube, and other unique puzzles. Customize your view, manipulate individual faces, and challenge your spatial reasoning. A simple yet satisfying puzzle experience for cube enthusiasts!"
+    },
+    "cubosphere": {
+        "title": "Cubosphere",
+        "desc": "Game similar to Kula World\nOver 450 levels in 34 different designs!"
+    },
+    "cuphead": {
+        "title": "Cuphead",
+        "desc": "A classic run and gun action game heavily focused on boss battles, inspired by 1930s cartoons."
+    },
+    "curseball": {
+        "title": "Curseball",
+        "desc": "Welcome To  Curseball! Your goal: hit the ball before time runs out. Simple, right?"
+    },
+    "cursedcastilla": {
+        "title": "Cursed Castilla (Maldita Castilla EX)",
+        "desc": "Cursed Castilla (Maldita Castilla EX) is an arcade action platformer full of creatures from medieval myths from Spain and the rest of Europe, as well as from chivalric romances. The extended version of the classic Maldita Castilla, originally created by the indie Locomalito."
+    },
+    "cursedgem": {
+        "title": "Cursed Gem",
+        "desc": "Help Oliver in this retro-pixel and challenging platformer. Explore a cursed cave, full of traps, secrets and diamonds. Complete all levels, get the biggest diamond for your girlfriend and break the curse that is dooming you."
+    },
+    "curseofthearrow": {
+        "title": "Curse of the Arrow",
+        "desc": "Explore areas, solve puzzles, and fight against the curse that was imposed on you by an ancient statue! Your only weapon is a bow and a single arrow to defend yourself against your own corruption! Use your arrows as platforms, fight against enemies, toggle switches, and push boxes, and die (over and over)! "
+    },
+    "cutefamehalloweenbash": {
+        "title": "Cute Fame: Halloween Bash",
+        "desc": "3 Endings. 3 Outcomes. 3 People.\n\n(This. The game that is being played. It is a night of deaths. Deaths that may end with you dying. Be careful, As one wrong choice can lead to your death! But, Time to explain this game, I will call it a party, Since that was the location it had happened. An Halloween party)\n\nThis game is a visual novel! Most events in this story were meant to be fiction. Although no research has concluded certain events like this never happened to anyone ever. It is also similarly based off the current \"Cute Fame\" universe, With changes that make some things feel fresh."
+    },
+    "cybarian": {
+        "title": "Cybarian",
+        "desc": "Cybarian The Time Travelling Warrior is a classically inspired arcade action game, with a mixture of modern and retro gaming tropes. Designed to be played through in a single sitting, there are limited checkpoints and no saves."
+    },
+    "cyberseraph": {
+        "title": "Cyber Seraph",
+        "desc": "A vertically-scrolling shoot-'em-up where you will be facing diverse bosses on your quest to save your homeworld from annihilation. Collect chips from wounded bosses to unlock special abilities and push onward to final victory."
+    },
+    "cylindrix": {
+        "title": "cylindrix",
+        "desc": "Cylindrix is a 3-vs-3 combat game set inside cylindrical arenas, with a retro Tron-style aesthetic of flat polygons and saturated colors. You don't fly alone: you pilot your own ship, command two AI wingmen, and your goal is to take down the enemy team's radar base, capture pylons, and survive while the opposing team tries to do the same to you. Movement is fully free on all three axes, the pace is fast, and the difference between winning and losing comes down to picking the right ship, giving the right orders to your wingmen, and reading the arena, rather than pure aim. A weird and very 90s hybrid between dogfighter, arena shooter, and pocket-sized RTS."
+    },
+    "daikatana": {
+        "title": "Daikatana",
+        "desc": "Travel through time to fight a corrupted dictatorship and right the wrongs inflicted on the world."
+    },
+    "damoclesgaze": {
+        "title": "Damocles Gaze",
+        "desc": "Damocles Gaze is a radically tight roguelite top-down shooter where every run takes 12 minutes. No matter how many times you die, no matter how good or bad you are, the run ends only after the 720 seconds went out."
+    },
+    "darkcrypt": {
+        "title": "Dark Crypt",
+        "desc": "Dark Crypt is a turn-based puzzler with a teleporting mechanic about sneaking through an ancient crypt, while avoiding its traps and the undead."
+    },
+    "darkember": {
+        "title": "Dark Ember",
+        "desc": "Dark Ember is a pixel-art bonfire-defense roguelike. Pull the sword from the last bonfire, gather resources in the light, build defences, and survive endless waves of dark creatures across procedural biomes."
+    },
+    "darkmoon": {
+        "title": "Dark Moon",
+        "desc": "A single-player horror survival arcade shooter. Styled on classic retro titles from the Atari days, you'll be trudging across the surface of an alien world, collecting your equipment from scattered containers, looking for any way out. A test of endurance, can you escape the horrors of Dark Moon?"
+    },
+    "darkplaces": {
+        "title": "DarkPlaces",
+        "desc": "DarkPlaces is a Quake engine source port by LadyHavoc that has greatly improved graphics and image quality. The realism of shell casings falling to the floor, much improved bullet impacts, 32bit color alpha blended explosions, blood flying everywhere and sticking to the walls..."
+    },
+    "darkplaces#1": {
+        "title": "DarkPlaces - Dimension of the Past",
+        "desc": "Dimension of the Past (called \"DOPA\" for short) is an add-on episode for Quake developed by MachineGames, to commemorate the game's 20th anniversary."
+    },
+    "darkplaces#2": {
+        "title": "DarkPlaces - Dissolution of Eternity",
+        "desc": "Two new episodes. Sixteen new levels. One way out."
+    },
+    "darkplaces#3": {
+        "title": "DarkPlaces - Insomnia",
+        "desc": "Large, intricate levels with great gameplay and connectivity, offset with interesting details and clever design. The start map is followed by 2 a2base and a q3gothic map."
+    },
+    "darkplaces#4": {
+        "title": "DarkPlaces - Quake",
+        "desc": "Quake is a first-person shooter video game developed by id Software and published by GT Interactive in 1996."
+    },
+    "darkplaces#5": {
+        "title": "DarkPlaces - Q!Zone",
+        "desc": "The Quake death squads are back for more bloody battle. This time they won't stop until total victory or total annihilation. Earth's counter offense calls on its best man (you) to wipe out the leader of the Quake dominion."
+    },
+    "darkplaces#6": {
+        "title": "DarkPlaces - Scourge of Armagon",
+        "desc": "Quake Mission Pack 1: Scourge of Armagon is the first official mission pack for Quake"
+    },
+    "darksheep": {
+        "title": "Dark Sheep",
+        "desc": "Dark Sheep is a block-pushing puzzle game with horror elements, and a love letter to the Commodore 64, both in visuals and audio! Plays like classic Sokoban with new twists that force you to find creative solutions!"
+    },
+    "darkspasm": {
+        "title": "Dark Spasm",
+        "desc": "Dark Spasm is a third person shooter heavily inspired by Berzerk, Wolfenstein 3D, Doom, and Xybots. You are the prisoner of the planet called Labyrinet, where tons of dangerous robots are trying to kill you! Your tiny blaster may can destroy some low-level guards but It's no use for the heavily armored ones. Find better equipments quickly and keep running for your life. Don't forget saving your captured friends too!"
+    },
+    "daserbe": {
+        "title": "Das Erbe",
+        "desc": "A C#/.NET reimplementation of the German point-and-click adventure Das Erbe, with several quality-of-life features added on top of the 1991 original."
+    },
+    "daserbe2": {
+        "title": "Das Erbe 2",
+        "desc": "A C#/.NET reimplementation of Das Schmutzige Erbe (Das Erbe 2), the German environmental-advertising point-and-click adventure sequel to Das Erbe, built on raylib."
+    },
+    "davedavedave": {
+        "title": "Dave Dave Dave",
+        "desc": "Dave Dave Dave, is a retro style hardcore platforming game set in an unknown world for you to explore with a single goal, reaching freedom."
+    },
+    "davegnukem": {
+        "title": "Dave Gnukem",
+        "desc": "Dave Gnukem is a cross-platform 2D scrolling platform shooter inspired by Duke Nukem 1."
+    },
+    "daydreamer": {
+        "title": "Daydreamer",
+        "desc": "A minimalistic boss battle shmup that truly challenges your skills with 18 bosses, each with its own challenging pattern. This is a strategy shmup that is on another level! You will die a lot! "
+    },
+    "dayofdrift": {
+        "title": "DAY OF DRIFT",
+        "desc": "DAY OF DRIFT is an arcade - style drifting racing game! "
+    },
+    "deadcells": {
+        "title": "Dead Cells",
+        "desc": "Dead Cells is a roguelike-metroidvania action platformer where you explore an ever-changing castle, fighting through procedurally generated levels with tight, fluid combat and a vast array of weapons and abilities. Death is permanent but progression carries over, unlocking new gear and paths that make each run feel fresh and rewarding."
+    },
+    "deadendcity": {
+        "title": "Dead End City",
+        "desc": "A post-apocalyptic arcade shooter. Collect fuel and dodge enemy fire as you fight back against the evil Scorpio gang. Mixes cars, shmups and themes that would have been right at home in 80's anime and arcades."
+    },
+    "deadicedeluxe": {
+        "title": "Dead Ice Deluxe",
+        "desc": "A small and kinda silly 1-v-1 Player-Vs-CPU Ice Hockey game, but the rink is full of zombies, powerups, mines, and meat."
+    },
+    "deadknight": {
+        "title": "Dead Knight",
+        "desc": "You are dead. Get yourself some body parts and you'll be fine."
+    },
+    "deathchase3d": {
+        "title": "Deathchase 3D",
+        "desc": "SDL Remake of the ZX Spectrum game Deathchase from 1983"
+    },
+    "deathraymanta": {
+        "title": "Death Ray Manta",
+        "desc": "Death Ray Manta is a short form top down arena shooter where you blow up enemies using colourful laserbeams. You spawn in the centre of the screen, moments later the screen is filled with mines, robots, rabbits and lasers from beyond the stars. Collect space gems for a bonus and shoot everything else that you can in order to flash lights at yourself. Aim for your own personal high score. How far into fish space can you get?"
+    }
+}

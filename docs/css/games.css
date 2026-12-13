@@ -86,3 +86,43 @@ pre {
     display: block;
     word-wrap: break-word;
 }
+
+/* Multi-select checkbox on game cards (used by the import page). */
+.import-select {
+    width: 1.4rem;
+    height: 1.4rem;
+    cursor: pointer;
+    z-index: 5;
+    border: 2px solid var(--bs-primary);
+    background-color: var(--bs-body-bg);
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, .65);
+}
+
+.import-select:checked {
+    background-color: var(--bs-primary);
+    border-color: var(--bs-primary);
+}
+
+/* Import side drawer on the games page. */
+.import-sidebar {
+    width: 430px;
+    max-width: 92vw;
+}
+
+.sb-log-box {
+    max-height: 34vh;
+    overflow-y: auto;
+    font-family: var(--bs-font-monospace);
+    white-space: pre-wrap;
+    word-break: break-all;
+    background: var(--bs-tertiary-bg);
+    border-radius: .375rem;
+    padding: .5rem .75rem;
+    min-height: 3rem;
+}
+
+.sb-log-ok { color: var(--bs-success); }
+.sb-log-err { color: var(--bs-danger); }
+.sb-log-warn { color: var(--bs-warning-text-emphasis); }
+.sb-log-info { color: var(--bs-secondary-color); }
+

@@ -1,0 +1,386 @@
+{
+    "heroes": {
+        "title": "Heroes",
+        "desc": "Heroes is similar to the \"Tron\" and \"Nibbles\" games of yore, but includes many graphical improvements and new game features. In it, you must maneuver a small vehicle around a world and collect powerups while avoiding obstacles, your opponents' trails, and even your own trail."
+    },
+    "hex-a-hop": {
+        "title": "Hex-A-Hop",
+        "desc": "Hex-a-hop is a puzzle game in which a girl has to destroy green hexagons by stepping on them."
+    },
+    "hexa": {
+        "title": "HEXA",
+        "desc": "HEXA is a unique, quick to pick up, and super fun logic puzzle game based on everybody’s favorite polygon. Try for a high score in Arcade Mode, take on the dynamic Daily Run; or conquer dozens of unique challenges in Mission Mode! See if you can’t conquer the HEXAPLEX, wrangle those Power-ups, and maybe even become ruler of the universe along the way.\n\nGive it a try... it's HEXA-good!"
+    },
+    "hexen2": {
+        "title": "Hexen 2",
+        "desc": "Hexen II is a dark fantasy 1st-person shooter developed by Raven Software and published by id software.  Portal of Praevus features new levels, new enemies and a new playable character class, The Demoness."
+    },
+    "hexen2#1": {
+        "title": "Hexen II: Portal of Praevus",
+        "desc": "After the defeat of Eidolon, an evil wizard known as Praevus attempts to resurrect the Serpent Riders to use as his slaves. You must stop him from succeeding."
+    },
+    "hexon": {
+        "title": "heXon",
+        "desc": "A twin-stick-shooter set in a hexagonal arena where every edge wraps to its opposite. Fly well, avoid the Notyous, and destroy them with your Whack-o-Slack blast battery."
+    },
+    "hftsr": {
+        "title": "Hunt for the Shadow Rider",
+        "desc": "A rogue Shadow Rider has escaped to the year 2078. You are the only Hunter left who can take him down"
+    },
+    "hijinx": {
+        "title": "Hijinx",
+        "desc": "Hijinx is a platformer that incorporates the theme of \"pick your poison\" by having players pick from a set of handicaps for each level, with help from Carl, the bumbling tortoise."
+    },
+    "hikoban": {
+        "title": "Hikoban",
+        "desc": "This is a short puzzle game with 15 levels and 5 bonus levels."
+    },
+    "hocoslamfy": {
+        "title": "Hocoslamfy",
+        "desc": "You are a small bee and you must fly to avoid the bamboo shoots."
+    },
+    "hojiya": {
+        "title": "Hojiya",
+        "desc": "Hojiya is a 2D adventure platformer in a coastal fantasy world, where the daylight will be crucial for our plant boy protagonist.\nSTORY:\nNogaru and Iara are two brave siblings, will explore forest, jungles, and deserts; by collecting artifacts, challenging cunning creatures, and defeating perilous villains, will find their origins, in this emotive adventure throughout marvelous lands, to uncover the fate of a lost culture.\nSolve mysteries, help people to save their islands of the impending doom caused by the evil corporation Xiphos.\nFEATURES:\nA lot of Items to search,collect and trade!\nVarious creatures and enemies\nand meet the people of this world"
+    },
+    "holeyhell": {
+        "title": "Holey Hell",
+        "desc": "Try to stay alive as you run and jump deeper and deeper into the Holey Hell."
+    },
+    "hollowknight": {
+        "title": "Hollow Knight",
+        "desc": "Hollow Knight, the hand-drawn action adventure by Team Cherry, on Unity's own Android player (run natively, no emulator). You need your own copy: the Linux version from GOG or Steam."
+    },
+    "holonomy": {
+        "title": "Holonomy",
+        "desc": "Play as a pip on the surface of a die, using the effects of Holonomy to navigate a non-euclidean environment to find your spot."
+    },
+    "holotzcastle": {
+        "title": "Holotz Castle",
+        "desc": "A great mystery is hidden beyond the walls of Holotz's Castle. Will you be able to help Ybelle and Ludar to escape alive from the castle? Test your dexterity with this tremendously exciting platform game!"
+    },
+    "holyshit": {
+        "title": "Holy Shit",
+        "desc": "Navigate through a maze of mischievous park mechanisms where dung balls are your key allies. Carefully plan the order of collection, movement routes, and merging timing to find the optimal solution in chaos."
+    },
+    "honeyguardian": {
+        "title": "Honey Guardian",
+        "desc": "Short score-attack shmup in the caravan style."
+    },
+    "hoopervania": {
+        "title": "Hoopervania",
+        "desc": "COUNT DRACULA CHALLENGES YOU... ARE YOU UP TO THE TASK?\n\nWelcome to HooperVania, a free and non-profit French fan-game celebrating Castlevania, the French videomaker Hooper, his community and video games as a whole! Navigate through various stages using the famous Vampire Killer to defeat numerous enemies, large bosses and ultimately vanquish Dracula himself!"
+    },
+    "hopowl": {
+        "title": "Hop Owl",
+        "desc": "Hop Owl is a precision platformer featuring a little cute owl. Hop around obstacles while collecting ancient dust!"
+    },
+    "hordes": {
+        "title": "The Hordes",
+        "desc": "The Hordes is a shooter in the style of classic arcade titles from the 80s, with enemies that only get harder when you power up.  Max out your power up and you'll be firing an arc of ten bullets at at time, at enemies that are worth ten times as much! Developed by Pug Fugly Games. "
+    },
+    "hostilelands": {
+        "title": "Hostile Lands",
+        "desc": "A skill-based bullet-hell shooter with a TON of colorful characters, crunchy gunplay, and a planet that holds a grudge. Rescue your crew, reach the escape pod, and get out. The catch: every escape cranks up the Hostility toward those left behind."
+    },
+    "hota": {
+        "title": "Heart Of The Alien Redux",
+        "desc": "Heart of the Alien is a cinematic platform game developed by Interplay Productions and was released by Virgin Interactive Entertainment in 1994."
+    },
+    "hotlinesanzu": {
+        "title": "Hotline Sanzu",
+        "desc": "An arcade shooter / immersive sim where you solve problems with guns, backstabs, and strategic use of vents. Perform hostile corporate takeovers, clean up criminal syndicates, and try to get out of your literal dead-end job at the japanese ministry of death and reincarnation."
+    },
+    "hover": {
+        "title": "Hover!",
+        "desc": "Microsoft's capture-the-flag hovercraft maze racer from the Windows 95 CD, statically recompiled from its original executable into native code. Steer through the maze, grab the other team's flags before the drones grab yours, and use jumps, walls and cloaks to get there first."
+    },
+    "hoverboard": {
+        "title": "xkcd Hoverboard",
+        "desc": "Standalone version of xkcd 1608 Hoverboard game"
+    },
+    "hovertank3d": {
+        "title": "Hovertank 3D",
+        "desc": "In Hovertank you play mercenary Brick Sledge, hired to rescue people from cities targeted for nuclear strikes. Get in your Hovertank and get them before the missile hits."
+    },
+    "humming.out": {
+        "title": "Humming Out",
+        "desc": "A casual 2D pixel-art platformer with puzzle elements. You play as a small, fragile hummingbird navigating dark crystal caves filled with hostile creatures. Avoid obstacles and solve puzzles to escape the mysterious depths."
+    },
+    "hunters": {
+        "title": "Hunters",
+        "desc": "Lead your down-on-their-luck salvage crew on your latest contract - the drifting derelict wreck of the Nirvana - and discover what secrets it might hold"
+    },
+    "hurrican": {
+        "title": "Hurrican",
+        "desc": "Turrican port by Thrimbor."
+    },
+    "hydorah": {
+        "title": "Super Hydorah",
+        "desc": "Super Hydorah is a nonlinear horizontal shoot' em up designed to offer a challenging experience, sublimating the richness of traditional shmup classics."
+    },
+    "hydra.castle.labyrinth": {
+        "title": "Hydra Castle Labyrinth",
+        "desc": "Hydra Castle Labyrinth is a platform game with some old school action. It's also reminiscent of games of the 16 bit era."
+    },
+    "hylics": {
+        "title": "Hylics",
+        "desc": "Hylics is a surrealistic stop-motion style JRPG game created by Mason Lindroth. It boasts unique claymation graphics, RPG battles, and \"overuse of random text generation\", spread across 2+ hours of content. It's praised for its abstract, uncanny art style, as well as its alien atmosphere."
+    },
+    "hyper.jump": {
+        "title": "hyper JUMP",
+        "desc": "Pick up the yellow orbs, dodge everything else."
+    },
+    "hypercycles": {
+        "title": "Hypercycles",
+        "desc": "A raycasting first-person shooter, ported from the 1995 DOS game Hypercycles."
+    },
+    "hyperfight": {
+        "title": "Hyperfight",
+        "desc": "HYPERFIGHT is a fighting game where every hit is lethal, and every win counts.\nYou'll have to risk your points to gain access to your character's special\nand super moves, which can turn the tide of the game in a heartbeat. \nDesigned to be easy to pick up and hard to master, so grab a friend, any friend!"
+    },
+    "hyperlightdrifter": {
+        "title": "Hyper Light Drifter",
+        "desc": "Echoes of a dark and violent past resonate throughout a savage land, steeped in treasure and blood. Hyper Light Drifter is an action adventure RPG in the vein of the best 16­bit classics, with modernized mechanics and designs on a much grander scale.\n\nNote: Only the Steam version works! 1gb ram devices will crash occasionally due to running out of ram when transitioning between maps due to external textures!"
+    },
+    "hyperoverlap2": {
+        "title": "Hyper Overlap 2: Turbo Edition",
+        "desc": "In the future year of 199X, the world was finally united in 7 grand cartridges. But one day, the [Glitch Wizard] decided to take it one step further! Play every game at once (not in a good way!) as you fight against the glitches and corruption."
+    },
+    "hyperprincesspitch": {
+        "title": "Hyper Princess Pitch",
+        "desc": "The good Mecha Santa plans to spread happiness and cheer all over the world. Princess Pitch, previously just a sidekick in Garden Gnome Carnage, sets out to put an end to those silly plans.\n\nHyper Princess Pitch is sort of a remake of DOS Operation: Carnage, keeping the fast-paced arcade action, short completion time, high replay value and cheesy characters. Whether you tire of games with moral choices, or you've ever wanted to be made of equal halves explosions and piledrivers, this is the game for you"
+    },
+    "ichorous": {
+        "title": "Ichorous",
+        "desc": "A long-imprisoned God of Blood has made you their disciple. Kill their monstrosities still roaming the land and return the godly blood, Ichor, to restore your Patron to their full power.\nMaster the Offerings of The Patron and combine them for crazy synergies and boosts!"
+    },
+    "iconoclasts": {
+        "title": "Iconoclasts",
+        "desc": "A platformer that offers fun and wacky gameplay.  Recommended only for 640x480 devices or better."
+    },
+    "icytower": {
+        "title": "Icy Tower",
+        "desc": "Reach new heights by jumping from platform to platform in the Icy Tower game!"
+    },
+    "idlebreakout": {
+        "title": "IdleBreakout",
+        "desc": "An idle version of classic Breakout. Use multiple balls of different strength, speed and special abilities to smash a million bricks! Upgrade balls to reach higher levels and unlock power-ups to boost your progress!"
+    },
+    "igachahead": {
+        "title": "I Gacha Head",
+        "desc": "A puzzle game where the top of your head falls off when you walk into low platforms."
+    },
+    "ignitionreloaded": {
+        "title": "Ignition Reloaded",
+        "desc": "Ignition Reloaded: native C++ reconstruction with smooth presentation, native controls and optional graphics effects."
+    },
+    "iichantra_pear": {
+        "title": "iiChantra",
+        "desc": "iiChantra is a cross-platform 2D-Action, «retro» in style but modern in gameplay."
+    },
+    "iii": {
+        "title": "iii",
+        "desc": "A little 'catroidvania' about a one-eyed cat leaving his comfort zone. Explore underground caverns, gain vision of other dimensions, help the inhabitants, and expand your horizons."
+    },
+    "ikemen": {
+        "title": "Ikemen",
+        "desc": "An open-source fighting game engine that supports M.U.G.E.N resources."
+    },
+    "ikemen#1": {
+        "title": "Ikemen (Debug)",
+        "desc": "An open-source fighting game engine that supports MUGEN resources with debug info"
+    },
+    "ikemen#2": {
+        "title": "Ikemen Gamepad",
+        "desc": "Gamepad mapping for Ikemen Go"
+    },
+    "imagestriker": {
+        "title": "ImageStriker",
+        "desc": "This game is a 2D vertical scrolling shooter. You can operate the fighter “Image Striker” to fire shots and destroy enemies in 6 stages."
+    },
+    "imagestriker2": {
+        "title": "ImageStriker2",
+        "desc": "ImageStriker2 is a vertical scroll Shoot 'em up made to pay homage to ImageFight, featuring 7 stages, Arcade Mode and 3 minutes score attack Caravan mode."
+    },
+    "impostorfactory": {
+        "title": "Impostor Factory",
+        "desc": "A narrative-driven RPG Maker game from Freebird Games, continuing the story told in To the Moon and Finding Paradise."
+    },
+    "inertiablast": {
+        "title": "Inertia Blast",
+        "desc": "The rebellion captured several warships but lack the energy pod to power the ships. You are part of a risky expedition to steal the energy pods. Defense systems will attempt to stop you. The energy pods are often stored in tunnels making them hard to retrieve. The massive weight of the pod increases the difficultly in getting out."
+    },
+    "inferna": {
+        "title": "Inferna",
+        "desc": "Originally made in 1 week for the 8x8 Game Jam!  \nCharge and burn your way through a labyrinthine complex as a ball of fire!"
+    },
+    "infested": {
+        "title": "Infested",
+        "desc": "A point-and-click game where you must find your way through an infested space ship. Discover a way to escape using the resources and environment around you."
+    },
+    "infra_arcana": {
+        "title": "Infra Arcana",
+        "desc": "Infra Arcana is a Roguelike set in the early 20th century. The goal is to explore the lair of a dreaded cult called The Church of Starry Wisdom. Buried deep beneath their hallowed grounds lies an artefact called The Shining Trapezohedron - a window to all secrets of the universe. Your ultimate goal is to unearth this artefact."
+    },
+    "ink": {
+        "title": "INK",
+        "desc": "INK is a fast-paced platformer about using colorful paint to uncover your surroundings. Defeat all enemies in the room and reach the goal! However, the terrain is invisible, so you need to discover the terrain by physically bumping into it, by performing a double jump or by, well, dying."
+    },
+    "insaniquarium": {
+        "title": "Insaniquarium Deluxe",
+        "desc": "Insaniquarium Deluxe (PopCap, 2004) running natively on aarch64.\n\nNot an emulator: this is the WinFish decompilation of the game, ported from the original SexyAppFramework to PopLib, which replaces DirectDraw with SDL3. Module music is played with libopenmpt. The binary is native aarch64 and depends on no closed-source libraries.\n\nThe game is played entirely with the pointer, so the gamepad acts as a mouse: stick and d-pad move it, A left clicks, B right clicks, and L1/R1 slow it down for hitting coins and small fish. Options has an Auto Collect switch that puts every coin in the tank on the Y button, for anyone who would rather not wear out A."
+    },
+    "interstatedrifter": {
+        "title": "Interstate Drifter 1999",
+        "desc": "Drift between the states, collect bits, beat rivals and get a high score."
+    },
+    "intothedeepweb": {
+        "title": "Into the Deep Web",
+        "desc": "A short strategy game that mixes dice mechanics with auto-battler and deckbuilding elements, wrapped in retro-inspired art, and a playful Windows-93 vibe."
+    },
+    "invaders": {
+        "title": "Invaders",
+        "desc": "A memory accurate reimplementation of Space Invaders by loadzero."
+    },
+    "ioawn4t": {
+        "title": "If On A Winter's Night, Four Travelers",
+        "desc": "If On A Winter's Night, Four Travelers is a free narrative-driven point-and-click adventure that explores the stories of four different characters in a masked ball taking place on a train in the late 1920s."
+    },
+    "ionfury": {
+        "title": "Ion Fury",
+        "desc": "Ion Fury using the EDuke32 source port.  Ion Fury is a prequel to Bombshell. Shelly \"Bombshell\" Harrison, a bomb disposal expert working for the Global Defense Force (GDF), returns as the game's protagonist, fighting against the cybernetic forces of Dr. Jadus Heskel."
+    },
+    "iortcw": {
+        "title": "Return to Castle Wolfenstein",
+        "desc": "Return to Castle Wolfenstein using the iortcw project.  With porting work done by JohnnyonFlame.  Packaged by Romadu."
+    },
+    "ironferret": {
+        "title": "IRON FERRET ",
+        "desc": "Iron Ferret Is a small game where you play as a ferret riding a tank. Ultimately it's one giant escort mission, but at least your escortee is much more tankier than you and can shoot bullets."
+    },
+    "isat": {
+        "title": "In Stars and Time",
+        "desc": "Live with the ever-present burden of being trapped in a time loop only you can know about in this turn-based RPG."
+    },
+    "itcamefromtheforest": {
+        "title": "It Came from the Forest",
+        "desc": "A 2D dungeon crawler inspired by old classics and made using similar techniques as back then. No 3D here, just simple 2D graphics painted back to front (Painter's Algorithm)."
+    },
+    "itta": {
+        "title": "ITTA",
+        "desc": "ITTA is a bullet-hell adventure set in a world filled with monstrous bosses. When Itta wakes up and finds herself surrounded by her dead family, her only guide is a strange spirit that takes the form of the family cat who gifts her a glowing revolver for protection."
+    },
+    "ittledew": {
+        "title": "Ittle Dew",
+        "desc": "A short and sweet puzzle adventure. Ittle and her fairy fox Tippsie wash up on an island full of monsters, dungeons and treasure, and set out to find it all."
+    },
+    "iyfct": {
+        "title": "In Your Face City Trains",
+        "desc": "A one-button runner: get to work on time by jumping over closed trains, running through open ones and dodging birds and tunnels. Coffee from open trains gives an extra life."
+    },
+    "izelsobservatory": {
+        "title": "Izel's Observatory",
+        "desc": "You are Izel, and your passion is studying the stars. But your discoveries threaten the power of the high priests. They destroy your research and sentence you to execution.\nEscape from jail and take up your spear -- fight your way through underwater caverns, coral reefs, a nest of electric eels, a sunken ship and more. Collect upgrades and abilities to open new paths and find your way home."
+    },
+    "jaggedalliance2": {
+        "title": "Jagged Alliance 2",
+        "desc": "Jagged Alliance 2 is strategy game where you lead a group of mercenaries on the island state of Arulco, against the army of the evil Queen Deirdranna."
+    },
+    "jazz2": {
+        "title": "Jazz2 Resurrection",
+        "desc": "\"Jazz² Resurrection\" is a reimplementation of \"Jazz Jackrabbit 2\", a superb 2D platformer released in 1998 by Epic Megagames as a sequel to the shareware classic \"Jazz Jackrabbit\" (also available on PortMaster).\n\nSupports various versions of the game (Jazz Jackrabbit 2 (v1.20/1.23), as well as Shareware Demo, Holiday Hare '98, The Secret Files, and Christmas Chronicles)."
+    },
+    "jediacademy": {
+        "title": "Star Wars Jedi Knight - Jedi Academy",
+        "desc": "An open source port of Jedi Academy using OpenJK by the JACoders team. Originally developed by Raven Software."
+    },
+    "jedioutcast": {
+        "title": "Star Wars Jedi Knight II - Jedi Outcast",
+        "desc": "An open source port of Jedi Outcast using OpenJK by the JACoders team. Originally developed by Raven Software."
+    },
+    "jestershelper": {
+        "title": "Jester's Helper",
+        "desc": "Collect all of the cherries before the executioners catch you."
+    },
+    "jetboardjoust": {
+        "title": "Jetboard Joust",
+        "desc": "Fast & fluid arcade-style shooter with roguelike elements! Take flight on a lethal rocket-powered jetboard, blasting alien invaders with an explosive arsenal of ridiculous weaponry. Face off against massive, multi-stage bosses. Jetboard Joust resurrects the spirit of the arcade for the 21st century!"
+    },
+    "jetlancer": {
+        "title": "Jet Lancer",
+        "desc": "Jet Lancer is a high-velocity aerial combat shooter where you duel enemy aviators, hunt giant robots, and defy death at supersonic speeds as you evolve from an unknown rookie aviator into a once-in-a-generation ACE pilot. ArkOS 1gb devices may crash because of running out of ram!"
+    },
+    "jetsetwilly": {
+        "title": "Jet Set Willy",
+        "desc": "Jet Set Willy is a flip-screen platform game in which the player moves the protagonist, Willy, from room to room in his mansion collecting objects. Unlike the screen-by-screen style of its prequel, the player can explore the mansion at will. Willy is controlled using only left, right and jump."
+    },
+    "jimmyslostfruits": {
+        "title": "Jimmy's Lost Fruits Journey",
+        "desc": "Welcome to Jimmy's Lost Fruits Journey! It's a game inspired by NES classics, such as Super Mario Bros., Mega Man 2 and Ice Climbers. It's about a young boy named Jimmy, who wants to save his own lands from starvation. Dr. Vegg has lost in the food contest, and is now trying to get rid of every single possible fruit tree in the fruit plains in order to prevent the citizens of the said place from winning in the contest ever again. Can you prevent Dr. Vegg's evil plans and return the peace once and for all? Find out in Jimmy's Lost Fruits Journey!"
+    },
+    "jubilee": {
+        "title": "Jubilee",
+        "desc": "Challenging precision platformer based on tight, fluid movement. Open map layout with multiple routes. Collect gems and save animals."
+    },
+    "jugglrx": {
+        "title": "JUGGLRX",
+        "desc": "JUGGLRX and is about juggling as many balls as possible without dying!"
+    },
+    "jumpking": {
+        "title": "Jump King",
+        "desc": "Take up the challenge and face true high-stakes platforming in Jump King! Struggle upwards in search of the Smoking Hot Babe of legend, but explore with care; a single missed jump could lead to a long fall back down..."
+    },
+    "jumpnbump": {
+        "title": "Jump n Bump",
+        "desc": "This is a game for the whole family. You play cute fluffy little bunnies and hop on each other's heads.\n\nAt the beginning you are in the menu, where you have to let each active player jump over the tree trunk to enter the play area, and then walk to the right. You will then enter the arena. The aim is to jump on the other bunnies' heads.\n\nhttps://github.com/fabiangreffrath/jumpnbump"
+    },
+    "jumpoffthebridge": {
+        "title": "Jump Off The Bridge",
+        "desc": "Jump Off The Bridge is a platformer with an emphasis on difficulty and unique level design. Each level, the player is required to jump off the bridge, but dying in any other sense, is failure. You may encounter characters that require items, methodical puzzle levels, intensely difficult platforming, tough levels that test your reaction time, and even bosses. Jump Off The Bridge is a meticulously crafted world that avoids the overuse of previously introduced sprites and characters. Every level feels unique, and is memorable."
+    },
+    "jumponhead": {
+        "title": "Jump on Head",
+        "desc": "A platform fighter with one goal: JUMP ON HEAD. Casuals and pros alike can enjoy its fast-paced, responsive gameplay. Play against a friend (local multiplayer only) on six diverse stages, and try to be the last player standing!"
+    },
+    "justanotherpong": {
+        "title": "Just Another Pong",
+        "desc": "It's just another pong game. Play alone or with a friend, each holding one side of your handheld!"
+    },
+    "justkissheralready": {
+        "title": "Just Kiss her Already",
+        "desc": "Just Kiss Her Already! is a fluffy girls love story about Nanala (from Just Kiss Him Already!) attempting to get a girlfriend"
+    },
+    "justkisshimalready": {
+        "title": "Just Kiss Him Already",
+        "desc": "Just Kiss Him Already! is a fluffy high school boys love story about two idiots who need a gentle push in the right direction to get together- and you're here to help with that!"
+    },
+    "juurru": {
+        "title": "Juurru",
+        "desc": "Travel through the roots of ancient flora. 24 tiny caves to solve, and many many roots to grow!"
+    },
+    "jvgs": {
+        "title": "JVGS",
+        "desc": "A retro-styled 2D puzzle platform game with nods to xkcd"
+    },
+    "kaijubigbattel": {
+        "title": "Kaiju Big Battel: Fighto Fantasy",
+        "desc": "Giant monster mayhem! The evil Dr. Cube has used a forbidden weapon to tear apart time and space. It's up to the Kaiju Big Battel Heroes to travel through time and set things right!"
+    },
+    "kaima": {
+        "title": "Kaima",
+        "desc": "KAIMA is the story of a planet being eaten away by monsters, and a girl determined to survive."
+    },
+    "kanon": {
+        "title": "Kanon",
+        "desc": "Kanon is a visual novel that follows Yuichi Aizawa's return to a town where he reconnects with childhood friends and encounters new ones, each with hidden pasts and supernatural ties. As Yuichi unravels their stories, themes of love, forgiveness, and second chances intertwine in this emotionally charged narrative."
+    },
+    "kemonorogue": {
+        "title": "Kemono Rogue",
+        "desc": "Based on a Japanese Anime, KemonoRogue is a fun map adventure game! \n\nMove your character through each level of the map, attacking foes and collecting coins on the way."
+    },
+    "kenslabyrinth": {
+        "title": "Ken's Labyrinth",
+        "desc": "Ken's Labyrinth is a first-person shooter for MS-DOS published in 1993 by Epic MegaGames. It was programmed by Ken Silverman, who later designed the Build engine used for rendering in 3D Realms's Duke Nukem 3D (1996). \n Ken's Labyrinth is about an ordinary man, heavily implied to be Ken Silverman himself, who wakes up one night to discover that his dog has been kidnapped by aliens. He tags along on their ship and ends up on their homeworld, where he must defeat the murderous creatures and rescue his beloved pet."
+    }
+}

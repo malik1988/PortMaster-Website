@@ -1,0 +1,386 @@
+{
+    "rafkill": {
+        "title": "Rafkill",
+        "desc": "Vertical scrolling shoot-em-up by Jon Rafkind in the style of Raptor: Call of the Shadows and Tyrian. Shoot down alien waves across eight levels, earn money and spend it between missions on new weapons and stronger hulls."
+    },
+    "ragingblasters": {
+        "title": "RagingBlasters",
+        "desc": "Raging Blasters is a vertical scroll shmup featuring high speed scrolling and the exhilaration of destruction."
+    },
+    "railroadrampage": {
+        "title": "Railroad Rampage",
+        "desc": "Bandits are trying to rob your train! Build turrets and special cars on your moving train and fight your way through 20 waves of enemies in this mix of tower defence and arcade action."
+    },
+    "rakuen": {
+        "title": "Rakuen",
+        "desc": "Rakuen is an adventure game about a little Boy who lives in the hospital. One day, the Boy asks his Mom to escort him to the fantasy world from his favorite storybook, so that he can ask the Guardian of the Forest to grant him one wish. In order to receive his wish, the Boy must complete a set of challenges that revolve around helping his neighbors in the hospital by interacting with their alter-egos in the fantasy world..."
+    },
+    "rambleplanet": {
+        "title": "Ramble Planet",
+        "desc": "Play as a creature stranded on the hostile planet Badmark, a hostile frontier planet and tourist hotspot. To escape, you must scour the wilderness, ruins, and settlements of this alien world to find replacement parts for your spaceship."
+    },
+    "randungeon": {
+        "title": "Randungeon",
+        "desc": "a simple roguelike make for a gamejam"
+    },
+    "raptor": {
+        "title": "Raptor",
+        "desc": "Reversed-engineered source port from Raptor Call Of The Shadows"
+    },
+    "raptorsprint": {
+        "title": "Raptor Sprint",
+        "desc": "A first-person race through a prehistoric forest as a velociraptor. Leap, duck and swerve past logs, falling trees and rolling boulders across 6 regions and 24 trails, with three difficulty levels and endless wild trails."
+    },
+    "ratcheteerdx": {
+        "title": "Ratcheteer DX",
+        "desc": "Explore the interconnected caverns below the frozen surface and a vast Snowcean above as you set out to rescue friend, foe, and stranger alike in this lo-fi action-adventure!"
+    },
+    "ravenshike": {
+        "title": "Raven's Hike",
+        "desc": "Help Raven reach the top of the tower, restoring equilibrium and saving the world from oblivion. Trust on your reflexes or find the safest way through every room, collect all the gems and get out. Who knows what to expect in the next trial? 60+ handcrafted open-ended levels spread through 4 stages filled with puzzles, combat with a dynamic soundtrack by Vincent Colavita."
+    },
+    "rawgl": {
+        "title": "RAWGL",
+        "desc": "A re-implementation of the engine used in the game Another World aka Out of this World in the US."
+    },
+    "rebound": {
+        "title": "Rebound",
+        "desc": "Rebound is a side scrolling rpg inspired by Lisa the Painful, BBQ Quest, and Paper Mario."
+    },
+    "recursiverun": {
+        "title": "Recursive Run",
+        "desc": "A fast-paced platformer with a speed-run timer, where every level is the previous level + a twist or something new. Made for IcoJam 2024 with the theme of Patterns. Share your scores at https://bump-dev.itch.io"
+    },
+    "redhandsomehood": {
+        "title": "Red Handsome Hood",
+        "desc": "Join Red Handsome Hood on his journey, having only his hood, thong and knuckles, there is nothing that can stop this strong man! Or is there? The path is full of dangerous opponents, but he is just as dangerous!\n\nThe charming run of an untold tale, but we are not going to tell it, YOU can tell us what you think the story is about!"
+    },
+    "redneck.rampage": {
+        "title": "Redneck Rampage 1",
+        "desc": "Redneck Rampage 1 using the rednukem build open source port by Alexey Khokholov."
+    },
+    "redneck.rampage.rides.again": {
+        "title": "Redneck Rampage 2",
+        "desc": "Redneck Rampage 2 using the rednukem build open source port by Alexey Khokholov."
+    },
+    "redo": {
+        "title": "REDO!",
+        "desc": "REDO! - Dark Sci-Fi Metroidvania inspired by the works of Tsutomu Nihei, Lovecraft and others. REDO! is a game about a girl trying to find another human in a dystopian world overrun by biomachines. It's a lonely and evocative game about exploring the unknown and overcoming obstacles to see what is left."
+    },
+    "redpulse": {
+        "title": "REDPULSE",
+        "desc": "REDPULSE is a run 'n gun game inspired by bullet hell shooters that encourages speedy and aggressive gameplay."
+    },
+    "redronin": {
+        "title": "Red Ronin",
+        "desc": "Red Ronin is a Turn-based but fast paced dash 'n slash game where a bloodthirsty ronin and her companion bot search for revenge."
+    },
+    "redstrings": {
+        "title": "The Red Strings Club",
+        "desc": "The Red Strings Club is a cyberpunk narrative experience about fate and happiness featuring the extensive use of pottery, bartending and impersonating people on the phone to take down a corporate conspiracy."
+    },
+    "redtrees": {
+        "title": "Red Trees",
+        "desc": "In a small town encircled by trees, mysterious events are unfolding. Pet rabbits are going missing, people have been injured, and the townsfolk are whispering about something lurking in the woods... Since none of the adults want to do anything about this, it's going to be up to you to get to the bottom of it. Before you can do that, however, simply getting into the woods might be a problem."
+    },
+    "redtrianglesc": {
+        "title": "Red Triangle Super Collection",
+        "desc": "Red Triangle Games' collection of short OHRRPGCE games all in one place! With nine great games, there's something for everyone in this collection!"
+    },
+    "relichunters": {
+        "title": "Relic Hunters",
+        "desc": "Relic Hunters Zero: Remix is a remaster of the FREE 1 million player hit game about blasting evil space ducks and turtles with tiny cute guns. It's fast, it's tactical, and feels deliciously smooth to play. Unlock new weapons, characters and relics to defeat the Ducan Commander!"
+    },
+    "reminiscence": {
+        "title": "Reminiscence",
+        "desc": "A reimplementation of the Flashback game using the reminiscence engine by Alex Chermenin."
+    },
+    "remoteplanets": {
+        "title": "Remote Planets",
+        "desc": "Remote Planets is a cute, relaxing puzzle game set in a mysterious alien galaxy.  \nExplore the colorful world, solve logic challenges using unique mechanics and help the friendly cast of villagers restore power to their homes. Reshape the level space with the help of mysterious alien technology."
+    },
+    "repose": {
+        "title": "REPOSE",
+        "desc": "In the facility, each step, each shot, each mistake costs precious energy. Rendered entirely in black and white, this mystery can be unravelled. The puzzle can be solved. Don't ask who tried to solve it before. Do the job. Find oxygen and sleep. Go deeper. And don't ask about Aaron."
+    },
+    "residentvania": {
+        "title": "Residentvania",
+        "desc": "\"Residentvania\" is a fan-made demake of \"Resident Evil 8\" that reimagines the game in the style of the classic \"Castlevania\" series. Players control Ethan Winters as he navigates through the castle, battling monsters with gameplay mechanics reminiscent of the NES \"Castlevania\" games"
+    },
+    "residual": {
+        "title": "Residual",
+        "desc": "Explore alien planets, gather resources and repair your ship in a procedurally generated survival platformer."
+    },
+    "resistor": {
+        "title": "Resistor",
+        "desc": "You play as a public enemy, pursued by a police force who answer to none but themselves, and must prove your innocence before you are caught to escape the clutches of \"justice\". Resistor is a cyperpunk take on Pac-Man created by John Gabriel for the forty-fifth Godot Wild Jam."
+    },
+    "restore.portmaster": {
+        "title": "Restore PortMaster",
+        "desc": "Restore PortMaster is a script designed to restore a broken PortMaster installation."
+    },
+    "retrobowl": {
+        "title": "Retro Bowl",
+        "desc": "Retro Bowl is the perfect game for the armchair quarterback to finally prove a point. Presented in a glorious retro style, the game has simple roster management, including press duties and the handling of fragile egos, while on the field you get to call the shots. Can you pass the grade and take your team all the way to the ultimate prize? Can you win the Retro Bowl?"
+    },
+    "retrocityrampagedx": {
+        "title": "Retro City Rampage DX",
+        "desc": "A parody of retro games and 80s/90s pop culture, and a love letter to the days of Grand Theft Auto-style open-world mayhem in 8-bit. Steal cars, outrun the fuzz, cause chaos and rack up the highest score you can in the city of Theftropolis."
+    },
+    "retrohighway": {
+        "title": "Retro Highway",
+        "desc": "Return to the days of pure arcade fun!  \nRetro Highway is a throwback racing game aiming to combine the accessibility of modern titles with the high-skill challenge and charming aesthetics of old."
+    },
+    "retrotime": {
+        "title": "Retro Time",
+        "desc": "RetroTime is a game containing 8 retro based games playable in 3 game modes being Retro Carousel, Time Attack and Lives mode. "
+    },
+    "retsend": {
+        "title": "retsend",
+        "desc": "Transfer files between handhelds, phones and PCs over local Wi-Fi, using the LocalSend protocol. Works with the official apps. Received ROMs go into their respective console folders; everything else goes into the ROMs root folder (configurable in Settings)."
+    },
+    "return": {
+        "title": "Return",
+        "desc": "Return to your home planet after 200 years of space travel in this atmospheric, art-driven adventure. Shoot, slash, and roll your way through dangerous enemies and ancient bosses, purchase items and unlock powerful weapons, and explore your unfamiliar home for parts to repair your ship.  \nNote: Only works with the Steam version!"
+    },
+    "revbros": {
+        "title": "Reverse Bros ",
+        "desc": "Make way for both characters reach the prize\n\nRULES\nWhite character only walks on black tiles and vice versa;\nWhite character turns black tiles into whites and vice versa;"
+    },
+    "revengeofthetitans": {
+        "title": "Revenge of the Titans",
+        "desc": "Revenge of the Titans is a game by Puppygames that blends tower defense with real-time strategy elements. You defend Earth’s bases from waves of alien “Titans” by building and upgrading turrets, mining resources, and researching new technologies. The game features a lengthy campaign, extensive tech trees, and retro-inspired visuals."
+    },
+    "rez": {
+        "title": "Rez",
+        "desc": "A rail-shooter music video game developed by United Game Artists and released by Sega for the Dreamcast."
+    },
+    "ri_li": {
+        "title": "Ri-li",
+        "desc": "A simple and fun arcade-style game in which you control a wooden toy train and collect wooden letters while avoiding obstacles."
+    },
+    "rick.dangerous": {
+        "title": "Rick Dangerous",
+        "desc": "An open source implementation of the legendary game \"Rick Dangerous\" using the xrick libretro retroarch core."
+    },
+    "riddledcorpses": {
+        "title": "Riddled Corpses",
+        "desc": "Frenetic arcade style twin-stick shooter. Fight your way through hordes of enemies alone or with a friend!"
+    },
+    "rigelengine": {
+        "title": "Rigel Engine",
+        "desc": "A modern re-implementation of the classic DOS game Duke Nukem II."
+    },
+    "riptale": {
+        "title": "Riptale",
+        "desc": "Riptale is a challenging 2D roguelike action game aiming to make sword combat be as bloody and impactful as possible. The player collects gems that allow them to execute different attacks in the order of their choosing. All this results in a symphony of combos that fill the screen with blood and guts."
+    },
+    "riseofthepenguinsgb": {
+        "title": "Rise of the Penguins GB",
+        "desc": "A retro penguin platformer designed for Gameboy. Perfect for fans of penguins and anyone looking for a moderate challenge in a cold setting!"
+    },
+    "riskofrain": {
+        "title": "Risk of Rain (2013)",
+        "desc": "Risk of Rain is an action platformer with roguelike elements. With permanent death as a primary feature, players will have to play their best to get as far as possible. Fight on a mysterious planet with randomly spawning enemies and bosses."
+    },
+    "rite": {
+        "title": "RITE",
+        "desc": "RITE is a high-speed precision platformer where you must conquer a series of demanding trials, a rite of passage for every Nim. Find the key and reach the exit to move on to the next trial, and maybe collect some gold along the way. Who knows, they could prove valuable to those who like a brutal challenge..\n"
+    },
+    "rlone": {
+        "title": "Rlone: A Rogue Clone",
+        "desc": "Rlone is a real-time rogue clone. The result of a 2 week, friendly competition to create a roguelike using whatever tools we desired. \n\nThis game features procedural map generation, random weapon and enemy stats, and difficulty and complexity scaling as you descent further into lower floors. It also supports modifications to the graphics, audio, and other things through the config files in \"res/cfg/\"."
+    },
+    "rlvm": {
+        "title": "Rlvm (deprecated)",
+        "desc": "Rlvm is a Free Software reimplementation of the Key RealLive interpreter for Visual Novels. Notable games include CLANNAD, AIR, & KANON. (Superseeded by dedicated ports for each VN)."
+    },
+    "road.invaders": {
+        "title": "Road Invaders",
+        "desc": "An action game that's part vertical-scrolling racer, part match-2 game. Move your car and punch cubes, matching cubes to shift gear on your way to achieving the highest score!"
+    },
+    "roadwarriors2": {
+        "title": "Road Warriors 2",
+        "desc": "Road Warriors 2 is a vertical, arcade-style shmup inspired by titles like Giga Wing and Ikaruga, with tight, fast-paced gameplay with a focus on getting the highest possible score through a limited number of stages"
+    },
+    "rockbot": {
+        "title": "Rockbot",
+        "desc": "A game freely inspired by old classic 8-bit jump-and-shoot games style, with some modern here and there.  Rockbot and RockDroid were created by Upperlands and were inspired by the old NES MegaMan games."
+    },
+    "rockbot#1": {
+        "title": "RockDroid",
+        "desc": "A game freely inspired by old classic 8-bit jump-and-shoot games style, with some modern here and there.  Rockbot and RockDroid were created by Upperlands and were inspired by the old NES MegaMan games."
+    },
+    "rockbox": {
+        "title": "Rockbox",
+        "desc": "Rockbox is a free, open-source firmware replacement for digital audio players (DAPs), offering an alternative to the original operating system. It's designed to be highly customizable, with features like advanced equalizers, themes, and support for various file formats."
+    },
+    "rockdodger": {
+        "title": "Rockdodger",
+        "desc": "Rock Dodger is a horizontal scrolling action game where you have to navigate your spaceship through a stream of rocks flying in from the right. Your only help is a laser to destroy rocks and a limited amount of shield. This game had once upon in time the 4th place in NoStarch game contest."
+    },
+    "rockheads": {
+        "title": "ROCKHEADS",
+        "desc": "Stop the pesky Dwarves from mining your town. Take advantage of their own bombs and winch in order to blast them to bits in this Arkanoid styled gameplay."
+    },
+    "rocksndiamonds": {
+        "title": "Rocks N Diamonds",
+        "desc": "A Boulderdash type game by Holger Schemel with many unique features, such as the ability to play remade levels from Boulderdash, Emerald Mine and Supaplex and many more levels."
+    },
+    "roguelegacy": {
+        "title": "Rogue Legacy",
+        "desc": "Rogue Legacy is a genealogical rogue-\"LITE\" where anyone can be a hero. Each time you die, your child will succeed you. Every child is unique. One child might be colorblind, another might be a dwarf with vertigo. But that's OK, because no one is perfect, and you don't have to be to succeed."
+    },
+    "roguelight": {
+        "title": "Roguelight",
+        "desc": "The deeper you travel the darker it gets, and you only have your arrows to light the way."
+    },
+    "roguesentry": {
+        "title": "Rogue Sentry",
+        "desc": "Rogue Sentry is a difficult twin-stick adventure shoot-em-up about a sentry droid who turns rogue to save humanity."
+    },
+    "rollingbird": {
+        "title": "Rolling Bird",
+        "desc": "Rolling Bird is a retro arcade shooter, heavily inspired by Namco's 1986 classic 'Rolling Thunder'."
+    },
+    "roswyn": {
+        "title": "Roswyn & The Dragons",
+        "desc": "Roswyn and The Dragons is an exciting Action-RPG game (with direct combat). As Roswyn, your goal (you don't know exactly why, but it's not important :) ) will be to defeat the 9 dragons to save the world (once again...).\n\nIn your quest, you'll travel through 500 levels(screens) including plains, marshes, dungeons, caves, mountains and much more. You'll get more and more powerful by finding new heart-pieces, or by upgrading your sword to crush pots and rocks or even throw fireballs !!"
+    },
+    "rota": {
+        "title": "ROTA",
+        "desc": "Rotate gravity as you walk over the edge!\nPush, pull and rotate gravity-blocks to traverse the stage and solve puzzles.\nCollect all 50 gems to unlock doors and explore 8 vibrant worlds!\nListen to an original ambient soundtrack that will keep you relaxed while solving challenging puzzles. (:\nWatch out for spikes! 0:"
+    },
+    "rotationalshift": {
+        "title": "Rotational Shift",
+        "desc": "A team of workers are tasked with processing boxes and have to meet the quota in the time limit. The catch? Every time the wheel spins, a worker is selected at random to work the next shift. With such short margins, all workers must play a part in helping each other be as effective as possible, so that no second is wasted."
+    },
+    "rott": {
+        "title": "Rise of the Triad",
+        "desc": "An open source port of Rise of the Triad by icculus.  The shareware files for the first episode are included.  The registered game files will be required to play Dark War."
+    },
+    "rott#1": {
+        "title": "Rise of the Triad: The Hunt Begins",
+        "desc": "Rise of the Triad is a first-person shooter video game, developed and published by Apogee Software in 1995. The player can choose one of five different characters to play as, each bearing unique attributes such as height, speed, and endurance."
+    },
+    "rrootage": {
+        "title": "rRootage",
+        "desc": "rRootage is an arcade-style vertical shooting game, with music to match. Avoid the barrage of bullets and destroy the enemy's battle ship with your laser. rRootage has 40 levels, each playable in four different modes."
+    },
+    "runmaverick": {
+        "title": "Run Maverick, Run!",
+        "desc": "Run Maverick, Run! is a game about my dog, Maverick, who never stops running and eating. The game was made in 48 hours for the Patch Notes v1.0 Jam."
+    },
+    "russiansubwaydogs": {
+        "title": "Russian Subway Dogs",
+        "desc": "A fast-paced arcade game inspired by the real-life stray dogs of the Moscow metro. Juggle vodka, bark fire, cook bears, and more! Can you steal enough food to survive?"
+    },
+    "rustyseas": {
+        "title": "Rusty Seas",
+        "desc": "A retro-style game reminiscent of the 16-bit console era with a splash of 90s computer gaming. You play as Mirig, a diner waitress who takes an offer to collect high-tech salvage from the beaches of Northshore, competing with a colourful cast of adversaries. Features action gameplay, visual novel story segments, and isometric pixel art."
+    },
+    "rvgl": {
+        "title": "RVGL",
+        "desc": "An open source port of Re-Volt by the RV Team."
+    },
+    "rwatch": {
+        "title": "R&Watch-Dobtopus",
+        "desc": "A tight boss rush that's a challenge without being too brutal. The graphics have a sleek minimalist style with loads of visual flairs. "
+    },
+    "sadgod": {
+        "title": "SAD GOD",
+        "desc": "In this platformer-shooter-roguelike, we invite you to descend into a pit of monsters and traps. Gain strength from coins, and weapons from altars. Touch an orb. Then race to the surface before the lava gets you."
+    },
+    "salvagette": {
+        "title": "Salvagette",
+        "desc": "Turn-based bullet-hell class warfare!\nSwipe to move in each of the four directions. Ram into things to destroy them, but avoid the dangerous projectiles."
+    },
+    "samuraibrothers": {
+        "title": "Samurai Brothers",
+        "desc": "Samurai Brothers is a fast paced shared-screen multiplayer game. In addition to the solo mode, two modes are available for multiplayer games. Do you want to fight against your friends ? Or work as a team against the multitude of enemies ?"
+    },
+    "sandtrix": {
+        "title": "Sandtrix",
+        "desc": "Sandtrix is a retro falling sand puzzle game that puts a unique twist on Tetris-style gameplay: When blocks land, they dissolve into sand with realistic physics, filling spaces around them. To clear lines, you must connect the same color of sand from wall to wall across the screen, making it more challenging than traditional block-stacking games."
+    },
+    "santassurprise": {
+        "title": "Santa's Surprise",
+        "desc": "'Twas the morning of Christmas Eve. The whole North Pole was preparing for the big night of present delivering and joy giving. Only Santa was nowhere to be seen... He was out in the forest on a very important mission - to get a present for Mrs. Claus. She had always wanted a cute little puppy, but there was only one problem - the workshop didn't make any puppies! So this year Santa ventured deep into the woods to meet with a local sled owner and adopt one of his adorable little huskies. It won't be easy, but it will be worth it to make the one he loves happy."
+    },
+    "saprophyte": {
+        "title": "SAPROPHYTE",
+        "desc": "A scifi stealth horror inspired by Zygote (Oats Studios), The Thing, Alien, etc... and graphically inspired by Laser Squad for the Spectrum."
+    },
+    "satlovecake": {
+        "title": "SATAN LOVES CAKE",
+        "desc": "SATAN wields a trident that shoots electric beams, that are able to tramsform his enemies into cake. Meet a host of enemies and bosses - and eat them all!"
+    },
+    "satryn": {
+        "title": "Satryn",
+        "desc": "A chaotic, infinite twin stick shooty! 12 fearsome baddies (not cuddly), 9 power-ups that will make you smile and say “i’m having fun”, 5 hazards that add to the chaotic nature of this strange place, a manual that reveals helpful hints and useless lore as you discover things, and the love of your friends makes you stronger"
+    },
+    "savant": {
+        "title": "Savant Ascent",
+        "desc": "A malicious orb has cast Savant out of his tower and transformed his surroundings into dangerous enemies!\n\nDodge and shoot your way back up the tower, and blast down waves of enemies as you make your way towards the top! As you progress, you unlock CDs that not only give you new tracks to play to, but also grant you powerful new abilities!\n\nCan you make it to the top?"
+    },
+    "savingprincess": {
+        "title": "Saving Princess",
+        "desc": "You are Portia Crane, Asset Recovery Specialist.\nAll you know about your mission is:\n\"IF THEY GET PRINCESS, THE WAR IS LOST.\nIT'S UP TO YOU.\"\nExplore a space station crawling with rogue machines and even rival bounty hunters with the same objective as you - but with far, far different intentions!\nExpand your arsenal as you collect upgrades to your trusty arm cannon and armor!\nTest your might against several bosses - including a FREAKING SPACE NINJA!\nCan you SAVE PRINCESS?"
+    },
+    "sawa": {
+        "title": "Super Amazing Wagon Adventure",
+        "desc": "Super Amazing Wagon Adventure is a fast-paced 2d shooting game with a random story. You control a group of three migrants traveling west along a wagon trail. The game consists of short scenes that are sequenced together in a semi-random way to tell a crazy adventure story."
+    },
+    "scaletheskulltower": {
+        "title": "Scale the Skull Tower",
+        "desc": "Can you climb the tower and defeat the evil necromancer? Jump from ledge to ledge and throw your sword into walls to make MORE LEDGES! Also, bounce on some slimes."
+    },
+    "scavenger": {
+        "title": "Scavenger",
+        "desc": "SDL Scavenger A fun 2-D game like Lode Runner. With 196 very good puzzle screens to solve."
+    },
+    "scavengerofdunomini": {
+        "title": "Scavenger of Dunomini",
+        "desc": "Wall-E meets tetris meets tower-defense game.  Match tiles, build resources, defend your trash pile!"
+    },
+    "scottpilgrimex": {
+        "title": "Scott Pilgrim EX",
+        "desc": "Explore a fractured Toronto as Scott Pilgrim, Ramona Flowers and their allies in a pixel-art action-adventure brawler. Chain attacks, wield weapons, complete quests and customize your fighter with badges."
+    },
+    "sdlbomber": {
+        "title": "SDL Bomber",
+        "desc": "Dave Ashley's Atomic Bomberman clone"
+    },
+    "sdlpal": {
+        "title": "The Legend of Sword and Fairy",
+        "desc": "The Legend of Sword and Fairy, is a Chinese language fantasy video game series and media franchise centered on a series of nine Chinese mythology/xianxia-themed adventure role-playing computer games created by Yao Zhuangxian.​"
+    },
+    "sdlpop": {
+        "title": "SDLPoP",
+        "desc": "An open-source port of Prince of Persia, based on the disassembly of the DOS version, extended with new features by NagyD"
+    },
+    "sdlsopwith": {
+        "title": "SDL Sopwith",
+        "desc": "SDL Sopwith is a port of the game Sopwith, which was originally by BMB CompuScience Canada."
+    },
+    "sdlzombies": {
+        "title": "SDLZombies",
+        "desc": "Linux clone of zombie game. You are penguin and zombies want to catch you. There is only one way how to survive - they must fall into a pit."
+    },
+    "searchrescue2": {
+        "title": "Search and Rescue II",
+        "desc": "Open source helicopter simulator. Fly helicopters and airplanes through 25 missions and free flight over Corsica, Madrid's Guadarrama, Los Angeles and a desert, locating and rescuing victims in mountains, burning buildings and at sea."
+    },
+    "secretteagarden": {
+        "title": "Secret Tea Garden",
+        "desc": "A cozy looking Tea Party where you must serve townspeople their tea while dodging hurdles and maneuvering around obstacles. "
+    },
+    "self": {
+        "title": "Self",
+        "desc": "Who are you? A short game about a lost soul. Recover the fragments of your SELF. Be touched by the higher being."
+    },
+    "septuple": {
+        "title": "Septuple",
+        "desc": "A precision platformer about the septuple jump paper! Created by NNB. "
+    }
+}

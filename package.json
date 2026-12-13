@@ -1,0 +1,12 @@
+{
+  "name": "portmaster-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PortMaster website local preview server with game import (SD card / SSH)",
+  "scripts": {
+    "start": "node serve.js"
+  },
+  "dependencies": {
+    "ssh2": "^1.17.0"
+  }
+}

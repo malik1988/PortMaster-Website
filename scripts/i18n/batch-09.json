@@ -1,0 +1,386 @@
+{
+    "maxdownforce": {
+        "title": "Max Downforce",
+        "desc": "Max Downforce is an arcade racing game. The goal is to finish each of ten laps before the timer reaches zero. A portion of the seconds remaining upon completing a lap is carried over to the next lap."
+    },
+    "maximilien_adventure": {
+        "title": "Maximilien Adventure",
+        "desc": "Maximilien, a young adventure, survive a terrible plane crash. \nWith the help of some locals, he will needs to get through the jungle and find his brother and sister."
+    },
+    "maxpayne": {
+        "title": "Max Payne",
+        "desc": "Max Payne Mobile Android version ported to ARM64 Linux devices."
+    },
+    "mayhemmail": {
+        "title": "Mayhem Mail",
+        "desc": "The mail has been scattered! Take on the mail route from hell, recover and deliver the mail to its rightful place! Mayhem Mail is a classic single-screen arcade platformer in the vein of Donkey Kong, Bubble Bobble and Mario Bros, with some added puzzle elements."
+    },
+    "mazeburrow": {
+        "title": "Maze Burrow",
+        "desc": "Maze Burrow is a Sokoban-inspired puzzle game that involves pushing and pulling blocks. Help the echidna escape its maze-like burrow by solving puzzles to activate the portal in each level and fight back against the moles! Demo files included. Purchase the full game from itch.io for more content!"
+    },
+    "mazemice": {
+        "title": "Maze Mice",
+        "desc": "Maze Mice is a bullet heaven roguelite where time only moves when you move. Collect dots, level up, choose upgrades, and avoid cats. All at your own pace."
+    },
+    "meanderland": {
+        "title": "Meander Land",
+        "desc": "In a world torn by war, it's up to cartographer Corylus Flint to chart out what remains. When he crash lands on a mysterious island, however, he finds himself smack-dab in the middle of mafia territory! \nAlong the way, Corylus meets a variety of strange characters, both friend and foe. Can he escape the island and continue his life's work? "
+    },
+    "meandmyshadow": {
+        "title": "Me and My Shadow",
+        "desc": "Me and My Shadow is a puzzle/platform game in which you try to reach the exit by solving puzzles. Spikes, moving blocks, fragile blocks and much more stand between you and the exit. Record your moves and let your shadow mimic them to reach blocks you couldn't reach alone."
+    },
+    "megaball": {
+        "title": "Megaball",
+        "desc": "The goal is to roll the ball over every flashing panel to complete the stage. For each stage you complete, you gain one extra life. If you need to, you can self-destruct (and lose a life) and shatter into ten pieces, killing any enemy which collides with these pieces; you'll then immediately re-spawn and the enemy will reappear in 5 seconds."
+    },
+    "megaman": {
+        "title": "Megaman Rock N Roll",
+        "desc": "A mysterious robot force is invading the city and abducting Robot Masters. Protoman and Megaman both succumb to the terror leaving Roll alone and scared. Back at Dr. Light's lab Roll decides to go through the procedure her brother did to become a super fighting robot. "
+    },
+    "megamanspace": {
+        "title": "Mega Man Space",
+        "desc": "A Mega Man inspired space shooter."
+    },
+    "megamanspace2": {
+        "title": "Mega Man Space 2",
+        "desc": "Mega Man Space 2 is a Mega Man based fangame with a drastic change on the genre, tanking the blue bomber into an arcade-like space action adventure."
+    },
+    "megamansunrise": {
+        "title": "MEGA MAN Sunrise",
+        "desc": "A fan made Mega Man game, made in the style of a GameBoy game. "
+    },
+    "megamanx816-bit": {
+        "title": "Megaman X8 16-bit",
+        "desc": "The Mega Man X8 16-Bit Demake is a fan-made project that reimagines the original Mega Man X8 in the style of the classic 16-bit era. This demake brings the modern aesthetics and mechanics of the original game into a retro environment reminiscent of the SNES era, particularly the earlier Mega Man X titles on that system."
+    },
+    "megandtrapper": {
+        "title": "Meg and the Trapper",
+        "desc": "Meg and the Trapper is a fangame with a double tribute. First to the arcade games of the early 90's like Tumblepop (my favorite) or Snow Bros. And, especially, a tribute to Dead by Daylight reimagining it as a classic arcade."
+    },
+    "megaserval": {
+        "title": "Mega Serval",
+        "desc": "Serval's friends are in danger and it's up to her to save the day! Progress through 12 action-packed platforming stages in this \"Kemono Friends Project\" derivative work!"
+    },
+    "megawitter": {
+        "title": "MEGA MAN Witter's Domination",
+        "desc": "An action platformer fangame where you run, shoot, jump, slide and collect special weapon after defeating bosses known as Robot Masters. There are 2 playable characters - Megaman, a robot using mostly ranged weapons and a close combat fighter named Slizer who is learning various abilities. Also you can find a secret challenge on each level that rewards with some form of boost."
+    },
+    "megazeux": {
+        "title": "Megazeux",
+        "desc": "MegaZeux is a game engine that features hundreds of user-created games, mostly in a retro, tile-based style. The games cover various genres, including RPGs, platformers, puzzles ans shoot 'm ups. They often use the engine’s scripting system for unique mechanics and gameplay. With its simple graphics and creative possibilities, MegaZeux offers a wide variety of games to explore, all created by its community."
+    },
+    "mercenarykings": {
+        "title": "Mercenary Kings",
+        "desc": "Craft your arsenal to avenge your fallen comrades and save the world from the fearsome forces of CLAW!"
+    },
+    "meritous": {
+        "title": "Meritous",
+        "desc": "Action-adventure dungeon crawl game."
+    },
+    "merpinmerpworld": {
+        "title": "Merp in Merpworld",
+        "desc": "Explore fields of warm grass and wildflowers. Glide through the sky with your leaf. Elude predating fauna, or make mischief instead."
+    },
+    "metanethunterg4": {
+        "title": "Metanet Hunter G4",
+        "desc": "Metanet Hunter G4 is an action platformer set in the heart of Cyberspace! Take on the role of a lone Cyberspace Samurai as you navigate through six adrenaline-pumping stages, each filled with intense side-scrolling challenges and epic boss battles. Armed with over 20 sub-weapons. Dive into Time Attack Mode to unlock funky color palettes and discover secrets and cheats scattered throughout the digital landscape. Get ready to experience the thrill of old-school platforming reimagined for the modern era in Metanet Hunter G4!"
+    },
+    "mezzer": {
+        "title": "MEZZER",
+        "desc": "MEZZER is a brutal and bloody game about slicing your foes in half. "
+    },
+    "miceamaze": {
+        "title": "MiceAmaze",
+        "desc": "MiceAmaze is a free video game that features a maze with mice and snakes.  Place your arrows to guide mice to your house, but watch out for snakes and sick mice.  The Eagle can be obtained with a Gold Mouse which will protect your house from those pesky snakes."
+    },
+    "microplatformer": {
+        "title": "Micro Platformer",
+        "desc": "A minimalistic platformer with a 1x1 tileset. No enemies, no bullets, no lasers. Just sheer platforming."
+    },
+    "mightymike": {
+        "title": "Mighty Mike",
+        "desc": "This is Pangea Software's Mighty Mike (also known as Power Pete). \\nSet in a toy store, this top-down action game is a staple of 90's Macintosh games."
+    },
+    "milkinside": {
+        "title": "Milk inside a bag of Milk inside a bag of Milk ...",
+        "desc": "Milk inside a bag...  is a small visual novel, showing either funny abstraction and wordplay or painful psychological episodes. The claim that history is based on real events will be too specific, so it is easier to pretend that it is just a set of abstractions and wordplay."
+    },
+    "mimisdeliverydash": {
+        "title": "Mimi's Delivery Dash",
+        "desc": "Originally created in 10 days for Movie Game Jam 2018 as a tribute to Kiki's Delivery Service.\n\nMeet Mimi! A young witch in-training who has just recently decided what her special skill is: delivering mail - by broomstick!\n\nThe town is a bustling place so she'll need to be on the look out for potential customers, and they always tip well for a speedy delivery.\n\nBut watch out, Mimi! Angry crows are one thing, but flying a broom around town can be just as dangerous! "
+    },
+    "mina": {
+        "title": "Mina the Hollower",
+        "desc": "Mina the Hollower is a top-down action-adventure from Yacht Club Games, set in a richly detailed 8-bit world. Play as Mina, a resourceful engineer-hero, whipping foes and solving dungeon puzzles across the cursed island of Tenebrous Isle."
+    },
+    "mindustry": {
+        "title": "Mindustry",
+        "desc": "Mindustry is a open-source sandbox tower-defense game focused on resource management and automation. Players design factories, build supply chains, and defend against waves of enemies using strategic planning and custom defenses. It offers campaign, multiplayer, and creative modes for diverse gameplay."
+    },
+    "minecraftjava": {
+        "title": "Minecraft - Java Edition",
+        "desc": "Minecraft is a game where you can do pretty much whatever you want. Want to build a giant castle? Go for it. Feel like exploring caves and fighting skeletons? Totally an option. You start in a big, blocky world with nothing, and little by little, you gather, build, explore, and create your own adventures. Whether you're surviving the night or just chilling in Creative mode building dream houses, it’s a game about freedom, creativity, and having fun your own way.\n\nNot all versions are Supported, currently only 1.7.10 (with Forge) and 1.12 (with Forge) are supported"
+    },
+    "minesector": {
+        "title": "MineSector",
+        "desc": "Snazzy Minesweeper-based game built with SDL2"
+    },
+    "minesofmoria": {
+        "title": "Mines of Moria",
+        "desc": "Descend the Mines of Moria, level by level, and slay the Balrog waiting at the bottom. Rufe.org's rebuild of Umoria, itself the 1983 roguelike by Robert Alan Koeneke that Angband and much of the genre grew out of: permadeath, a randomly generated dungeon on every stairway, a town to spend your gold in between dives. This build uses the graphical client, with sprite tiles and a map that fills the screen."
+    },
+    "minetest": {
+        "title": "Luanti / Minetest - Mineclonia",
+        "desc": "Luanti (formerly Minetest) is a free software game engine to create various games based on voxel gameplay, inspired by InfiniMiner, Minecraft, and the like."
+    },
+    "minidoom": {
+        "title": "MiniDoom",
+        "desc": "MiniDOOM is very short tribute game based on Doom 1. It transforms the classic FPS into a 2D action platformer.  Collect keys and battle your way through 5 stages with the classic Doom weapons, powerups and enemies."
+    },
+    "minidoom2": {
+        "title": "Mini Doom II",
+        "desc": "What if Doom was a platformer instead of a first person shooter? The answer is MiniDoom 2, a fan game that pays homage to the Doom franchise by reimagining it as a 2d retro platformer. It takes the beloved cast of classic DOOM enemies and weapons and blends them with old school 80s and 90s games like Contra and Metal Slug resulting in a fast paced pixelated carnage fest with a killer heavy metal soundtrack."
+    },
+    "minimonstersgravity": {
+        "title": "Mini Monsters Gravity Consensus",
+        "desc": "Mini Monsters Gravity Consensus is a charming 2D puzzle game with a unique gravity control mechanic. Perfect for a relaxing evening, it offers simple yet engaging puzzles that progressively challenge you as you unlock new levels and gameplay mechanics, making each step forward more exciting and fun."
+    },
+    "minit": {
+        "title": "Minit",
+        "desc": "Minit is a peculiar little adventure played sixty seconds at a time. Journey outside the comfort of your home to help unusual folk, uncover countless secrets, and overcome dangerous foes, all in hopes of lifting a rather unfortunate curse that ends each day after just one minute."
+    },
+    "mire": {
+        "title": "Mire",
+        "desc": "Mire is like a very small metroidvania, but nothing is gated. You can visit any area, in any order. There are 'upgrades' that you might find useful but they are not necessary, and you can just pick up the ones you want. It's more about exploration, of seeing something at the corner of the screen and figuring out how to get there."
+    },
+    "mirrormagic": {
+        "title": "Mirror Magic",
+        "desc": "Arcade style game for in the tradition of Deflektor (C 64) and Mindbender (Amiga)."
+    },
+    "missdriller": {
+        "title": "Miss Driller",
+        "desc": "Miss Driller is an open source game inspired by Mr. Driller. The objective of the game is to try to drill as deep as you can without losing all your oxygen or have blocks fall on you."
+    },
+    "missiledancer": {
+        "title": "Missile Dancer",
+        "desc": "This is a vertical scroll shooting game. You can operate the fighter MissileDancer which implements lock-on missiles."
+    },
+    "mobility": {
+        "title": "Mobility",
+        "desc": "Mobility is an acrobatic precision platformer. Play as a spaceship mechanic in training, while climbing the ranks of the Mobility - a legendary union of repairsman, known all across the galaxy."
+    },
+    "mojotron": {
+        "title": "Mojotron - Robot Wars",
+        "desc": "In 2085, the last of humanity died. The machines had won. Mojo doesn't know why they continued experimenting on monkeys. All he knows is that he wants it to stop and the robots have given him the ability to do something about it.\n\nMojotron: Robot Wars is a twin stick shooter. One stick controls movement while the other controls direction of fire. You simply need to survive the waves of enemies."
+    },
+    "momo": {
+        "title": "MOMO",
+        "desc": "A small electronic creature that lives in your handheld. It notices you, reacts, chatters in a voice of its own, dozes, dreams and remembers you between visits. Every MOMO is different."
+    },
+    "monktower": {
+        "title": "Monk Tower",
+        "desc": "A coffee-break roguelike. Climb 20 floors of the cloister tower to retrieve the lost manuscript, one turn at a time. Weapons wear out and break, so what you carry and when you swap it matters more than what you fight."
+    },
+    "monochromeworlds": {
+        "title": "Monochrome Worlds",
+        "desc": "Help two people, one black and one white, reach the gray spot where their separate worlds meet. Each one can move blocks from one world to the other to clear a path for their companion. A remake of Tatsuya Koyama's Monochro Observer by Geisha Studios."
+    },
+    "monolith": {
+        "title": "Monolith / Star of Providence",
+        "desc": "Descending in the darkness of a long-abandoned facility, a lone ship searches for wealth, power, and the scattered pieces of the past."
+    },
+    "monsterbattlegrounds": {
+        "title": "Monster Battlegrounds",
+        "desc": "Welcome to Monster Battlegrounds (MBG)! Pick your Monster and defeat your foes in battle!\nMBG is a 1 versus 1 fighting game with simple controls and deep mind-games."
+    },
+    "moonchildfe": {
+        "title": "Moon Child FE",
+        "desc": "A modern source port of the 1997 Windows 95 classic, Moon Child. This (FE) Friend Edition is designed as a definitive way to experience the game on modern hardware. Remember, you've got the power to be his friend!"
+    },
+    "moonleap": {
+        "title": "Moonleap",
+        "desc": "Explore a world full of mysteries that transform with each jump! Moonleap is a game about a moon boy on his journey to recover shooting stars. Change day to night with your jump and catch all the stars in this challenging puzzle-platformer!"
+    },
+    "moonlight": {
+        "title": "Moonlight Old",
+        "desc": "A free, open-source NVIDIA Gamestream Client.  For more info on the setup needs at https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#moonlight-nvidia-gamestreaming-app-available-through-portmaster."
+    },
+    "moonlightnew": {
+        "title": "Moonlight New",
+        "desc": "\"Moonlight Embedded is an open source client for Sunshine and NVIDIA GameStream for embedded Linux systems. Moonlight allows you to stream your full collection of games and applications from your PC to other devices to play them remotely\". Now with a brand new custom-made launcher!\""
+    },
+    "moonstriker": {
+        "title": "MoonStriker",
+        "desc": "MoonStriker is a vertical scrolling shoot 'em up game. The player ship can attack with normal shots or with lock-on laser, by moving the target reticle over enemies while the fire button is held. Initially five lasers can lock-on, but this can be increased by collecting power-ups. The game offers a 7-level arcade mode, with 3 difficulty levels, and a 3-minute caravan mode."
+    },
+    "motionrec": {
+        "title": "MotionRec",
+        "desc": "MotionRec is a recording puzzle action game where you progress through stages by recording and playing back your own movements."
+    },
+    "moviemaster": {
+        "title": "Movie Master vs Garbage",
+        "desc": "Keep the Movie Master moving, collect popcorn, and destroy garbage."
+    },
+    "mpd": {
+        "title": "Music Player Daemon",
+        "desc": "Listen to your favourite songs while playing your favourite games"
+    },
+    "mr.boom": {
+        "title": "Mr Boom",
+        "desc": "A Bomberman clone."
+    },
+    "mreader": {
+        "title": "mReader",
+        "desc": ".epub and .txt reader for PortMaster capable devices. Ported from pixel-reader by ealang. Add your books to /ports/mreader/Books, or just navigate via gui to your preferred location. Additional fonts can be added to /mreader/resources/fonts."
+    },
+    "mrplatformer": {
+        "title": "Mr. Platformer",
+        "desc": "Run! Jump? Swim?! Mr. Platformer can do it all! A game from Terry Cavanagh."
+    },
+    "mrrescue": {
+        "title": "Mr. Rescue",
+        "desc": "Mr. Rescue is an arcade-style 2D action game centered around evacuating civilians from burning buildings.\n\nThe game features fast paced fire extinguishing action, intense boss battles, a catchy soundtrack and lots of throwing people around in pseudo-randomly generated buildings."
+    },
+    "mslugsbf": {
+        "title": "Metal Slug FB Fanthology",
+        "desc": "Metal Slug SB Fanthology is a fan game developed by SuperBlinky, which has been in development since 2020.  The main goal of the project is to create 8 new Metal Slug experiences based on the 8 mainline games."
+    },
+    "multimanicminer": {
+        "title": "Multi Player Manic Miner",
+        "desc": "This is a  recreation of the first level, the Central Cavern, of Manic Miner, except it allows up to 4 players to play simultaneously on the same PC."
+    },
+    "multris": {
+        "title": "Multris",
+        "desc": "A version of Tetris with randomly generated polyominoes of varying sizes."
+    },
+    "murtop": {
+        "title": "Murtop",
+        "desc": "Fast-paced arcade game packed with action, as if plucked directly from the '80s, where Dig Dug meets Bomberman."
+    },
+    "must-have-been-the-wind": {
+        "title": "Must have been the wind",
+        "desc": "A survival game, but you're the environment\n\nDoes it feel like the world is against you? Not today!\nToday you're the world, and you're  against an unsuspecting player.\n\nPuzzle yourself through nature-filled islands to become the ultimate survival environment - as harsh as possible!\n\nMade in 48 hours for the GMTK-Jam 2023\n\n\nMechanic explanation (if you're confused):\nThe sound from different events (trees falling, fire spreading) alerts the player to run away\nif it's on the same grid line horizontally or vertically, whether there's an obstacle in the way or not.\nAnother way to imagine it is a + shape."
+    },
+    "mustardman": {
+        "title": "SUPER ULTRA MUSTARD MAN",
+        "desc": "Explore Mustard Land. Shoot mustard from your hand."
+    },
+    "musudoku": {
+        "title": "muSudoku",
+        "desc": "Sudoku with puzzles made on the device, each with exactly one solution and graded Easy to Master by the techniques needed to solve it. Pen and pencil notes, undo and redo, optional explained hints, nine themes, statistics and puzzle packs."
+    },
+    "mutant_tank_knights": {
+        "title": "Mutant Tank Knights",
+        "desc": "A wonderful game from the respected Russian game developer for portable game consoles GP2X and GP2X Wiz - quasist 'a. Stylized tank arcade game with retro graphics."
+    },
+    "mutecrimsondx": {
+        "title": "Mute Crimson DX",
+        "desc": "Mute Crimson DX is an action-packed precision platformer where you guide Ninja on his quest to climb up walls, slice through bad guys and overcome great evils!"
+    },
+    "mybigsister": {
+        "title": "My Big Sister",
+        "desc": "My Big Sister is a game about Luzia and Sombria, two sisters who are trying to get back home after being kidnapped by strangers and Luzia takes it upon herself to ensure they both make it home."
+    },
+    "mystikbelle": {
+        "title": "Mystik Belle",
+        "desc": "A Metroidvania with Point and Click style elements like Psychonauts.\nHelp Belle fix the mystic Walpurgisnacht Brew by finding three rare magical ingredients in order to clear her name."
+    },
+    "mythos": {
+        "title": "Mythos",
+        "desc": "Esote is one of many small towns located within Daedalis's Great Labyrinth, formed years after the Legendary Hero Theseus defeated the awful minotaur. Although Theseus was able to escape the Labyrinth many of the remaining survivors who couldn't had to settle down resigning themselves to forever live trapped within. You (Sophos) have gotten fed up with the defeatist attitude all the townsmen carry on their faces, you hate the solemn and quiet atmosphere that persists day to day. After hearing tales of the Outside from your late parents years ago you decide to go see it for yourself. What is there to fear?\nMake decisions and manipulate your escape chance. It's up to you whether you FIND THE EXIT or STAY LOST\n"
+    },
+    "naezith": {
+        "title": "Remnants of Naezith",
+        "desc": "With the powers granted to him by the dragon, Kayra will destroy the Remnants of Naezith, enchanted fragments of the dragon's body, to prevent anyone from exploiting their power for evil. Rush and swing through levels to top the leaderboards in this fast-paced, grappling hook precision platformer."
+    },
+    "nainainights": {
+        "title": "NAi NAi Nights-Nokia Edition",
+        "desc": "A short adventure / simple farming game made within the restrictions of a Nokia 3310 phone, created in one week for Nokia Jam 3. The theme was ON/OFF, so you can turn your \"phone\" off and on again at anytime to pass time quickly."
+    },
+    "nam": {
+        "title": "NAM",
+        "desc": "NAM using the rednukem build open source port by Alexey Khokholov."
+    },
+    "nanobounce": {
+        "title": "Nanobounce",
+        "desc": "Guide the bouncing ball to the exit. On the way, you will rely on some blocks and try to avoid others."
+    },
+    "nanosaur": {
+        "title": "Nanosaur",
+        "desc": "This is Pangea Software’s Nanosaur, which casts a cybernetic dinosaur from the future who’s sent back in time 20 minutes before a giant asteroid hits the Earth."
+    },
+    "nanosaur2": {
+        "title": "Nanosaur 2",
+        "desc": "Nanosaur 2 is a continuation of the original Nanosaur storyline, only this time you get to fly a pteradactyl who's loaded with hi-tech weaponry."
+    },
+    "nazizombies": {
+        "title": "Nazi Zombies",
+        "desc": "Nazi Zombies: Portable is a Call of Duty: Zombies remake running on the Quake (1996) engine"
+    },
+    "nebulus": {
+        "title": "Nebulus",
+        "desc": "In this puzzle platformer where you have to help a cute little green dude switch off some kind of \"evil\" mechanism. The \"power off switch\" is hidden\nsomewhere in high towers. On your way to the target you need to avoid a lot of\nstrange robots that guard the tower."
+    },
+    "necrodancer": {
+        "title": "Crypt of the NecroDancer",
+        "desc": "Award-winning rhythm roguelike. Move to the music and slay to the beat!"
+    },
+    "nehonobasa": {
+        "title": "NEHONOBASA",
+        "desc": "This is a bullet hell shooter. It might be hard. Defeat all 4 stages + the final boss."
+    },
+    "neogensokyo": {
+        "title": "Neo-Gensokyo",
+        "desc": "Slash and dash through robotic enemies, dodge through danmaku in bullet-time, rack up combos to increase your Power level, pinpoint a boss's openings and dance through their moves to counterattack with perfect timing."
+    },
+    "neoncityriders": {
+        "title": "Neon City Riders",
+        "desc": "Explore a decaying futuristic city in search of items, superpowers and companions to free all the turfs of the evil gangs and unite their people again!"
+    },
+    "ner": {
+        "title": "Ner",
+        "desc": "Ner is an atmospheric horror game set in a desolate underground complex where your only option is to descend further and further into the dark unknown."
+    },
+    "netouchezpas5": {
+        "title": "Ne Touchez Pas 5",
+        "desc": "Navigate 100 levels using six unique characters, each with distinct controls. Dodge deadly fans, evade lasers, hit switches, collect bits, and leap into the void to progress."
+    },
+    "netsurf": {
+        "title": "NetSurf Web Browser",
+        "desc": "Small as a mouse, fast as a cheetah and available for free. NetSurf is a multi-platform web browser for UNIX-like platforms."
+    },
+    "neverball": {
+        "title": "Neverball",
+        "desc": "Tilt the floor to roll a ball through an obstacle course within the given time. If the ball falls or time expires, a ball is lost.\n\nCollect coins to unlock the exit and earn extra balls. Red coins are worth 5. Blue coins are worth 10. A ball is awarded for 100 coins.\n\nIncludes Neverputt. "
+    },
+    "neverball#1": {
+        "title": "Neverputt",
+        "desc": ""
+    },
+    "nextdoor": {
+        "title": "Next Door",
+        "desc": "Short cinematic pixel horror game inspired by Junji Ito's manga."
+    },
+    "nezumidash": {
+        "title": "NEZUMIDASH ",
+        "desc": "Control the mouse and aim for the goal. Each stage has 5 coins scattered throughout, so try to collect as many as you can. Clear all 20 stages and collect at least 70 coins! "
+    },
+    "nfs2se": {
+        "title": "Need For Speed II SE",
+        "desc": "\"Need for Speed II\" is a racing video game released in the late 1990s, featuring a variety of exotic cars and tracks from around the world, allowing players to race against computer-controlled opponents or human players in various modes, including single race and tournament."
+    },
+    "nfshp2": {
+        "title": "Need for Speed: Hot Pursuit 2",
+        "desc": "Race exotic cars and outrun the police in a native port of the PS2 version of Need for Speed: Hot Pursuit 2, adapted from the New 3DS port. Play Hot Pursuit, Championship, Ultimate Racer and You're The Cop with the original single-screen HUD."
+    },
+    "nicechess": {
+        "title": "NiceChess",
+        "desc": "NiceChess is built off of Brutal Chess 0.5.2 as its base and updated to use SDL2 along with some nice quality-of-life improvements.\n"
+    },
+    "nidhogg": {
+        "title": "Nidhogg",
+        "desc": "Nidhogg is the epic award-winning fencing tug-of-war, full of graceful acrobatics and clumsy stabs. IRL yelling and excitement may occur, in this ultimate two-player showdown of fast-paced fencing and melee attacks.\nThe combat arena stretches in both directions, although besting an opponent only gains you ground. Matches aren’t won or lost with a single kill, but with a series of kills granting you right-of-way to run/fight/flee to your own goal-zone.\nEach arena holds different strategic formations and chokepoints to use to your advantage. Until you reach your goal-zone, anything is possible. Only one thing is certain in Nidhogg… the only way to win is to outwit your opponent. En Garde!\n\nNote: Only single player available for this port!"
+    }
+}

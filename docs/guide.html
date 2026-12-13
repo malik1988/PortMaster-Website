@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>使用说明 · PortMaster Website</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/bootstrap-icons.css" rel="stylesheet">
+  <link href="css/main.css" rel="stylesheet">
+  <link href="css/guide.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top border-bottom">
+    <div class="container">
+      <a class="navbar-brand fw-semibold" href="index.html"><i class="bi bi-controller"></i> PortMaster Website</a>
+      <div class="ms-auto d-flex gap-2">
+        <a class="btn btn-outline-secondary btn-sm" href="games.html"><i class="bi bi-collection"></i> 游戏列表</a>
+        <a class="btn btn-outline-secondary btn-sm" href="manage.html"><i class="bi bi-hdd-stack"></i> 已安装管理</a>
+        <a class="btn btn-primary btn-sm" href="guide.html"><i class="bi bi-book"></i> 使用说明</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-4 guide">
+    <h1 class="mb-3">PortMaster Website 使用说明</h1>
+    <p class="text-body-secondary lead">
+      在电脑上浏览 PortMaster 游戏库，勾选想玩的 port，一键导入到 R36S 掌机（离线 SD 卡或在线 SSH），并自动更新 gamelist 与封面。
+    </p>
+
+    <div class="toc card bg-body-tertiary border-0 my-4">
+      <div class="card-body">
+        <strong>目录</strong>
+        <ol class="mb-0 mt-2">
+          <li><a href="#features">功能概览</a></li>
+          <li><a href="#start">开始使用（本机 / NAS）</a></li>
+          <li><a href="#browse">浏览与勾选游戏</a></li>
+          <li><a href="#import">导入到掌机（离线 / 在线）</a></li>
+          <li><a href="#manage">已安装游戏管理</a></li>
+          <li><a href="#docker">Docker / NAS 部署</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ol>
+      </div>
+    </div>
+
+    <h2 id="features">1. 功能概览</h2>
+    <ul>
+      <li><strong>游戏库浏览</strong>：自动扫描本地 <code>PortMaster-New/ports</code>（1500+ 个 port），支持搜索、平台/类型过滤，卡片显示封面与简介。</li>
+      <li><strong>勾选导入</strong>：在游戏卡片右上角勾选，通过右侧滑出侧边栏导入。</li>
+      <li><strong>离线模式</strong>：SD 卡插在电脑上，选择盘符即自动复制游戏到 ports 目录并更新 gamelist。</li>
+      <li><strong>在线模式</strong>：填写掌机 SSH 地址（默认 ark/ark），通过 SFTP 上传游戏，完成后自动重启 EmulationStation。</li>
+      <li><strong>导入即正确</strong>：自动处理 LF 行尾、shebang、封面复制到 images/、按 port.json 的 items 平铺安装，避免「看得到装不好」。</li>
+      <li><strong>已安装管理</strong>：在线/离线查看掌机或 SD 卡上已装的 port（封面、介绍），一键删除并清理数据目录。</li>
+    </ul>
+
+    <h2 id="start">2. 开始使用</h2>
+    <p>本站带 Node 服务端（游戏列表扫描与导入 API 都需要它），不能只用静态托管打开。</p>
+    <h5>本机运行</h5>
+    <pre><code>cd PortMaster-Website
+npm install        # 首次运行安装依赖（ssh2）
+node serve.js      # 默认 http://localhost:8080</code></pre>
+    <p>浏览器打开 <code>http://localhost:8080/games.html</code>。游戏源默认取同级目录的 <code>PortMaster-New/ports</code>，可用环境变量 <code>PORTS_ROOT</code> 指定其它路径。</p>
+
+    <h2 id="browse">3. 浏览与勾选游戏</h2>
+    <p>游戏列表页按封面卡片展示所有 port。顶部搜索框支持按名称过滤；点击卡片查看详情；<strong>点击卡片右上角的圆形选择框</strong>即勾选该游戏，按钮上的徽标实时显示已选数量。</p>
+    <figure>
+      <img src="images/guide-games.png" alt="游戏列表与勾选" loading="lazy">
+      <figcaption>游戏列表：右上角圆形框为「勾选导入」按钮，顶部按钮显示已选数量</figcaption>
+    </figure>
+
+    <h2 id="import">4. 导入到掌机</h2>
+    <p>点击顶部「导入游戏到掌机」，右侧滑出导入侧边栏（与列表同页，不用跳转）。侧边栏顶部显示已选游戏，可逐个移除或一键清空。</p>
+    <figure>
+      <img src="images/guide-import.png" alt="导入侧边栏" loading="lazy">
+      <figcaption>导入侧边栏：离线 / 在线两种模式，底部为进度与逐条日志</figcaption>
+    </figure>
+    <h5>离线模式（SD 卡插电脑）</h5>
+    <ol>
+      <li>切到「离线 SD 卡」标签，点击「扫描盘符」。</li>
+      <li>从下拉框选择 SD 卡对应盘符（如 <code>E:</code>），页面会自动列出该卡上检测到的 ports 目录（<code>ports</code>、<code>roms/ports</code>、<code>roms2/ports</code>…）。</li>
+      <li>选中目标目录，点「开始导入」。完成后<strong>安全弹出 SD 卡，插回掌机开机</strong>即可看到新游戏。</li>
+    </ol>
+    <h5>在线模式（掌机与电脑同一局域网）</h5>
+    <ol>
+      <li>切到「在线 SSH」标签，填写掌机 IP（ArkOS 默认端口 22、用户名/密码 <code>ark</code>/<code>ark</code>）。连接信息会记住，下次自动填充。</li>
+      <li>点「测试连接」确认可达，再点「扫描 ROMs」选择目标目录（双卡设备会出现 <code>/roms</code>、<code>/roms2</code> 供选择）。</li>
+      <li>点「开始导入」，游戏经 SFTP 上传到 <code>/roms/ports</code>，导入完成后<strong>自动重启 EmulationStation</strong>，回到主菜单即可看到新游戏。</li>
+    </ol>
+    <div class="alert alert-info">
+      导入会自动完成：启动器 <code>.sh</code> 平铺到 ports 根目录、转 LF 行尾、补 shebang、复制封面到 <code>images/</code> 并更新 <code>gamelist.xml</code>。已存在的同名 port 会覆盖更新，gamelist 按路径去重不会出现重复条目。
+    </div>
+
+    <h2 id="manage">5. 已安装游戏管理</h2>
+    <p>打开「已安装管理」（或 <code>manage.html</code>），同样支持离线（选盘符）与在线（SSH）两种方式查看已安装的 port。列表显示<strong>封面、游戏名、介绍</strong>，以及启动器路径和解析出的数据目录。</p>
+    <figure>
+      <img src="images/guide-manage.png" alt="已安装管理" loading="lazy">
+      <figcaption>已安装管理：封面 + 名称 + 介绍，右侧删除按钮（需二次确认）</figcaption>
+    </figure>
+    <p>点击「删除」会移除启动器、数据目录（自动解析 <code>GAMEDIR</code>）并更新 gamelist。在线删除后同样会自动重启 ES。</p>
+
+    <h2 id="docker">6. Docker / NAS 部署</h2>
+    <p>仓库提供 Dockerfile（alpine 基础，镜像约 28MB）与 docker-compose 配置。游戏源（数十 GB）不打进镜像，通过卷挂载：</p>
+    <pre><code># 方式一：docker compose（把项目目录传到 NAS 后）
+docker compose up -d --build
+
+# 方式二：加载导出的镜像
+docker load -i portmaster-website-image.tar
+docker run -d --name portmaster-website -p 8080:8080 \
+  -v /nas/PortMaster-New/ports:/app/PortMaster-New/ports:ro \
+  --restart unless-stopped portmaster-website:latest</code></pre>
+    <ul>
+      <li>不挂载游戏源时，站点自动回退到内置静态索引（约 235 个 port）可正常浏览。</li>
+      <li>在线导入需要容器能访问掌机 IP（同一局域网）。</li>
+    </ul>
+
+    <h2 id="faq">7. 常见问题</h2>
+    <dl>
+      <dt>导入后 ES 里看不到游戏？</dt>
+      <dd>在线导入会自动重启 ES；离线导入需插回掌机开机。若仍看不到，确认导入的目标目录是掌机实际读取的卡（双卡设备注意 /roms 与 /roms2）。</dd>
+      <dt>游戏装上了但启动没反应？</dt>
+      <dd>旧版本导入可能留下 CRLF 行尾或缺 shebang 的启动器，当前版本已自动处理；重新导入一次该游戏即可修复。</dd>
+      <dt>勾选状态会丢失吗？</dt>
+      <dd>勾选保存在浏览器本地存储，刷新/关闭浏览器都不丢；清浏览器缓存会清空。SSH 连接信息同样本地记忆。</dd>
+      <dt>静态托管（GitHub Pages）能用吗？</dt>
+      <dd>只能浏览静态索引，导入/管理 API 不可用。导入功能需要 <code>node serve.js</code> 或 Docker 部署。</dd>
+    </dl>
+  </main>
+
+  <footer class="border-top py-3 text-center text-body-secondary">
+    <div class="container">PortMaster Website · 为 R36S / ArkOS 掌机管理 PortMaster 游戏</div>
+  </footer>
+</body>
+</html>

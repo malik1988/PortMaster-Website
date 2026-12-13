@@ -1,0 +1,38 @@
+.guide h2 {
+    margin-top: 2.5rem;
+    padding-bottom: .4rem;
+    border-bottom: 1px solid var(--bs-border-color);
+}
+
+.guide h5 { margin-top: 1.5rem; }
+
+.guide pre {
+    background: #f6f8fa;
+    border: 1px solid var(--bs-border-color);
+    border-radius: .5rem;
+    padding: 1rem;
+    overflow-x: auto;
+}
+
+.guide figure {
+    margin: 1.5rem 0 2rem;
+    text-align: center;
+}
+
+.guide figure img {
+    max-width: 100%;
+    border: 1px solid var(--bs-border-color);
+    border-radius: .6rem;
+    box-shadow: 0 .3rem 1rem rgba(0, 0, 0, .12);
+}
+
+.guide figcaption {
+    margin-top: .6rem;
+    color: var(--bs-secondary-color);
+    font-size: .9rem;
+}
+
+.guide dt { font-weight: 600; margin-top: 1rem; }
+.guide dd { color: var(--bs-secondary-color); }
+
+.guide .toc a { text-decoration: none; }

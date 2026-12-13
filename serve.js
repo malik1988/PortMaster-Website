@@ -16,6 +16,7 @@
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
 
 const ROOT = __dirname;
 const SITE = path.join(ROOT, 'docs');
@@ -255,21 +256,81 @@ function staticState() {
 }
 
 function getState(force) {
-    if (!fs.existsSync(PORTS_ROOT)) {
-        if (!state || force) {
-            state = staticState();
-            console.log(`[data] ${state.portCount} ports (static index; game source not mounted at ${PORTS_ROOT})`);
-        }
-        return state;
-    }
-    const mtime = portsSignature();
-    if (!state || force || mtime !== statePortsMtime) {
-        const started = Date.now();
-        state = buildState();
-        statePortsMtime = mtime;
-        console.log(`[data] ${state.portCount} ports, ${state.skipped} skipped (${Date.now() - started} ms)`);
+    if (!state || force) {
+        rebuildState();
     }
     return state;
+}
+
+function rebuildState() {
+    const started = Date.now();
+    if (!fs.existsSync(PORTS_ROOT)) {
+        state = staticState();
+        statePortsMtime = 0;
+        console.log(`[data] ${state.portCount} ports (static index; game source not mounted at ${PORTS_ROOT})`);
+    } else {
+        state = buildState();
+        statePortsMtime = portsSignature();
+        console.log(`[data] ${state.portCount} ports, ${state.skipped} skipped (${Date.now() - started} ms)`);
+    }
+    portsBody = null;
+}
+
+// --- Cache invalidation -----------------------------------------------------
+// Rebuilds are triggered by fs.watch on the ports tree (change listening) with
+// a periodic signature scan as a fallback, so /api/ports.json requests never
+// rescan 1500+ directories themselves.
+let portsBody = null;
+let portsETag = '';
+let rebuildTimer = null;
+let watching = false;
+
+function invalidateState(reason) {
+    if (reason) {
+        console.log(`[data] change detected (${reason})`);
+    }
+    if (rebuildTimer) {
+        return;
+    }
+    rebuildTimer = setTimeout(() => {
+        rebuildTimer = null;
+        try {
+            rebuildState();
+        } catch (error) {
+            console.log(`[data] rebuild failed: ${error.message}`);
+        }
+    }, 800);
+    rebuildTimer.unref();
+}
+
+function startChangeWatching() {
+    try {
+        fs.watch(PORTS_ROOT, { recursive: true }, (event, filename) => {
+            const name = String(filename || '');
+            // Only metadata changes affect the generated indexes.
+            if (name && !/(port\.json|gameinfo\.xml|port\.md|cover|screenshot)$/i.test(name)) {
+                return;
+            }
+            invalidateState(name);
+        });
+        watching = true;
+        console.log(`[data] watching for changes: ${PORTS_ROOT}`);
+    } catch (error) {
+        console.log(`[data] fs.watch unavailable (${error.message}); falling back to periodic scan`);
+    }
+    // Fallback: periodic signature check every 60s (cheap only when watcher is off).
+    setInterval(() => {
+        if (watching || !fs.existsSync(PORTS_ROOT)) {
+            return;
+        }
+        try {
+            if (portsSignature() !== statePortsMtime) {
+                invalidateState('periodic scan');
+            }
+        } catch (error) {
+            // ignore transient fs errors
+        }
+    }, 60000).unref();
 }
 
 const json = (res, value) => {
@@ -277,6 +338,26 @@ const json = (res, value) => {
     res.writeHead(200, { 'Content-Type': MIME['.json'], 'Content-Length': body.length, 'Cache-Control': 'no-store' });
     res.end(body);
 };
+
+function servePortsBody(req, res) {
+    if (!portsBody) {
+        const current = getState(false);
+        portsBody = Buffer.from(JSON.stringify({ ports: current.ports, ratings: { max_range: 5 } }));
+        portsETag = '"' + crypto.createHash('sha1').update(portsBody).digest('hex') + '"';
+    }
+    if (req.headers['if-none-match'] === portsETag) {
+        res.writeHead(304, { ETag: portsETag });
+        res.end();
+        return;
+    }
+    res.writeHead(200, {
+        'Content-Type': MIME['.json'],
+        'Content-Length': portsBody.length,
+        'Cache-Control': 'public, max-age=0, must-revalidate',
+        ETag: portsETag,
+    });
+    res.end(portsBody);
+}
 
 function serveFile(res, file) {
     let stat;
@@ -290,7 +371,13 @@ function serveFile(res, file) {
     }
 
     const type = MIME[path.extname(file).toLowerCase()] || 'application/octet-stream';
-    res.writeHead(200, { 'Content-Type': type, 'Content-Length': stat.size, 'Cache-Control': 'no-store' });
+    // HTML must revalidate (nav/state changes fast); static assets are cacheable.
+    const cacheable = /\.(css|js|png|jpe?g|gif|svg|woff2?|ico)$/i.test(file);
+    res.writeHead(200, {
+        'Content-Type': type,
+        'Content-Length': stat.size,
+        'Cache-Control': cacheable ? 'public, max-age=86400' : 'no-store',
+    });
     fs.createReadStream(file).pipe(res);
     return true;
 }
@@ -1172,8 +1259,10 @@ const server = http.createServer((req, res) => {
     }
 
     if (pathname === '/api/ports.json') {
-        const current = getState(url.searchParams.get('refresh') === '1');
-        return json(res, { ports: current.ports, ratings: { max_range: 5 } });
+        if (url.searchParams.get('refresh') === '1') {
+            rebuildState();
+        }
+        return servePortsBody(req, res);
     }
 
     if (pathname === '/api/port_stats.json') {
@@ -1198,6 +1287,7 @@ const server = http.createServer((req, res) => {
 
 server.listen(PORT, () => {
     const current = getState(true);
+    startChangeWatching();
     console.log(`PortMaster website: http://localhost:${PORT}/`);
     console.log(`  site:  ${SITE}`);
     console.log(`  ports: ${PORTS_ROOT}`);
